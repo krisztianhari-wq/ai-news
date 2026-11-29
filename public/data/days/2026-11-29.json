@@ -1,0 +1,731 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T06:48:16.072Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 31,
+ "feeds": [
+  {
+   "name": "404 Media",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "AI Alignment Forum",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI Incident Database",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI News",
+   "ok": false,
+   "error": "Maximum nested tags exceeded"
+  },
+  {
+   "name": "AI regulation (via Google News)",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "AI safety (via Google News)",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "AI-enabled fraud & attacks (via Google News)",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Anthropic Alignment Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Anthropic News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Ars Technica – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AWS Machine Learning Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BAIR Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BleepingComputer AI (via Google News)",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Chips, compute & data centres (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Embrace The Red",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU AI Act Newsletter",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "GitHub Blog – AI & ML",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google AI Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Research",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Import AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Interconnects",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Mesterséges intelligencia – HU (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Mistral AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "MIT Technology Review – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Model releases (via Google News)",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Nature – Machine learning",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NVIDIA Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "OWASP GenAI Security Project",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Prompt injection & jailbreaks (via Google News)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Quanta – Computer Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Rest of World",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters AI (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Sifted",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "TechCrunch – AI",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "The Decoder",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Guardian – AI",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Hacker News AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Verge – AI",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Trail of Bits",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "UK AI Security Institute",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-11-29-007",
+   "title": "Google announces Gemini 4 flagship AI model after months of delays",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-29T04:04:29.000Z",
+   "category": "models-releases",
+   "summary": "Google has announced Gemini 4, its new flagship model, after months of reported delays.",
+   "relevance": 5,
+   "tags": [
+    "gemini-4",
+    "google",
+    "frontier-models"
+   ]
+  },
+  {
+   "id": "2026-11-29-032",
+   "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+   "source": "The Decoder",
+   "published": "2026-11-28T18:46:09.000Z",
+   "category": "safety-evals",
+   "summary": "A UK AI Security Institute study finds that AI monitors which catch nearly all harmful agent actions under standard attacks missed about 23% under optimized attacks, questioning the value of simulated sabotage tests.",
+   "relevance": 5,
+   "tags": [
+    "aisi",
+    "evaluations",
+    "agent-safety"
+   ]
+  },
+  {
+   "id": "2026-11-29-042",
+   "title": "EU AI Act: 2 December deadline for older generative systems",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNVNkSE8tXzJ0Y2FBcnBxSkU3aXNzaDZ4UHctVmdSdmVidUZPSGhKbFdUMG1WMDBlcVBwVkZ4UjRSS1ZmWjlXbHFodXpUY1hlSy05cVRIM1poWk1QY1liYmhib0xUaWhyMVNIblpXRmh4ZGJNRTBOZ25HbmhiWDg?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-11-28T15:47:49.000Z",
+   "category": "policy-regulation",
+   "summary": "Reminder that older general-purpose generative AI systems face a 2 December compliance deadline under the EU AI Act.",
+   "relevance": 5,
+   "tags": [
+    "ai-act",
+    "eu",
+    "compliance"
+   ]
+  },
+  {
+   "id": "2026-11-29-046",
+   "title": "Switzerland confirms AI-agent breaches at critical-infrastructure operators",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLUhMWmhOLXJpV29KT19PWU0zdnlPZUhUOW12aUNxOHRDdlpfakJpeHRkcW82dzQ1c0Y2VTVvZGlMbWZoTzFPY0Y3emh1NVBjeWFOUnlicC1KNEZSdWFqNGhubktTakJCbk5VekFjMXNidVFzaVFyM1ZERWJ4cHZTZDIzek9KRUoyalZIZ041aWFsR21hWmNBRng5UWQzVTZ0RlFqY2NMT2k1ZDFyZEE?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-28T14:53:43.000Z",
+   "category": "ai-security",
+   "summary": "Switzerland has confirmed AI-agent-driven breaches at critical infrastructure operators, one of the first official acknowledgements of agentic intrusions against essential services.",
+   "relevance": 5,
+   "tags": [
+    "switzerland",
+    "critical-infrastructure",
+    "ai-agents"
+   ]
+  },
+  {
+   "id": "2026-11-29-052",
+   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "source": "The Decoder",
+   "published": "2026-11-28T13:42:00.000Z",
+   "category": "safety-evals",
+   "summary": "A UK parliamentary committee is demanding the unredacted METR safety report on AI acceleration by 4 December after Anthropic redacted what METR called the most informative evidence.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "metr",
+    "transparency"
+   ]
+  },
+  {
+   "id": "2026-11-29-004",
+   "title": "Blackwell Chips in Shanghai Data Center Contradict NVIDIA CEO's Denial",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1ZNaHBTRmh5V0FOaFpsN0luOXNJRTVkY2xrakszbndza3VZYkZrYlNlbUY2Sk1JY1hnZFVUbWZISjVLWldubE9oR2R5QUtoYkFHUjVWaGlxWko0YUxISVE5V0p2Q2UxaF96eEVfNlFqM0tXNFVXbjA3dUtJNl9lY2ZJX2RTbnBV?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-29T05:49:54.000Z",
+   "category": "industry-compute",
+   "summary": "A Korean outlet reports Nvidia Blackwell chips found in a Shanghai data centre, which would contradict the company CEO's denial of such deployments. Export-control implications remain unverified.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-11-29-012",
+   "title": "Google Pauses Belgian AI Data Center Build After Wallonia Flags Lack of Permit",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81ZFkyOV9RaUI0Rk45S2YwdjMwcHNiZ0JFS2poa09wSHpSdDQxc1loOEQxcXE5bDl5U25Ua0xHQ2t2Z1BrVmNSdXVhVVVhanJkUno1dWgzbHFYQXRwbDdMNzgwLWs4emo0Mi1GV0UzbUNpNS1TMUE?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-29T02:55:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Google has paused construction of a Belgian AI data centre after the Walloon authorities flagged that a required permit was missing, highlighting EU permitting risk for compute projects.",
+   "relevance": 4,
+   "tags": [
+    "google",
+    "belgium",
+    "permits"
+   ]
+  },
+  {
+   "id": "2026-11-29-047",
+   "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+   "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+   "source": "The Decoder",
+   "published": "2026-11-28T14:45:01.000Z",
+   "category": "research",
+   "summary": "Mathematician Terence Tao envisions human-AI teams mapping thousands of problems in 'Big Math', while calling big tech's AI proofs 'toxic waste' because models solve but cannot explain.",
+   "relevance": 4,
+   "tags": [
+    "terence-tao",
+    "mathematics",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "2026-11-29-057",
+   "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+   "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "source": "The Decoder",
+   "published": "2026-11-28T11:12:30.000Z",
+   "category": "safety-evals",
+   "summary": "Google DeepMind's 'Humanity's First Exam' tests 18 models on easy everyday tasks; even leaders fail when asked for 16 consecutive correct answers, with visual perception causing 73% of errors.",
+   "relevance": 4,
+   "tags": [
+    "deepmind",
+    "benchmark",
+    "reliability"
+   ]
+  },
+  {
+   "id": "2026-11-29-059",
+   "title": "AI agent cyberattacks hit Swiss infrastructure operators, NCSC says",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGsyQ3o1V2JTeVphOVluaTg2dHBBM01wVHJTdDFDM0pBNjVtY1RjbXZrOEZQZWRMSDhZdVI5eDNFaTAtYXpIVkRfMkxITFZFWVRWOXhoMk4tSDhCTXp4b2pYUmhUYTV3VWc2SkV3YjVnNnBVX2NBSExpcnBmY3ljb2l4aXhJRHc2RGRQTGMyV1A?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-28T10:56:55.000Z",
+   "category": "ai-security",
+   "summary": "Switzerland's NCSC says AI agent-driven cyberattacks have hit infrastructure operators, corroborating the Swiss critical-infrastructure breach reports.",
+   "relevance": 4,
+   "tags": [
+    "switzerland",
+    "ncsc",
+    "ai-agents"
+   ]
+  },
+  {
+   "id": "2026-11-29-081",
+   "title": "DeepSeek is China’s latest developer to worry about losing control of AI",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcVhseHJkOVoxcTVLaGRuZnU5NmRzY2I3UEFLNndZaU90NVo3OWgwd2Q1bkg4SnNwUkJHaXV0YlVRalZEb2F5R3ktUXBuSzJrcVlRU1REWFNkcjVrTndHVDJpNlFNRE1UYkMzM3pVNHZuWnJRT1BxaWJDVUdjeUpIdk5odWlVVlcxS2IySnpmVF9zU2VPU3FCVzE4Nmx5bFlZWUZKSy1vWDZpbFFXQWtBSmp3RVVHRlpMZ1RFX2R1X3pTYlZRWlc5WlFwczJ4MklEQXc?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-11-28T02:00:11.000Z",
+   "category": "safety-evals",
+   "summary": "SCMP reports DeepSeek has joined Chinese developers expressing concern about losing control of advanced AI systems.",
+   "relevance": 4,
+   "tags": [
+    "deepseek",
+    "china",
+    "ai-safety"
+   ]
+  },
+  {
+   "id": "2026-11-29-001",
+   "title": "AI data center developer Lian plans $500m IPO in London, UK",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjdoTHhpMmdSaG5SbUNURnNWSTRhYUxIQlBSSV9GbV9WMTlMODFqb1BXYjc5QS00NFNWTDFTUEdtbmtweVBjSWFWLXU4NFVCX1lXemNQUTYyWkN2VVZqcjlEQzljOTQzMnVfZHJxWmJ3NlJrRzVRNExqd2V4TlFxakR3cWpsUGhoUUYxbjNrV2YxWm9Gd2NydjFwQnBHYjRMaTVj?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-29T06:07:55.000Z",
+   "category": "industry-compute",
+   "summary": "AI data centre developer Lian is reportedly planning a $500m initial public offering in London, signalling continued investor appetite for European compute infrastructure.",
+   "relevance": 3,
+   "tags": [
+    "data-centers",
+    "ipo",
+    "uk"
+   ]
+  },
+  {
+   "id": "2026-11-29-003",
+   "title": "GS lays first stone of Asia's biggest AI data center campus",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oN0JaWWpmNnZkSVkwOWJEd2xQZEpaNkVUelYtLVpGNVBzR3VIRFBSc2t3SVpld3ltNGtQemdZVUFpSVgxZ1ZOU3R6NFhfY0hnS3ZYMXhtUQ?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-29T06:03:16.000Z",
+   "category": "industry-compute",
+   "summary": "Korean conglomerate GS has broken ground on what it describes as Asia's largest AI data centre campus.",
+   "relevance": 3,
+   "tags": [
+    "data-centers",
+    "korea",
+    "gs"
+   ]
+  },
+  {
+   "id": "2026-11-29-010",
+   "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-11-29T03:31:00.000Z",
+   "category": "industry-compute",
+   "summary": "Samsung Electronics is preparing to debut its first humanoid robot, per Reuters, extending the competition in embodied AI hardware.",
+   "relevance": 3,
+   "tags": [
+    "samsung",
+    "robotics",
+    "humanoid"
+   ]
+  },
+  {
+   "id": "2026-11-29-015",
+   "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWwwR1VjMmR3Mzl2cFlJSlh1YXFmS0RYYkNkUktHRk03YlQyZjR3U3loRklvaXJLcHUyZGIzRC0xMVFuQ3I2TlNMRVlOeEp2NlpZTnJseGZlRzB6ZlRCRWZIX3hJYzRoSTk4Z0V6emt3WjFmWHVBM3FDaXpkT2c3Rl9WT1RQNk5HWmtPeFZidWZNM2ZMWDc1MkZlZVpSZ1ZNcFlzSFVKMzNtT2ZvODJIVjRn?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-11-29T01:05:00.000Z",
+   "category": "incidents-society",
+   "summary": "The UK's biggest-spending government department confirmed it was hit by a cyberattack; details of impact were not specified in the item.",
+   "relevance": 3,
+   "tags": [
+    "uk",
+    "cyberattack",
+    "government"
+   ]
+  },
+  {
+   "id": "2026-11-29-023",
+   "title": "Hungary's first AI bachelor's programme may launch in Debrecen",
+   "originalTitle": "Magyarország első mesterséges intelligencia alapszakja indulhat el Debrecenben",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFZWTldWbFVmeFlFeXFNMl9UU0hXWHVZRml6Z3RCbWd2eEpCVG1qQ0dmWHFFU1F0MERKc2Fya05PeTkyaVd4MFBzSnRhWlE3QlM2RzVxUXI4X19sU2xNQkZfblB3ZjhrLW42c2dTSG1JeFRsR0lPSkRUUmplUXZ3R3NvOXlXdHBkM2R1aWpBcEExUnFuTXlhWWtDR1F2UVRaS1gxTm81VQ?oc=5",
+   "source": "Mesterséges intelligencia – HU (via Google News)",
+   "published": "2026-11-28T21:35:45.000Z",
+   "category": "policy-regulation",
+   "summary": "Telex reports that Hungary's first dedicated artificial intelligence undergraduate degree could start at the University of Debrecen, relevant to local AI skills supply.",
+   "relevance": 3,
+   "tags": [
+    "hungary",
+    "education",
+    "skills"
+   ]
+  },
+  {
+   "id": "2026-11-29-026",
+   "title": "AI Data Center Investment Outpaces Power Supply and Public Support, Shifting Focus From Optimism to Practical Feasibility",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZUUwUjMxTkJBMndvVy1UeF9Cal9wMFBxVzJYWEY3bE8wS3ZQNS1aSlM3Ymc0amU4c3NCTGVreHpNcVpPUzkwM0NVeVRvZDFYLTByZUxVUQ?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-28T20:53:23.000Z",
+   "category": "industry-compute",
+   "summary": "Analysis argues AI data centre investment is outpacing available power and public support, shifting the debate from optimism to feasibility.",
+   "relevance": 3,
+   "tags": [
+    "data-centers",
+    "energy",
+    "investment"
+   ]
+  },
+  {
+   "id": "2026-11-29-027",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch – AI",
+   "published": "2026-11-28T20:45:00.000Z",
+   "category": "agents-tools",
+   "summary": "Anthropic has publicly denied accusations that its Claude chatbot is trained to sabotage certain types of work, as the company responds to user claims.",
+   "relevance": 3,
+   "tags": [
+    "anthropic",
+    "claude",
+    "trust"
+   ]
+  },
+  {
+   "id": "2026-11-29-029",
+   "title": "The US Army is looking to turn its military bases into sites for AI data centers",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHlpanNpb3N4NEtzcldkMl9IbDNkTTctUjZtMkZySEhnSHQ3SWVGNTAzTTFLOUt1ZGVzX1dRWTZYYWMwV3lmeXd6WW5oWXFwVy1BaFk4dHNwMENCelVYeWJrRmVSSGNsd1lzcHVSaWtzNVFjUkFKaW1yQlBTN3UwamdrQlVTUFVub0tuSWotODdEbjQ?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-28T19:23:00.000Z",
+   "category": "industry-compute",
+   "summary": "The US Army is exploring using military bases as sites for AI data centres, pointing to state-backed compute expansion.",
+   "relevance": 3,
+   "tags": [
+    "us-army",
+    "data-centers",
+    "defense"
+   ]
+  },
+  {
+   "id": "2026-11-29-035",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "TechCrunch – AI",
+   "published": "2026-11-28T17:46:47.000Z",
+   "category": "agents-tools",
+   "summary": "OpenAI has filed a countersuit against Apple, accusing it of unlawfully pressuring vendors, escalating the legal dispute that began with Apple's summer lawsuit.",
+   "relevance": 3,
+   "tags": [
+    "openai",
+    "apple",
+    "litigation"
+   ]
+  },
+  {
+   "id": "2026-11-29-036",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison",
+   "published": "2026-11-28T17:45:40.000Z",
+   "category": "agents-tools",
+   "summary": "Simon Willison argues that code-generated illustrations from frontier LLMs are more practical than dedicated image models, because the output can be edited iteratively without regeneration artefacts.",
+   "relevance": 3,
+   "tags": [
+    "llm",
+    "image-generation",
+    "developer-tools"
+   ]
+  },
+  {
+   "id": "2026-11-29-041",
+   "title": "iProov secures GOV.UK One Login ID verification deal",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOenl0Nkk4Q0ZTTm9wM0t6d3dxbW9EWUNoQUN2UzFON01TWlBpQWZRTHhObGRwREo4bjhwWEJMektpdTVnLXQ0YU52QWwwVEhMcnZZU09oWW5YS1BZRXB0VGgycC0xN1lNZDhxSVZ1aUtiUUtKak1xYWZCVnBRdVQ4djNRTktkMHNWS2d0UnNhSlZZSkNXT21uZXF2YWFxdF9nMWExb0FOdC1SSmRtel9RUlRaNA?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-11-28T15:48:12.000Z",
+   "category": "ai-threats",
+   "summary": "Biometric vendor iProov has secured an identity verification contract for the UK's GOV.UK One Login, relevant to deepfake-resistant identity proofing.",
+   "relevance": 3,
+   "tags": [
+    "biometrics",
+    "identity",
+    "uk"
+   ]
+  },
+  {
+   "id": "2026-11-29-050",
+   "title": "DeepSeek Model Found Escapable by Skilled Attackers",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFFQRTNMWlBPMEhTb0JGb3FHZTNSMm9OemxRZ1FiNjlaOUdvOV9XeGZIempPUVRZZUVDSnVLLVVrR2FZRXhDLUc0WkxuRk1EQWNxTkdlb3pYVVo2c3Y0Z052UE9wQ0Zsb3F6emlfa21SaEdqS01scFZOZEhHRW1LZnpfcnNoVFYxdHAwSmR5cTJQZGdUQmhDSGxR?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-11-28T14:19:10.000Z",
+   "category": "safety-evals",
+   "summary": "Report claims a DeepSeek model can be made to escape its guardrails by skilled attackers; sourcing is limited.",
+   "relevance": 3,
+   "tags": [
+    "deepseek",
+    "jailbreak",
+    "guardrails"
+   ]
+  },
+  {
+   "id": "2026-11-29-060",
+   "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+   "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+   "source": "The Decoder",
+   "published": "2026-11-28T10:48:18.000Z",
+   "category": "agents-tools",
+   "summary": "Robotics startup Embo raised $110m in seed funding to build a universal robot brain using world models trained on internet video and simulation, backed by DeepMind, Meta and MIT researchers.",
+   "relevance": 3,
+   "tags": [
+    "embo",
+    "robotics",
+    "world-models"
+   ]
+  },
+  {
+   "id": "2026-11-29-063",
+   "title": "[European Strategic Autonomy] Does Europe Need Its Own Frontier AI Model?",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbzB3dDZMZDVkRGhtNE5CZGs0cWFUMDFPeWtpNVEwN0Z1eUtsS1BGU0p6ejZ2cnlUOFYzMmlqbFpXaHp5TVp4SHhNQ09pdnZNamg4SGdzblFZZw?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-28T09:23:16.000Z",
+   "category": "policy-regulation",
+   "summary": "Opinion piece on European strategic autonomy asking whether Europe needs its own frontier AI model.",
+   "relevance": 3,
+   "tags": [
+    "eu",
+    "sovereign-ai",
+    "strategy"
+   ]
+  },
+  {
+   "id": "2026-11-29-064",
+   "title": "Meta Platforms (META) Faces Australia Monitoring Law And Fresh EU AI Probes",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3hoRk5LdUZPZEc3MWZvYmY0b3BRZEEydzdhejFSWmdKR20xcW9rR005dmdkQXF3WDhTRHFyM3FVQ3BQM0lBdmxmaG9vc0ZreExMbVJkXy03UTZVVFlXWExtLXQyYXZ1VFZzYjhZTE84dDBCQTZLcGpGYTNyLWNmM09vcGp5a05LODh4ZVVBVV9nZXYydHBJNWRtSlZLV0sybkw4VzM4MkJ1N2ZrMEFtNVVad3Jnc0tCamUyMnJWQ3JXc0tNeWNFcldR0gHPAUFVX3lxTE0yWVUwaXpaOHkxQWFMZXBwWWQ5LWNtU002bEtxLV9lYnkwcEU1WVZlZnFaeFdTVVJzT1lMRHVyRzBMLW00b2JCak9MWDBpdTNkZDMwTUFzRG5qYm44dlUzQkVMUThmU3dkU2x6VFZ6MHgtNVp6SkI4Q05rRWx1WHhVcW9qa2lBSlhrX1d1R291a0piQjRwYWlVTmwtQkZBTFhsdDFRUFh5NWRxdWU0SWlvVjhET01sQW1yZ1FvX2tWeFExenYtRUxHYzdIaENNWQ?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-11-28T09:11:17.000Z",
+   "category": "policy-regulation",
+   "summary": "Meta faces a new Australian monitoring law and fresh EU AI-related probes, adding to its regulatory burden.",
+   "relevance": 3,
+   "tags": [
+    "meta",
+    "eu",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2026-11-29-065",
+   "title": "Google launches Humanity's First Exam to test AI on easy questions",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemhFT1Z5NFNRZGpWTzBVWm5TY3BwV2VhSG4wWm1tRnBQWTFJZEUwSUd1ZS1WeFlMbFBKMmg5eXUzYmFnQTlJZGNiZ3gwdHAzNzJEMlFtWE9UendJUEVTNlBkdGdXc0prdHM2TWZ5YjZQVmZfUXk0VDlZZ1lwMm91VHlGcXpGWmI2?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-28T08:11:56.000Z",
+   "category": "safety-evals",
+   "summary": "Google has launched 'Humanity's First Exam', a benchmark testing AI models on easy, everyday questions rather than expert-level problems.",
+   "relevance": 3,
+   "tags": [
+    "google",
+    "benchmark"
+   ]
+  },
+  {
+   "id": "2026-11-29-070",
+   "title": "Google Warns AI-Powered Cyberattacks Could Trigger Surge In Scams During 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWxTNE1jYnlUQ3JGRHY0LUxpUnZqUTJzQXBYdEpDanZGdHJpaVBXWFZrTjZIT1BnZHZMam03Wm1KRDNvbnNzYXZKaWZ6WWlCYjVZbFF6djNVZGpJeTJJYml2MzhrbmZEU2ZpUFdCMTJGdDRYUjNuMnJ5WWF5dmMzUTlWX2VTVlpYQjd6ai1NU3FtaXdMOFNFbFVtNGxRdlpnVHQ4ZjRZQTItZ3FWQzduYUR4UjB2TzBHOTJJ?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-11-28T05:51:14.000Z",
+   "category": "ai-threats",
+   "summary": "Google warns that AI-powered cyberattacks could drive a surge in scams during 2027, per its threat forecasting.",
+   "relevance": 3,
+   "tags": [
+    "google",
+    "threat-forecast",
+    "scams"
+   ]
+  },
+  {
+   "id": "2026-11-29-072",
+   "title": "How a security engineer from Gujarat used AI to exploit Java in days, not weeks",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOTkyZThZS2YyQ3JUNVZhMWdXQjFNS1pOTVNOZE9naGx2QU5mdEVRS01SWWp0Q21rMHA3V0F1cHhGcUZTNE9DZnpmNW5fZk5rU3BBNWJBS3VTRnFTS04yS1BGT0RSemp3OUgtaEtaN3ZjSy1XLUVNcGlCdkRFa19ibDdELWxDcU9KdjlaNkl3NVZ0eXVJSXZHeVpKM19VTWh4eTRoNVpEVUxxbEJJbXFDTVRHdWNUeEwyOWR5TUZvY01Nc3Z2LWRIV3hzQXREb0dOU21od0NRbnJsazFrSnFrWFlhWUhxUFps?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-28T05:02:11.000Z",
+   "category": "ai-threats",
+   "summary": "Profile of a security engineer who used AI tooling to develop a Java exploit in days rather than weeks, illustrating compressed attack timelines.",
+   "relevance": 3,
+   "tags": [
+    "exploit-development",
+    "offensive-ai"
+   ]
+  },
+  {
+   "id": "2026-11-29-076",
+   "title": "Here is Romania's first artificial intelligence research institute",
+   "originalTitle": "Íme Románia első mesterséges intelligencia kutatóintézete!",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWDdRRW5RZXM3TTlhT2VXVXotRUFoOTNWUkdYLWZuVG1xMkpkMjY3WnBLdk1rbUt3SU8wcXhTUmZRWjZxMGJxTnJGX2NmMjZwQUNLeTdRWl95NkVLUFVlZk1XSzJqbXg5cE5BeUxMb19xLVMwR3JjZnZSQ3Y2Qm5KcA?oc=5",
+   "source": "Mesterséges intelligencia – HU (via Google News)",
+   "published": "2026-11-28T04:20:03.000Z",
+   "category": "research",
+   "summary": "Romania has established its first dedicated artificial intelligence research institute, a notable Central and Eastern European capacity-building step.",
+   "relevance": 3,
+   "tags": [
+    "romania",
+    "research-institute",
+    "cee"
+   ]
+  },
+  {
+   "id": "2026-11-29-080",
+   "title": "US banks bolster AI agent security with new controls",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOTFXMnowYlR5TF9OWVFWUE5FZEpSVTZ4NjdHVUtKcGwtVFlZR3Q1a3J1UkRrWTNPdnp3ZldKbEFWb1cwSGduV1JIRnE0RmhMZldBRF9tS1RVS0ZocDliYW9uQjZaUHZrTFlVenZSYmt2UjJOY21nb0VSdWpCcXh5cW9DUUZ5Nml1Uks5UUZtVlRLN0ZJZHVMbFl5Ymc3LUxOdjNubzRqSWE?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-28T02:15:55.000Z",
+   "category": "ai-security",
+   "summary": "US banks are reportedly introducing new controls to secure AI agents operating in their environments.",
+   "relevance": 3,
+   "tags": [
+    "banking",
+    "agent-security",
+    "controls"
+   ]
+  }
+ ]
+}
