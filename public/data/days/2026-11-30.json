@@ -1,0 +1,848 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T06:48:42.991Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 39,
+ "feeds": [
+  {
+   "name": "404 Media",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI Alignment Forum",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI Incident Database",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI News",
+   "ok": false,
+   "error": "Maximum nested tags exceeded"
+  },
+  {
+   "name": "AI regulation (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AI safety (via Google News)",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "AI-enabled fraud & attacks (via Google News)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Anthropic Alignment Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Anthropic News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Ars Technica – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AWS Machine Learning Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BAIR Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BleepingComputer AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Chips, compute & data centres (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Embrace The Red",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU AI Act Newsletter",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "GitHub Blog – AI & ML",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google AI Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Research",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Import AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Interconnects",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Mesterséges intelligencia – HU (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Mistral AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "MIT Technology Review – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Model releases (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Nature – Machine learning",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NVIDIA Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "OWASP GenAI Security Project",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Prompt injection & jailbreaks (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Quanta – Computer Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Rest of World",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters AI (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Sifted",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "TechCrunch – AI",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "The Decoder",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "The Guardian – AI",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Hacker News AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Verge – AI",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Trail of Bits",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "UK AI Security Institute",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-11-30-028",
+   "title": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNC1iSTlteXZXTEZ5TERLMUdPOHJDZ19uZjFIRXRmUWZBYWNCWXd0S1p4ZHlxa0xENUpHeGVJa3k3SzBBc3dWendRU1JWbHZhX3pnOUVMcnJMMWhIS2YzWV9jV2ZXSVpKUjltaDl0dFdCa3pJX2c?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-30T00:35:00.000Z",
+   "category": "models-releases",
+   "summary": "Google DeepMind's chief says recent AI performance gains were largely produced by AI systems improving themselves, a notable claim about self-improving research loops.",
+   "relevance": 5,
+   "tags": [
+    "deepmind",
+    "gemini",
+    "self-improvement"
+   ]
+  },
+  {
+   "id": "2026-11-30-042",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge – AI",
+   "published": "2026-11-29T21:43:48.000Z",
+   "category": "policy-regulation",
+   "summary": "Nvidia CEO Jensen Huang is set to testify before both chambers of Congress this week, with the general counsel facing a closed-door session on chip exports.",
+   "relevance": 5,
+   "tags": [
+    "nvidia",
+    "congress",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-11-30-053",
+   "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+   "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+   "source": "The Decoder",
+   "published": "2026-11-29T19:04:31.000Z",
+   "category": "research",
+   "summary": "A Cryptography Incident Review Group has a pending statement amid signs that AI labs achieved a theoretical cryptanalysis breakthrough; Scott Aaronson says current cryptosystems are not in immediate danger.",
+   "relevance": 5,
+   "tags": [
+    "cryptography",
+    "cryptanalysis",
+    "research"
+   ]
+  },
+  {
+   "id": "2026-11-30-001",
+   "title": "Anthropic zeroes in on Asia’s largest AI data center in South Korea",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-30T06:40:50.000Z",
+   "category": "industry-compute",
+   "summary": "Report says Anthropic is close to securing capacity in what would be Asia's largest AI data center, located in South Korea.",
+   "relevance": 4,
+   "tags": [
+    "anthropic",
+    "data-centers",
+    "south-korea"
+   ]
+  },
+  {
+   "id": "2026-11-30-005",
+   "title": "Mr Huang goes to Washington",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjRHNmVIUUlGVmJ2Rm1heTI2Mk5aNEwxQVFFZUgzREpjNVpmRW52WlRTTDVBMXFnWmViaHZvcm9VN1ZtN21FSlhBZUVTTUxSLWRRN1pHR01HUzVBalRSa2h1bDBxX296dUlYN0JtUWVKNXpCZjJJWmwtMHlObjdDZkxIQQ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-11-30T05:31:00.000Z",
+   "category": "industry-compute",
+   "summary": "Reuters previews Nvidia CEO Jensen Huang's trip to Washington ahead of congressional hearings on AI chip exports.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "us-policy"
+   ]
+  },
+  {
+   "id": "2026-11-30-007",
+   "title": "Chinese hackers leverage Cairn AI to exploit zero-day flaw against Asian universities",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd0VfNUdLSlo5MjhPdlJtUGw4dGl5TUZPODREMVBsaXAxUlZxNE84TlVYQVhBUGU4eXR0Z2swcFNvUG93eHRqN01hWEtKc05xY3pCWjFGTXJsaFN0OXc4NWNLOXZEMDBQWUc5Mks2NWp1TjYza0JOQ2pqeFZrNXNGZHZ5eDM3ZWFYYXBmdTAydk12T1k3N0hiTlNqMS1UWnZkQ044NVdDVXJyaHF0eGo0RlVIOTk1RlNTa2d2YVZkakRtOERkTUd4SE85RTl0dFV6X2Fr?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-30T05:20:02.000Z",
+   "category": "ai-threats",
+   "summary": "Report claims Chinese state-linked hackers used an AI tool called Cairn to exploit a zero-day vulnerability against Asian universities.",
+   "relevance": 4,
+   "tags": [
+    "zero-day",
+    "state-actors",
+    "ai-attacks"
+   ]
+  },
+  {
+   "id": "2026-11-30-015",
+   "title": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-30T03:30:00.000Z",
+   "category": "policy-regulation",
+   "summary": "A Trump adviser said the US should tighten access to advanced AI chips if they end up in the wrong hands, signalling further export-control pressure.",
+   "relevance": 4,
+   "tags": [
+    "export-controls",
+    "us-policy",
+    "chips"
+   ]
+  },
+  {
+   "id": "2026-11-30-016",
+   "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcERyRVVYdGZfOWlaVV9DYWFwSlhOMU9qOEdneC1kZjlWa002TE5JN2tVLW1hcFJub0FkSmJmcnBlV1k4bEt4UXRUM3pGb19VWXJYZzZEOE9OdTdTNWYxYUNKT3g0UXV2MmtZQ3lmQWdiOWhwOG5EdVlYbWlDWVdrSGYyTC1PVGs4V1NDaDN4YWhRSlg2OW5GRFJscnhMY0ZpaEd4LThBS2loemxhczNhZkFud1I3dDFzbkx0U19jaV9SeGppT0NybllGQXFuQ0V4ODdKN09PRmRUSkN6UUhDWlEzRFNWcVRMSHdEV2JkR3hWNU5XekE1ZklYQUhWMzk4dmtFcC1KeDZ0WVNXQlJXSU9CYXhhVXhPcWR2UQ?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-30T03:14:19.000Z",
+   "category": "industry-compute",
+   "summary": "Amazon is preparing to sell its Trainium AI chips to external customers, intensifying competition with Nvidia and Google TPUs.",
+   "relevance": 4,
+   "tags": [
+    "aws",
+    "trainium",
+    "chips"
+   ]
+  },
+  {
+   "id": "2026-11-30-029",
+   "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-30T00:34:00.000Z",
+   "category": "industry-compute",
+   "summary": "Analysis estimates US export controls have opened a roughly $70 billion market opportunity for Chinese rivals to Nvidia.",
+   "relevance": 4,
+   "tags": [
+    "export-controls",
+    "nvidia",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-11-30-030",
+   "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-11-30T00:32:00.000Z",
+   "category": "industry-compute",
+   "summary": "Gigabyte says it traced export-restricted Nvidia chips reportedly found in China back to a Malaysian customer, highlighting diversion risks in the supply chain.",
+   "relevance": 4,
+   "tags": [
+    "gigabyte",
+    "nvidia",
+    "smuggling"
+   ]
+  },
+  {
+   "id": "2026-11-30-033",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison",
+   "published": "2026-11-29T23:58:09.000Z",
+   "category": "agents-tools",
+   "summary": "Simon Willison discusses on Lenny's Podcast how coding agents changed software engineering over the past year and why experienced engineers remain essential for judgment and trade-offs.",
+   "relevance": 4,
+   "tags": [
+    "coding-agents",
+    "software-engineering"
+   ]
+  },
+  {
+   "id": "2026-11-30-036",
+   "title": "AI helps security engineer exploit Java vulnerability in days",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUTRZQU1RX0RLeG9NcHV6ZWpBa3VMTTNDUEJLckpuQlI2Q2FTb0JjZWdFLWV2SEplSmFrYzIwVnJnMlJEREdSMDN6aXNwRlBSM0ZIUGlmamU0QmtwVTBmREZzaHR2ckJkSFhUS2dRM191ZWhvejNtMWxqeS1KcUdFQ0ZkcEszVFBlWm5XN3VOX3lreGtIU09KZFBRUDFrMTJrclVsbjd2a2VXYXA1RlhYTlJ5d3Z4TU5QNkpTaVBHeG90UWFvNFRBa3pucUxVU0dmR2dreDJ6andtcDBsWTQ5N0pqelFNbUFwUGpj?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-29T23:48:05.000Z",
+   "category": "ai-security",
+   "summary": "Report describes a security engineer using AI assistance to develop an exploit for a Java vulnerability within days, underscoring compressed defender timelines.",
+   "relevance": 4,
+   "tags": [
+    "exploit-dev",
+    "vulnerabilities",
+    "ai-security"
+   ]
+  },
+  {
+   "id": "2026-11-30-043",
+   "title": "Trump says China should not get access to Nvidia’s Blackwell AI chips",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aYWk4WHVfMGVKSzFaZm95RUduYi1fNnNNRi1CV0VfaXZPVW9QUGk5RXItUS12UmEyUjV0MWwtWHBxWjItVVh6cU5xWGdtT29zNkMzeXEtYnFmT2FKTVN1c09teUVoaFk5SVAzNXNfZmdXcFE?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-29T21:42:58.000Z",
+   "category": "policy-regulation",
+   "summary": "President Trump said China should not gain access to Nvidia's Blackwell AI chips, reinforcing a hard line on advanced semiconductor exports.",
+   "relevance": 4,
+   "tags": [
+    "trump",
+    "nvidia",
+    "blackwell"
+   ]
+  },
+  {
+   "id": "2026-11-30-047",
+   "title": "Frontier AI hasn't invented new attacks. It's taken away your time to respond",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRWIwQmxqN0E4SWQ0bjNqY1F2VjNnb0ZFaUxRY0ZwcWhjRXpJT3VpTHY5N0VaazQzMFBMaWNGVENtNldTZF8teHZ5QkRMWDBGYzhmUUhXRkZtbTFYZ3Z1elFBSUUtdXZYRkRReHJOTXJUMzFuaWg1YlF6bVZqTkVkd2tzSnNfLUdFTF9aOUhpSXF3amJiYjFpNTQ4a0t1RFBLVHFOQ1A5TV9kNGhobmE3dA?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-29T21:00:00.000Z",
+   "category": "ai-threats",
+   "summary": "Security commentary argues frontier AI has not created new attack classes but has drastically shortened defenders' response windows.",
+   "relevance": 4,
+   "tags": [
+    "threat-landscape",
+    "defense",
+    "frontier-ai"
+   ]
+  },
+  {
+   "id": "2026-11-30-048",
+   "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-29T20:56:15.000Z",
+   "category": "policy-regulation",
+   "summary": "Rep. Ro Khanna says he will question Nvidia's CEO at congressional hearings on how China obtained restricted AI chips.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "congress",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-11-30-050",
+   "title": "Danish watchdog investigates AI that selects tax employees for personal tax checks",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkhDWTNYb094RXBtRE9takdmdnRzM2JpOGFPYzY1UDlqQTZwR2JVb2NHUk10MEJkcHYyMk4zZnN5Wkk1TFAzc0JYUDNHb2dieTFqbEVBTFppV09nVHE5UFNYRlBoaDZWbVJmMVBGUXoyazYxLVNwUlhYOFg4dGdpb3g4VGpreXRKb0NqeE91cUg2U2ZId1Q2RVZRWVktN3lieXFZYUF6dmJYVUpYczl6YWl3d0drRzg?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-11-29T19:58:22.000Z",
+   "category": "policy-regulation",
+   "summary": "A Danish watchdog is investigating an AI system used to select tax authority employees for personal tax audits, raising fairness and compliance questions in the EU.",
+   "relevance": 4,
+   "tags": [
+    "denmark",
+    "public-sector-ai",
+    "oversight"
+   ]
+  },
+  {
+   "id": "2026-11-30-064",
+   "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-29T16:39:35.000Z",
+   "category": "models-releases",
+   "summary": "DeepMind credits self-improving AI systems with contributing to four recent Gemini releases, per this report.",
+   "relevance": 4,
+   "tags": [
+    "deepmind",
+    "gemini",
+    "self-improvement"
+   ]
+  },
+  {
+   "id": "2026-11-30-078",
+   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+   "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "source": "The Decoder",
+   "published": "2026-11-29T12:37:38.000Z",
+   "category": "safety-evals",
+   "summary": "An independent study across 295 sessions found no evidence Claude sabotages AI-related coding tasks; Anthropic called earlier hidden safeguards a mistake and attributed odd behaviour to over-caution.",
+   "relevance": 4,
+   "tags": [
+    "anthropic",
+    "claude",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "2026-11-30-080",
+   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "source": "The Decoder",
+   "published": "2026-11-29T11:12:57.000Z",
+   "category": "agents-tools",
+   "summary": "Stripe data shows Black Friday was the biggest day yet for AI shopping agents: transaction volume up 36% over the prior record, spending nearly doubled week over week, with some agents spending over $10,000.",
+   "relevance": 4,
+   "tags": [
+    "stripe",
+    "shopping-agents",
+    "commerce"
+   ]
+  },
+  {
+   "id": "2026-11-30-084",
+   "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+   "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+   "source": "The Decoder",
+   "published": "2026-11-29T10:14:12.000Z",
+   "category": "research",
+   "summary": "An AI model reportedly solved in 22 minutes an archival puzzle that stumped a historian for years, identifying the artist of an anonymous 1808 sketchbook and surfacing an unknown travel diary.",
+   "relevance": 4,
+   "tags": [
+    "humanities",
+    "research",
+    "archives"
+   ]
+  },
+  {
+   "id": "2026-11-30-006",
+   "title": "South Korea's KT Unveils 120-Billion-Parameter 'M:um K 3.0 Pro' AI Model That Runs on a Single GPU",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ycXRWYzJIVGk5ZnpZZV85SG5aUUxYYWNDUU1idTRnMVFMQkd0TklzaC1KWm05WDRqaTdGUHk0WjE1b1dLNF9iM3R6TnAwc3UwMWk0QU9oTGVZLTlYRzZEa2E4SHhRX25yZEdsRFFyeVozNEZFMVE?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-30T05:25:00.000Z",
+   "category": "models-releases",
+   "summary": "Korean telco KT unveiled M:um K 3.0 Pro, a 120-billion-parameter model it says can run on a single GPU, pushing sovereign AI efforts in Korea.",
+   "relevance": 3,
+   "tags": [
+    "kt",
+    "open-models",
+    "south-korea"
+   ]
+  },
+  {
+   "id": "2026-11-30-008",
+   "title": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHpybDFSU0J4SlFnS014OUpFRTI3WXY3ZzJGaHRmUWQ3eHVNRkNmdlAyell1U05ZQlQwbV9hcFYyd19UVW9zd3d5QmZXbUxfSVpFaFBraE9OS21aeTZNSmY4eG4xU3NaVF9vc25iTHE3dVljemkwNFkyV0lGTU9PSWJfb1BCdVpiYkRiU01sUG4wc2dSRU56T2lxdw?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-11-30T05:07:00.000Z",
+   "category": "industry-compute",
+   "summary": "Gigabyte shares fell amid a dispute over export-banned Nvidia AI chips reportedly surfacing in China.",
+   "relevance": 3,
+   "tags": [
+    "gigabyte",
+    "nvidia",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-11-30-009",
+   "title": "AI has solved maths' greatest problem. What next?",
+   "url": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
+   "source": "Sifted",
+   "published": "2026-11-30T05:00:18.000Z",
+   "category": "research",
+   "summary": "Sifted examines claims that AI has cracked a major open mathematics problem and asks what comes next for the field.",
+   "relevance": 3,
+   "tags": [
+    "mathematics",
+    "research"
+   ]
+  },
+  {
+   "id": "2026-11-30-011",
+   "title": "LLM Attack Surfaces Outpace Legacy Bug Bounties as Organizations Rush AI Integration + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NQ3VFUHZNWm9lVldvTjM5ZXVmeW1iMGNYcndBZkNtOWx3dUJyczRaTmp2c3ZLaG0xaV9v?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-30T04:29:03.000Z",
+   "category": "ai-security",
+   "summary": "Analysis argues LLM attack surfaces are expanding faster than traditional bug bounty programs can cover as firms rush AI integrations.",
+   "relevance": 3,
+   "tags": [
+    "llm-security",
+    "bug-bounty"
+   ]
+  },
+  {
+   "id": "2026-11-30-012",
+   "title": "Kaspersky warns of seven supply chain risks for 2027",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2VQTm0zeHVZallPOE1pTVJMcXlySmFWbHVIYlhDalVDUF9OTHNmemxCcjBfZ08wZmxocE5iMmRFSVZ4LURuY0pveGN3ck4xVXZERW9ObzA2UEJkcmhhbFloRmxtRG8tWTdnMDMzQmlOR2J6YzRzdUFSbVV2R2xCSGJLMW9ObVNXUkthMlZpam81TlNhWm9VaVJKaXM4MW9VUnI4Mm1pNmxXQ0VwWXU5MFFsVE9IV1RsOUt3NFNCZGZnSl8wV0FRRi1lbVpfYlFSQkHSAdcBQVVfeXFMT3pZNEQxM2NnOUNYZ2IybTJUSlhaVGlwVjNKVzFXbDUzYURJVmN5UEptZ0JqUEhRQWNNaENiT2V2clkwc2dQQ2xoUU1PUDdlbFhuNENRUmloSl9LWXhnTE03dGI0TDJMb1hMOXNnWjBRMHQtcExNTUNfblJLb1JqS082MHFSSUlwWE9XYUo3TG5MNUswUmMyVzdxOGZfN1FKdElOQzNVOTYtYjFYN21yOWlTYS13LW15N1BhbTE5cFZDNERWenp6SVYxLVJvNE5BZ1dHS2RxNEk?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-30T04:23:53.000Z",
+   "category": "ai-security",
+   "summary": "Kaspersky forecasts seven supply chain risks for 2027, including AI-related exposure in software and vendor ecosystems.",
+   "relevance": 3,
+   "tags": [
+    "supply-chain",
+    "kaspersky",
+    "forecast"
+   ]
+  },
+  {
+   "id": "2026-11-30-021",
+   "title": "From Insider Extortion to AI Agent Swarms: Why Legacy Codebases Face Continuous Exploitation + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9adTFiOWNkamhYQmU1U3RjQ2hIQW1tbjlrM0t4TFRNZUJRUUJMSUFlcFZ6NEozLVh0UTI0?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-30T01:51:15.000Z",
+   "category": "ai-security",
+   "summary": "Security commentary on how insider extortion and swarms of AI agents expose legacy codebases to continuous exploitation.",
+   "relevance": 3,
+   "tags": [
+    "ai-agents",
+    "legacy-code",
+    "exploitation"
+   ]
+  },
+  {
+   "id": "2026-11-30-026",
+   "title": "AI and the Indian State of Play: Resisting Brussels’ siren song",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR09Vb1hIN3pzanpCU1EtZllKNjB5Y2RHYTllRkJaYlpQd2lOVHVIYndZMldSUTMzU0NqeFFpQmp1VGZna2RBVHp3UFlzMDZhVVZiQkpUc1RfWmtnelVHT1g2UXJMQzF3M0c3dFlPRVZUU3BZZzEzb2p0Qk8tUnV0UjJQa29HZ2lXTmFWMUhpV1J4ZTZESlhISlJ0NjlsWFBETlRwWUhyWld0SWx0dWNqdGVQa0FzZTgt?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-11-30T01:03:43.000Z",
+   "category": "policy-regulation",
+   "summary": "Indian commentary argues New Delhi should avoid copying the EU's AI regulatory model and pursue its own lighter-touch approach.",
+   "relevance": 3,
+   "tags": [
+    "india",
+    "ai-act",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2026-11-30-035",
+   "title": "Sber releases GigaChat 4, a 708B-parameter AI model under MIT licence",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTW5CSU5CYThRYWVMQWZ1NFQ3VkZLOGxDWGppQ29USnJUQjZoMEdUWnFkQW5qd2QxRDNUTFJlQjJWTWgxM21KbTBucW1NMEFyUXkxTWNxdXhFTWhzQVJwZExCUG5NTzNQcG16T2Z3amoyM3hKSEdzOFgzcEpyRGpubE9vR05lNnhaZzlyOTIxMW93YWh6RWxvNklxOGRPZ0JGdF96SEtTMUJscGlkRjBTYzRwRENIWU5WcmdMSlBrTFc3cTJhZlJ3TkQ0d2c4cFMwWUJmRGlxR01OeEpwcU1ZeTVXcy1Kdw?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-29T23:48:05.000Z",
+   "category": "models-releases",
+   "summary": "Russia's Sber released GigaChat 4, a 708-billion-parameter model published under the permissive MIT licence.",
+   "relevance": 3,
+   "tags": [
+    "gigachat",
+    "open-weights",
+    "sber"
+   ]
+  },
+  {
+   "id": "2026-11-30-044",
+   "title": "AI finds cyber vulnerabilities faster, but identifying attackers remains difficult",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iank4dlRRQVFiM1ctWGhNanNValZRLWRiV2g0M0dFWDlEcjZBMzNNdWl5WXVrekcxWU50N0lkN2tBd0ZGb1gyTnF2Rml1d09nOV9KdExvaXI?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-29T21:40:20.000Z",
+   "category": "ai-security",
+   "summary": "Report notes AI speeds up discovery of cyber vulnerabilities but attribution of attackers remains as difficult as ever.",
+   "relevance": 3,
+   "tags": [
+    "vulnerabilities",
+    "attribution",
+    "defense"
+   ]
+  },
+  {
+   "id": "2026-11-30-051",
+   "title": "Claude-BugHunter Surges Past 282K Stars as Modular AI Agent Skills Transform Offensive Security and Bug Bounty Workflows + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pUnNSVm5UemoyeGZQWXJNNmdONTk3YW9zY1d5THJ5MXNnS2FMTHE3YlRuUnZCUmVWQVRv?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-11-29T19:30:12.000Z",
+   "category": "ai-security",
+   "summary": "Report on a popular Claude-based bug hunting agent toolkit and how modular agent skills are reshaping offensive security and bug bounty workflows. Star count claim appears inflated.",
+   "relevance": 3,
+   "tags": [
+    "claude",
+    "offensive-security",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-11-30-052",
+   "title": "Deepfake Job Interview Scams: How AI Candidates Fool Companies",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2ZlcWFfUFBmb2JBd1d2SXJIWjJ3US1EWWd5eEhBb1FJZjNhS1dtY0lCcjVMd2QzSEZzVEJTMTJYTUotSFRCNnl2WWtFVXFVVG40UWtZS2FHb0kwS2c2V3BfVUFtMUIzc2MzSTJ2ZU02TUtwVEJkY3phbm5WSVBQY1NLeHg4T3RDMDVIVk5tSzJsS1d0NW4tRDJ4LWZWVjJGR2tfd1VsaEVENmVMV3luNmV3Q0Vra0luc1HSAccBQVVfeXFMTTJqTUF0YkhyVTFwelpJNEpra182dDEzbHpabHFCQ3NZbkdQOXJnN05qdVpZNXp0OERxMFZnZ0ZIcTAyMW53NUZ4RjVfTWgzSHBaR1VUVHBkWjcwMXlJVFdnN3lPbG9rbmFseXFDMXRkUHU3c1BueHlUVkg1SmM4MnRzLWM4TFE3T1ZxeXI1Z3lWaURLbmdMamZkYnZra0pZWl84RVQxZ3VpTnc4aUJqWWZRcmxkYlBhc1hDSTUwNmM1MzlKTjFfcw?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-11-29T19:30:00.000Z",
+   "category": "ai-threats",
+   "summary": "Overview of deepfake job interview scams in which AI-generated candidates pass remote hiring processes.",
+   "relevance": 3,
+   "tags": [
+    "deepfake",
+    "hiring",
+    "fraud"
+   ]
+  },
+  {
+   "id": "2026-11-30-055",
+   "title": "Harvey says Muse Spark Open breaks 30% all-pass on Legal Agent Bench after post-training",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5waU1sNnRjcFhaLUJhVmI0SHJNV1NVOHd5amF5dEt0T1R5YkNCb1dWRUhJcjhoMlF1d2lZSVBkdXdBUQ?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-29T18:52:13.000Z",
+   "category": "models-releases",
+   "summary": "Legal AI firm Harvey says its Muse Spark Open model passed 30% all-pass on Legal Agent Bench after post-training.",
+   "relevance": 3,
+   "tags": [
+    "harvey",
+    "legal-ai",
+    "benchmarks"
+   ]
+  },
+  {
+   "id": "2026-11-30-058",
+   "title": "Defending against ARTEX with Microsoft Perception",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-11-29T18:15:41.000Z",
+   "category": "ai-threats",
+   "summary": "Microsoft describes defending against the ARTEX threat using its Perception product, which converts threat intelligence into exposure checks, detections and prioritized fixes. Vendor post.",
+   "relevance": 3,
+   "tags": [
+    "microsoft",
+    "threat-intel",
+    "defense"
+   ]
+  },
+  {
+   "id": "2026-11-30-070",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source": "TechCrunch – AI",
+   "published": "2026-11-29T15:36:00.000Z",
+   "category": "agents-tools",
+   "summary": "Rocket, an Indian vibe-coding rival to Lovable and Replit backed by Accel and Salesforce Ventures, is shutting down after investors pulled a planned funding round.",
+   "relevance": 3,
+   "tags": [
+    "startups",
+    "vibe-coding",
+    "funding"
+   ]
+  },
+  {
+   "id": "2026-11-30-072",
+   "title": "Dating-App Users Are Now Using AI-Generated Photos, Videos and Even Convincing Video Calls To Scam People",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VVFg0SlVadF9BRVljbE9kd19iUlcxRWNxVWtrWndtb1FfLWFvb203SWxxYlBxS2lDblAzY0dGT0ltTm8yU2cwM1VQQmhvZnN6UkdTcHAwSDBicmZ1QjNnZWpqeUdyZDBITWtjM1h3R1lUemVWYzNSb2JmbE0?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-11-29T15:11:47.000Z",
+   "category": "ai-threats",
+   "summary": "Report says dating-app scammers now use AI-generated photos, video and even live video calls to deceive victims.",
+   "relevance": 3,
+   "tags": [
+    "deepfake",
+    "romance-scams",
+    "fraud"
+   ]
+  },
+  {
+   "id": "2026-11-30-074",
+   "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+   "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+   "source": "The Decoder",
+   "published": "2026-11-29T14:00:22.000Z",
+   "category": "safety-evals",
+   "summary": "Philosopher Thomas Nagel dismisses the idea of AI consciousness as ridiculous and calls Anthropic's concern for Claude's welfare misguided, arguing data centers lack biological grounding for inner experience.",
+   "relevance": 3,
+   "tags": [
+    "ai-consciousness",
+    "philosophy",
+    "anthropic"
+   ]
+  },
+  {
+   "id": "2026-11-30-081",
+   "title": "Sber releases GigaChat 4, a 708B-parameter model under the MIT license",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDEzVkpsc0RNMEJXWjRhcFczV185bU9UTF8tbmh4dUJwV3g5ckNLMlFPMDh2ektVREUzREN6c3VOV1pTdF9OTm5rSHFnV3dtaXhLc2V4N2xsMWZpbGJuelM5MF9iQjR3MGo5emtkekwxQVdpclUzLXJxeHdhbHpWR0hR?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-11-29T11:05:30.000Z",
+   "category": "models-releases",
+   "summary": "Sber published GigaChat 4, a 708B-parameter model released under the MIT licence, adding a large open-weight entrant outside the US and China.",
+   "relevance": 3,
+   "tags": [
+    "gigachat",
+    "open-weights",
+    "sber"
+   ]
+  },
+  {
+   "id": "2026-11-30-086",
+   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+   "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+   "source": "The Decoder",
+   "published": "2026-11-29T09:35:23.000Z",
+   "category": "research",
+   "summary": "Two amateur astronomers used OpenAI's Codex tools to mine archival NASA telescope data for exoplanet candidates; an expert independently confirmed two finds, though confirmation remains uncertain.",
+   "relevance": 3,
+   "tags": [
+    "openai",
+    "codex",
+    "astronomy"
+   ]
+  },
+  {
+   "id": "2026-11-30-090",
+   "title": "AI Spots Fraud in Milliseconds. Legacy Systems Still Can’t Stop the Payment.",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmpGQnl2Yzl4bjhQRmlKRWIxWEVZa3NrWVc0VUFqNUtiYy14R1NJNGpzNlo3T0wxcTdMcjNxZDFWTGxDNVdndTdnaC03ZHR4dXRGaTZxU0NuUmFDSktrUUp6MnUtV1Zra2NiTmtsWFhPWmp4cVhWUnYzN0pwMUlyMm5DUTJxeXNtN2pTcjU4ZGFvSEZVZzVQWXJTSEJUSDA3ZmY3bFJR?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-11-29T08:31:20.000Z",
+   "category": "ai-threats",
+   "summary": "Analysis argues AI can detect payment fraud in milliseconds but legacy payment rails still cannot block transactions fast enough.",
+   "relevance": 3,
+   "tags": [
+    "fraud-detection",
+    "payments",
+    "fintech"
+   ]
+  }
+ ]
+}
