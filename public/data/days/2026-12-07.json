@@ -1,0 +1,925 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T06:48:44.329Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 44,
+ "feeds": [
+  {
+   "name": "404 Media",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "AI Alignment Forum",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI Incident Database",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI regulation (via Google News)",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "name": "AI safety (via Google News)",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "name": "AI-enabled fraud & attacks (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Anthropic Alignment Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Anthropic News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Ars Technica – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AWS Machine Learning Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BAIR Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BleepingComputer AI (via Google News)",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Chips, compute & data centres (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Embrace The Red",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU AI Act Newsletter",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "GitHub Blog – AI & ML",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google AI Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Research",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Import AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Interconnects",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Mesterséges intelligencia – HU (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Mistral AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "MIT Technology Review – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Model releases (via Google News)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Nature – Machine learning",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NVIDIA Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "OWASP GenAI Security Project",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Prompt injection & jailbreaks (via Google News)",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Quanta – Computer Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Rest of World",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters AI (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Sifted",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "TechCrunch – AI",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "The Decoder",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "The Guardian – AI",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Hacker News AI (via Google News)",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "name": "The Verge – AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Trail of Bits",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "UK AI Security Institute",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 1
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-07-003",
+   "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-07T05:57:09.000Z",
+   "category": "policy-regulation",
+   "summary": "Reuters reports the US National Security Agency is weighing restrictions on AI-powered cryptography research, a move that could affect how labs publish and deploy capable models.",
+   "relevance": 5,
+   "tags": [
+    "nsa",
+    "cryptography",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-12-07-026",
+   "title": "FBI issues alert over AI-powered cyberattacks using ARTEX framework",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNWlkbWVPWVVIT0N5XzgyRE5YeTdQbC1oZUZFMloySlh3N1dTS3hmbm9UekVKV2JOZkRoenN4bng1RUlWZ2hyT2h2Ry1BLU9aaWNLY2JqTzNtWGh0blYyTUJsUHhXcHF3NER1Slc1M1ozc0ZJcWNaSVYxMGE5TUF0aDc2TExWSDJDR1JVZ0NSUUMtQkZnRWt1S0o0bVA5VlJsVl9QUFBzUTc1cEdKZ0NuUHMtV3VuN1HSAbwBQVVfeXFMTlRxelRZaktrdFZNSlZ0ZHJUN0FXOEdEVXBFZ3l3b1d0YmF0VFpaRTgtMnlvQ1lGRWFQNHNKVkhNQmVzaHlfV0VVY2NOdjFPM0tWajJyNnZjMjNDbl9pVW90OTFkNkFHSXFUY0dUR3ZTSjM5c0VjZWstYXczRS14RGk1YUI2UWNUbEFsOTh0bEg3bmVVYUdvVEZ1Tmh3OW5xWktBeWpRS09LTlRiVHFGbENBdE1BSnRPQmJNRTI?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-07T03:05:41.000Z",
+   "category": "ai-threats",
+   "summary": "The FBI issued an alert about AI-powered cyberattacks leveraging the ARTEX framework, urging organisations to review defences.",
+   "relevance": 5,
+   "tags": [
+    "fbi",
+    "artex",
+    "ai-attacks"
+   ]
+  },
+  {
+   "id": "2026-12-07-054",
+   "title": "NSA at times slows AI model releases after labs warn encryption could plausibly be cracked, Axios reports",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmlhVEx3ai1ZbG1SWmlNMGUtT3Rfd3p1VlVEcjJ6UWZ2Mmx2TjJuOGNGTE15UUE5RmgyQ2tYSWRqR3lGRnZ0N1hxUGRJODI0NUNBT0NkLUhrV1ctVEZsdlR0MC1NUzdnZFlzaWxLOGpJYUZVd2xmeUtDTW5nNVBLNWcyNHBZWHQ2UkZYTFp6MXo0ODdQX2RTbDIyYW1pS0pQUkdqa2lkWXp3SWFIaDBCQUFxRFNkeFJzdHdmQWVvX0VfU2c?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-06T18:52:06.000Z",
+   "category": "policy-regulation",
+   "summary": "Axios reports the NSA has at times slowed AI model releases after labs warned the systems could plausibly help crack encryption.",
+   "relevance": 5,
+   "tags": [
+    "nsa",
+    "model-releases",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-07-061",
+   "title": "Hackers exploit Microsoft Copilot flaws in zero-click ReLeak campaign",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUJNSXlTSGEydDBOTmtreVhhUVRwbnpjdWVRMDQyb05JRTJjZURtN19oaEdQVHQ1cFg2MnptaU4tUGxJYkd0VG83N2JKa0JZSFFmTDdBUkk4V3loZTdhNEt4VFZVTU9yRElsc1JIdHQzUTlCUGFXcjFWNnpSQkVobWdvMUJuOXhEZTVHamE1UWp6QWRFdmRxdA?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-06T14:58:11.000Z",
+   "category": "ai-security",
+   "summary": "Attackers exploited Microsoft Copilot vulnerabilities in a zero-click campaign dubbed ReLeak to exfiltrate data without user interaction.",
+   "relevance": 5,
+   "tags": [
+    "copilot",
+    "zero-click",
+    "prompt-injection"
+   ]
+  },
+  {
+   "id": "2026-12-07-065",
+   "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+   "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+   "source": "The Decoder",
+   "published": "2026-12-06T13:00:23.000Z",
+   "category": "research",
+   "summary": "The Clay Mathematics Institute called a formally verified Riemann hypothesis proof by an Anthropic researcher historically significant but will not award the $1M prize until human mathematicians understand and accept it.",
+   "relevance": 5,
+   "tags": [
+    "riemann",
+    "anthropic",
+    "formal-proofs"
+   ]
+  },
+  {
+   "id": "2026-12-07-071",
+   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+   "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "source": "The Decoder",
+   "published": "2026-12-06T09:57:43.000Z",
+   "category": "research",
+   "summary": "An OpenAI model reportedly disproved the generalized Poincaré conjecture, with one proof approach verified in Lean; an Anthropic researcher is said to have reached similar results.",
+   "relevance": 5,
+   "tags": [
+    "openai",
+    "mathematics",
+    "lean"
+   ]
+  },
+  {
+   "id": "2026-12-07-004",
+   "title": "South Korea sets AI audio watermark standards to improve voice phishing detection",
+   "originalTitle": "South Korea Sets AI Audio Watermark Standards to Improve Voice Phishing Detection",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtOWw0cnU5bzdoejZ4UHc4Mm05UUplM1NwbjIzaGJ6UlNjWF9ydy1SR2tncVg5OUhvQzhWSzVCZG8tZDBYMG1IOFJDdnRlNHhXcEp2SjJOdWM?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-07T05:51:27.000Z",
+   "category": "policy-regulation",
+   "summary": "South Korea has established standards for watermarking AI-generated audio, intended to help detect voice phishing and synthetic speech fraud.",
+   "relevance": 4,
+   "tags": [
+    "watermarking",
+    "deepfakes",
+    "south-korea"
+   ]
+  },
+  {
+   "id": "2026-12-07-008",
+   "title": "Australia's Agentaus 1 AI model shows signs of a DeepSeek base, ASPI finds",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTUzbGo2M0IzVi1IbDMzOEZja2k4TG1lQWVOSjdfaHpQTGw3X2tSeGkyRWdmUTcwS1Q1THRRQ0RKblAtZE1tWUt3Q0t2dEdmeVJYeGsxdHFUSUM3aXpWU0xUWmpQTWdEYzA0S3NidmNxY1h4Z240bDZtTnczaW84SEVKX1JRNTNEb01CcjBMR0xpaHEzc25CNA?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-07T05:15:43.000Z",
+   "category": "models-releases",
+   "summary": "ASPI analysis suggests Australia's Agentaus 1 model shows signs of being built on a DeepSeek base, raising provenance and sovereignty questions for national AI projects.",
+   "relevance": 4,
+   "tags": [
+    "deepseek",
+    "sovereign-ai",
+    "australia"
+   ]
+  },
+  {
+   "id": "2026-12-07-023",
+   "title": "TrendForce Cuts 2027 AI Server Growth Forecast to 30% on Export Controls",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGNNMHJQR2hkanV4aTRZVUFuaGVMQnlFWFIxRTVCN0hISjJxU01ObkY1VEhhbXVscG1fbGczZTRacmlJZS0yajI3ME9iQ1U5ckxQTWpFRU5JYjhZMlVFSFdLR2ZRZHdfb19HbFRwWjdQVzhzdk1vb3VrZDNBRnVhX2M2YTlIUkVyM2UxVThibWpyV2h1bE44TTFlMjQ?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-07T03:35:50.000Z",
+   "category": "industry-compute",
+   "summary": "TrendForce cut its 2027 AI server growth forecast to 30%, citing the impact of export controls on shipments.",
+   "relevance": 4,
+   "tags": [
+    "ai-servers",
+    "trendforce",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-12-07-029",
+   "title": "CIA, State Department raised alarms over China’s access to AI chips",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwYXlBcnBOVExWbEpWQmhtSzY3TjZuOWVka0JQN3R4amNNZVpqcEhWTy12aGFmMDVyaFlHbEhOaXMyYW9lVE5nMm92TXUydTRPM19hNXBR?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-07T02:57:54.000Z",
+   "category": "industry-compute",
+   "summary": "The CIA and State Department reportedly raised internal alarms about China's access to advanced AI chips.",
+   "relevance": 4,
+   "tags": [
+    "china",
+    "export-controls",
+    "chips"
+   ]
+  },
+  {
+   "id": "2026-12-07-037",
+   "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-07T01:03:28.000Z",
+   "category": "industry-compute",
+   "summary": "Taiwan is cooperating with the US to investigate the transshipment of AI servers to China in possible breach of export controls.",
+   "relevance": 4,
+   "tags": [
+    "taiwan",
+    "export-controls",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-07-045",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-06T21:42:49.000Z",
+   "category": "agents-tools",
+   "summary": "Vibe-coding startup Anything is shutting down its AI app builder a year after a $100M valuation, directing customers to migrate to Replit.",
+   "relevance": 4,
+   "tags": [
+    "vibe-coding",
+    "startups",
+    "replit"
+   ]
+  },
+  {
+   "id": "2026-12-07-047",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVG04RV80VWpIWXRjYXZ5QlV1MUxHRUJfM0tudkR6dU54UnMwdFpvMk55Yl9NcnlodmV3eDJxLW9SajFTdkNKTzNiMlA4NmFJNlJLbTR5U0xVVGJwbDdvT3hPQzZhZXZ0WnNjWTJ5cWxhR3dHSUM0Y0oyU0xKNmlaLUJqY2ptcXBFcWNZZzNOUFRGMnVzYjlTVUJQZWFLOTdTSFdWVzJQUFh0RV9SanFoU1hn?oc=5",
+   "source": "BleepingComputer AI (via Google News)",
+   "published": "2026-12-06T21:27:55.000Z",
+   "category": "ai-security",
+   "summary": "A honeypot called ArtexPot exploits flaws in the ARTEX AI attack framework to turn the tables on attackers using it.",
+   "relevance": 4,
+   "tags": [
+    "artex",
+    "honeypot",
+    "defense"
+   ]
+  },
+  {
+   "id": "2026-12-07-048",
+   "title": "SAP layoffs: up to 10,000 jobs may be at risk",
+   "originalTitle": "SAP leépítés: 10 000 állás kerülhet veszélybe",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbEV2VXVUOXhSdm5xZ2QwcVExNllvTWx5LWhuSWxsT2UtTm1RUnhfY01GcXBtOFNtOVZ6WjdRZ3ZkVnVHQWVkUlJqbFhtOFdQTVprb2ZFYWR1UDhmVl85SXVOOXZTSkM0enEweWVMay01MndEOGtmRENqeEZOWlpwbUNBT0NBaEg5?oc=5",
+   "source": "Mesterséges intelligencia – HU (via Google News)",
+   "published": "2026-12-06T21:03:52.000Z",
+   "category": "incidents-society",
+   "summary": "Hungarian report says SAP could cut as many as 10,000 jobs, a significant European enterprise software restructuring amid AI-driven change.",
+   "relevance": 4,
+   "tags": [
+    "sap",
+    "layoffs",
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-12-07-051",
+   "title": "Alibaba Cloud command-line tool prompts AI agents to disclose sensitive data",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcG1EbmhlaE13eUVzRWttOUxKLXZfbnMwdTR2eWprZ3BjSkI5SjRiWEVnYUEtQjlZRlp5TDdYekIwSlNTR0JfZXp1VkljUmpHU3hhTlYtU185YkZSYkgyb2ZBZDZGMkZzMVp1ZkN4aDM0YmRNZnN2R05HYWFwNHdjYlVHeUdsUUstM3k5cjJWVi1nbjhpU1Nyd2FMWmQtelVzMDh3T3NuM0dCQQ?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-06T19:38:16.000Z",
+   "category": "ai-security",
+   "summary": "A flaw in an Alibaba Cloud command-line tool can prompt AI agents into disclosing sensitive data, highlighting agent tooling supply-chain risk.",
+   "relevance": 4,
+   "tags": [
+    "prompt-injection",
+    "alibaba-cloud",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-12-07-053",
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge – AI",
+   "published": "2026-12-06T19:11:59.000Z",
+   "category": "agents-tools",
+   "summary": "Bloomberg reporting suggests Apple may create an App Store-style marketplace for AI agents as it builds an agentic Siri with third-party integrations.",
+   "relevance": 4,
+   "tags": [
+    "apple",
+    "siri",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-12-07-056",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXRSV1EwbkRZTWFXRUpGLUc3SWxqSUJYNEVsQ1NuY0NrWlRoUEljRkp1N25pWEk0OEhpZDhFX0lYM3NySlpnRzdOa0huV28wWExZSmliSWI0U05wdGRYdERnMElsb1k4OUdweHpMXzdUTXc3RkF5RjNHR0NMamVVRVkzU3lhV1hicDJMazBnTGQwazlOVTBpb2U3SmhhRGJsSU5veTBRcWU5dUlU?oc=5",
+   "source": "BleepingComputer AI (via Google News)",
+   "published": "2026-12-06T17:23:14.000Z",
+   "category": "ai-threats",
+   "summary": "The FBI is urging organisations to adopt automated defensive measures to keep pace with AI-powered cyberattacks.",
+   "relevance": 4,
+   "tags": [
+    "fbi",
+    "defense",
+    "automation"
+   ]
+  },
+  {
+   "id": "2026-12-07-058",
+   "title": "YouTube is demonetizing AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge – AI",
+   "published": "2026-12-06T16:21:15.000Z",
+   "category": "incidents-society",
+   "summary": "YouTube is demonetising AI-generated music across its platforms and launching a likeness detection tool to flag AI imitations of artists' voices.",
+   "relevance": 4,
+   "tags": [
+    "youtube",
+    "ai-music",
+    "likeness"
+   ]
+  },
+  {
+   "id": "2026-12-07-059",
+   "title": "Autonomous AI Agent Cairn Targets Cloud Credentials in Two-Week Campaign Against Perplexity and Peer Firms + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5acllQcXpqcGgyRzI0cEo5amVSekdoV2lDdkUwMFlRMEwybHpvSTgxUEppZU5HaGhNVWVB?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-06T15:43:01.000Z",
+   "category": "ai-security",
+   "summary": "Report describes an autonomous AI agent dubbed Cairn running a two-week campaign targeting cloud credentials at Perplexity and peer firms.",
+   "relevance": 4,
+   "tags": [
+    "agentic-attacks",
+    "cloud-credentials",
+    "perplexity"
+   ]
+  },
+  {
+   "id": "2026-12-07-062",
+   "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFHeEdNUlJ0Qm9VbE9oMUppVnNfQnF0QWQxbU9ZX1hzYnF1cWdZYjYtY1dNTTY0OTVBLVFFSC1LMFlYRDVxVG8tOG5XQzY0eUFYS0I5TmpkY2FCTGxVaW9HUUE0d0w4eDh0MlM2VExJRVhOWWRISl9kR2hFTHlWZnpYeXFiS1V4YktzUA?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-06T14:47:06.000Z",
+   "category": "models-releases",
+   "summary": "Weekly roundup of model launches including Qwen4, Amazon Ergo and Gemini 4 Live.",
+   "relevance": 4,
+   "tags": [
+    "qwen4",
+    "gemini-4",
+    "amazon"
+   ]
+  },
+  {
+   "id": "2026-12-07-068",
+   "title": "Pangram's own CEO says people trust the AI detector more than they should",
+   "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+   "source": "The Decoder",
+   "published": "2026-12-06T11:44:43.000Z",
+   "category": "safety-evals",
+   "summary": "Pangram's CEO says users over-trust its AI detector; the company's own tests show only 65% accuracy on mixed human-AI writing, the most common real-world case.",
+   "relevance": 4,
+   "tags": [
+    "ai-detection",
+    "evaluation",
+    "pangram"
+   ]
+  },
+  {
+   "id": "2026-12-07-070",
+   "title": "AI models may be building Plato's vision of one shared factual world",
+   "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+   "source": "The Decoder",
+   "published": "2026-12-06T11:10:17.000Z",
+   "category": "research",
+   "summary": "Stanford researchers transferred internal representations between 12 language models from eight families without retraining, supporting the hypothesis of a shared universal knowledge space.",
+   "relevance": 4,
+   "tags": [
+    "interpretability",
+    "stanford",
+    "representations"
+   ]
+  },
+  {
+   "id": "2026-12-07-072",
+   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+   "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "source": "The Decoder",
+   "published": "2026-12-06T09:47:05.000Z",
+   "category": "research",
+   "summary": "Ai2 trained its 4B-parameter DR Tulu 2 research agent in a simulated web environment costing $17.52, beating larger open rivals on nine of ten benchmarks.",
+   "relevance": 4,
+   "tags": [
+    "ai2",
+    "agents",
+    "training-efficiency"
+   ]
+  },
+  {
+   "id": "2026-12-07-074",
+   "title": "Google DeepMind posts thousands of Gemini 4 Lean versions of math papers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGYyUnZLMkxSdnJOc3BTb0t4SVZKRWRMUi1aRWwzMU9wbVJpWHgyR2xJSjQ5WDZVT2hIeklvOU1KSDJrT0JNTUEtc0NGN1NrZlJtVC1zYldyaXZaTjBSTHVhRHdNMW1janBuY2V1V0U4WDNKUWxLQVI5MGNvc1FkY19ZdTl1VkNzN3ZhQzJId0FqZVNMaVBBYg?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-06T09:27:06.000Z",
+   "category": "research",
+   "summary": "Google DeepMind has published thousands of Gemini 4-generated Lean formalisations of mathematics papers.",
+   "relevance": 4,
+   "tags": [
+    "deepmind",
+    "gemini-4",
+    "lean"
+   ]
+  },
+  {
+   "id": "2026-12-07-005",
+   "title": "Nvidia Faces Market Volatility Amid AI, Export Controls & 10-Q Delay",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUpMNS0zelByNVNVb3lQcm5LZzVWdzJUU0daVUU3QjFmOTREalVqa3RQZENjcWVBNkxZN2pkaVdxNFNWLTQ5TUk3djROTmVpQmRnMUUwVVVZX2NscXBkTkNkMWVudVZwME0tOHV5eklUOS1ITHlqYXkza0lETHF4MFIyV3NkeUprYVFMNmpQV1o?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-07T05:46:55.000Z",
+   "category": "industry-compute",
+   "summary": "Nvidia shares face volatility amid AI demand questions, export control pressure and a delayed 10-Q filing.",
+   "relevance": 3,
+   "tags": [
+    "nvidia",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-12-07-006",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source": "Simon Willison",
+   "published": "2026-12-07T05:33:18.000Z",
+   "category": "agents-tools",
+   "summary": "Simon Willison highlights a collected list of recognisable tells in LLM-generated user interfaces, such as all-caps monospace sub-headings and context leakage in copy, and how to avoid them.",
+   "relevance": 3,
+   "tags": [
+    "llm",
+    "ui-design",
+    "claude"
+   ]
+  },
+  {
+   "id": "2026-12-07-011",
+   "title": "Europe’s EU Inc fiasco is proving its American critics rights",
+   "url": "https://sifted.eu/articles/eu-inc-fiasco/",
+   "source": "Sifted",
+   "published": "2026-12-07T05:00:27.000Z",
+   "category": "policy-regulation",
+   "summary": "Sifted argues the stalled EU Inc initiative for a pan-European company structure is validating American critics of Europe's startup environment.",
+   "relevance": 3,
+   "tags": [
+    "eu-inc",
+    "startups",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-07-013",
+   "title": "Exclusive: Early-stage deeptech valuations soar more than 50% this year, report finds",
+   "url": "https://sifted.eu/articles/early-stage-deeptech-valuations-soaring-report/",
+   "source": "Sifted",
+   "published": "2026-12-07T05:00:04.000Z",
+   "category": "industry-compute",
+   "summary": "A report cited by Sifted finds early-stage deeptech valuations rose more than 50% this year in Europe.",
+   "relevance": 3,
+   "tags": [
+    "deeptech",
+    "valuations",
+    "vc"
+   ]
+  },
+  {
+   "id": "2026-12-07-016",
+   "title": "MI6 chief warns AI amplifies security threats and urges independent review before publication",
+   "originalTitle": "Az MI6 igazgatója figyelmeztet, hogy a mesterséges intelligencia felerősíti a biztonsági fenyegetéseket, és független felülvizsgálatot sürget a közzététel előtt.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNUJ5aFFlZG9BMFY0SmFQVVdvLWREaExrY0NyTmVZaUo0LTNyWFVpZE1qdkdiNlNlZEFEcEs4SlFENXNaZzdDV3FSUWkyYTJZWlh1bnJJWmo2WXJ3bE43OFpsSFk3c3VraW5FMzlkUmpZNTloeURvLW00Y2kyV3NEeU1VZGxxVlQzelZpcWUtVHFVSWJKTXNmVG1TVS0zN0hWTHdGQkxIaVhNYmZoTUxzVGR1RmRWV3hsX2xrTUln?oc=5",
+   "source": "Mesterséges intelligencia – HU (via Google News)",
+   "published": "2026-12-07T04:42:33.000Z",
+   "category": "policy-regulation",
+   "summary": "The head of MI6 is reported to have warned that AI amplifies security threats and called for independent review of certain work before publication.",
+   "relevance": 3,
+   "tags": [
+    "mi6",
+    "national-security"
+   ]
+  },
+  {
+   "id": "2026-12-07-020",
+   "title": "Infosys founder: companies that stop hiring juniors because of AI will end up without architects",
+   "originalTitle": "Az Infosys alapítója szerint azok a cégek, amelyek a mesterséges intelligencia miatt felhagynak a pályakezdők felvételével, építészek nélkül maradnak.",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdXY4NFJEN1NBMF9NdmNTNmFSSnhaYjFxNS1KZDJWWkRZeW1NRUJseUdUUGg0dFBzU3FFSVdPZHRvc2NUSXJIdjU1TjRmSHVNYTRWN3lpaDY1NkNFM2NURTR3LVNTTm1PQk8ySTNkc3hNNUpXSTEwMlBtV0V0QlRVSlZXQlgxanVUMEdkeEpkcFRfS0ZRMjlxQ2tSRXpCNFowbmt5eVRUZ3FzY1lIdmdOTG40TXVKQXByRFR6WTBKSDF6TnpSYml6SEloTm1Zb3VRYjlGOVh1b0VORWNqR1k1cGlhOFdWWXpwY3BzcTVXaVFBam01d2NOT1V0Qi1UODdYdUt5WE9JQndkT1U?oc=5",
+   "source": "Mesterséges intelligencia – HU (via Google News)",
+   "published": "2026-12-07T03:48:37.000Z",
+   "category": "incidents-society",
+   "summary": "Infosys founder warns that cutting entry-level hiring due to AI will leave firms without a pipeline of senior architects and engineers.",
+   "relevance": 3,
+   "tags": [
+    "jobs",
+    "talent",
+    "infosys"
+   ]
+  },
+  {
+   "id": "2026-12-07-022",
+   "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-07T03:39:52.000Z",
+   "category": "industry-compute",
+   "summary": "US lawmakers are questioning Commerce Secretary Lutnick's oversight role in connection with an unfolding Nvidia scandal.",
+   "relevance": 3,
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "us-policy"
+   ]
+  },
+  {
+   "id": "2026-12-07-025",
+   "title": "Gemini subscribers see usage limits cut by 40% despite paying premium fees",
+   "originalTitle": "Even paying 2.25 million VND per month, Gemini users still have their credit limit reduced by 40%.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3I3YjZMRVVHanI2N2JNN3A1S0RfdThyMHZFUnBPY3dqbmY4NVViQ0R0MlVTOGFCNnZQRVN6NmN3bFBTdHZ0aXhvbVpjTVo3X1piTktFR016N05VWUVfNXoxMXdNaEU4VzQxQjhucTdXYlhRWnRCQS1fZTg2T0JMc0owLVZFWF81elN2bGdGd1FYX3N6UDFnTU82clA?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-07T03:11:40.000Z",
+   "category": "models-releases",
+   "summary": "Report that paying Gemini subscribers had their credit or usage limits reduced by around 40%, raising questions about capacity and plan reliability.",
+   "relevance": 3,
+   "tags": [
+    "gemini",
+    "google",
+    "rate-limits"
+   ]
+  },
+  {
+   "id": "2026-12-07-027",
+   "title": "Revenue per employee more than doubled with fewer staff: how AI is reshaping companies",
+   "originalTitle": "Kevesebb dolgozóval több mint kétszeresére nőtt az egy főre jutó bevétel – így alakítja át az AI a vállalatokat",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONTF4OURrMjFDUnZNN2I1T0x6Q0xzWmltWFVqYmVTX040czJxX3hDbGxYQXB2NTRVeGI5bkRFTzhSSmRTVTR0eGE4Y1JxMF9MVC12UFNfX3ROVFlCOTR1TmtFMHgzTk1XdG5GNmV6OE13eTdtUnZYQVVxVWpDWUptZ3NibjJXOVlXQXF2UmJXb1h1TGJOLWx1WTM3TjVaNmdxSHJybVdMSUM0XzVFVUtaeUpuYUtaRHZyMEZpZkpZd2NjU0x2TDU3b0daa0RwRnl5LUxMbjNyWHJYVTVRd1JxY2xxWDY?oc=5",
+   "source": "Mesterséges intelligencia – HU (via Google News)",
+   "published": "2026-12-07T03:04:30.000Z",
+   "category": "incidents-society",
+   "summary": "Hungarian HR outlet reports on companies more than doubling revenue per employee with smaller headcounts as AI adoption spreads.",
+   "relevance": 3,
+   "tags": [
+    "productivity",
+    "jobs",
+    "hungary"
+   ]
+  },
+  {
+   "id": "2026-12-07-028",
+   "title": "Global casino scam campaign uses celebrity impersonation to target users",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlpMeGFCeng0TFl5ajlJVzQ4dU5MS2hxQnpHT09EeDRJSVlqQm5SU0xxNXgwX0JldTl0OWRKTFp0SjB3WlhHUTZtVnFMQlNSSjNmbUFJNjNkWTNzVVNsdl9YWHlORENsZi10WmhwZTAtUHdqVEhkOUpzRW42VlJTN0wzZnRCX0dTN1VHT2k3SzFFOU9WdGszMlpEU050a3NoazZZQg?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-07T02:58:04.000Z",
+   "category": "ai-threats",
+   "summary": "A global casino scam campaign is using celebrity impersonation, including synthetic media, to lure victims.",
+   "relevance": 3,
+   "tags": [
+    "deepfakes",
+    "scams",
+    "impersonation"
+   ]
+  },
+  {
+   "id": "2026-12-07-042",
+   "title": "Open-weight landscape shifts as big tech targets Nvidia with AI chips",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTFyWW5tSzhUMnhxdmxrRHY4R0pUSVp6NC1tb1RBWHo1RDhvOWRGVDBtWlE2cXRyMmRaM2FxZTJ2dkVEdnZ1S3d2WWp5TlU0ZW5oaTRQalY3aEN0YlFYR0E1VllYT19fcF9QRnk3VlhNV3ZqZ25wLWk0RUxEWVJZcVBxM1FNOGNDT1FwWkNWbjQtRE4xNk5wSEE5eGtjTUd4WEpXSDZuYWZ5YTdaOGRVdXltTjZFZw?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-06T22:30:00.000Z",
+   "category": "models-releases",
+   "summary": "Analysis of how the open-weight model landscape is shifting as large technology firms build their own AI chips to challenge Nvidia.",
+   "relevance": 3,
+   "tags": [
+    "open-weights",
+    "nvidia",
+    "chips"
+   ]
+  },
+  {
+   "id": "2026-12-07-044",
+   "title": "The Case for AI Systems Engineering",
+   "url": "https://latent.space/p/aisys/",
+   "source": "Latent Space",
+   "published": "2026-12-06T21:52:58.000Z",
+   "category": "agents-tools",
+   "summary": "Latent Space essay advocating a systems-engineering mindset for AI engineering rather than ad-hoc prompt and model tinkering.",
+   "relevance": 3,
+   "tags": [
+    "ai-engineering",
+    "systems"
+   ]
+  },
+  {
+   "id": "2026-12-07-050",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-06T20:29:22.000Z",
+   "category": "policy-regulation",
+   "summary": "US Attorney General Todd Blanche publicly said he does not believe Nvidia committed crimes, defending the company across Sunday news programmes.",
+   "relevance": 3,
+   "tags": [
+    "nvidia",
+    "us-policy",
+    "legal"
+   ]
+  },
+  {
+   "id": "2026-12-07-055",
+   "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+   "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+   "source": "The Decoder",
+   "published": "2026-12-06T17:34:57.000Z",
+   "category": "incidents-society",
+   "summary": "The Decoder examines how Geoffrey Hinton's widely repeated 2016 prediction that AI would replace radiologists rested on thin anecdotal evidence, a caution against Silicon Valley forecasts.",
+   "relevance": 3,
+   "tags": [
+    "hinton",
+    "forecasting"
+   ]
+  },
+  {
+   "id": "2026-12-07-057",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-06T16:32:36.000Z",
+   "category": "safety-evals",
+   "summary": "Pangram's CEO cautions that the company's AI text detector should not be treated as infallible.",
+   "relevance": 3,
+   "tags": [
+    "ai-detection",
+    "pangram"
+   ]
+  },
+  {
+   "id": "2026-12-07-060",
+   "title": "Data now shows whose jobs are most at risk from AI",
+   "originalTitle": "Már látszik az adatokból, hogy kiknek a munkalehetőségeit veszélyezteti leginkább az MI",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmdhNkJrckNObS0ydFBrNFVZaTUtNC1TR2cyZmhnRjFlYnF0aTMzd1pXUDh5UFZJWGJSVERDTzJQZllNRUpNREN5YXBJdTgyNUNjbE1fdFNPbXpNVFVhWmk3SktJbW9GZlpZbVdCQlJtZDFQYUE1SUg1eFlfVGk0dkhsNjNQNVVKRHRhRDB4a2Y5QlB0MzJweXB5aw?oc=5",
+   "source": "Mesterséges intelligencia – HU (via Google News)",
+   "published": "2026-12-06T15:34:57.000Z",
+   "category": "incidents-society",
+   "summary": "Hungarian outlet Telex reports on data indicating which occupations face the greatest exposure to AI-driven displacement.",
+   "relevance": 3,
+   "tags": [
+    "jobs",
+    "labour-market",
+    "hungary"
+   ]
+  },
+  {
+   "id": "2026-12-07-066",
+   "title": "AI-powered scams poised for takeoff after crackdown on large scam hubs",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDlxbG9NN2J4WkxOTzZHS2ZST2JuemZLT29FbURTWFBZdmlJUHkySWRCWDdzblcyakdyLXBneEtjVkZScnUzQ0Zhd3EyUGFUb09UQWVSNEdqUkdlbzRGQzRyWHpyQlBsYlV6TktMTTRlcWszVjhfQm1xQlNxRzZRa0d3UXRLd3NiYzVHTG53SGJDaEZXUXE4QndfelVoTjVvLUFkQ01YZTJ0cXBMeldrS2tzWFB4aklzanFCMXVINA?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-06T12:26:51.000Z",
+   "category": "ai-threats",
+   "summary": "Analysts warn AI-powered scams are set to expand following crackdowns on large physical scam compounds.",
+   "relevance": 3,
+   "tags": [
+    "scams",
+    "fraud"
+   ]
+  },
+  {
+   "id": "2026-12-07-069",
+   "title": "Within 24 hours: CrowdStrike’s Adam Meyers on the shrinking window to defend",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWZ5Z3oxMm5KMjA1XzNocTBOSE0teVE3djZLYlV4N3Q3bHQyWjhpMXp2aktCSWlvclo4eVhmcFZlWUFJblhCaGY2cmpTV0haNzJKN1AtYlk4TUxVNG0xSVdpMkJ0Tm5yVy1NTVFnTTV3d1J5VDVPZEJPWXlPYkRNS0NRZmRzLUowVWxiWGJIcU1iRnFudkVVYVJtbmxhSnRhWEl0Mmc1UjM5c3lGM2s5OU1rM3FWdC1uRGxv?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-06T11:21:09.000Z",
+   "category": "ai-threats",
+   "summary": "CrowdStrike's Adam Meyers discusses how attacker speed is compressing defenders' response window to within 24 hours.",
+   "relevance": 3,
+   "tags": [
+    "crowdstrike",
+    "threat-intel"
+   ]
+  },
+  {
+   "id": "2026-12-07-076",
+   "title": "Google's Antigravity hits 5 million weekly users and resets Gemini quota",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNk4tN1BTdnFJNFprMzVScTlaTTkyTkNwTUFHdWx0VFM4OFgtOVpfM0FmTmhXVDl6TTJBVDZ4N05FSDFYaGpSbTNpek56MnlkR1lUNHR2R1FDRWNFa2RIdzJRM1hfY1JackNjdjFoLWtqM1g5QVd3SlRPdTdRQVJ6VHR6R3BEOTl1X0NjLS1meXJ2VTExSmpn?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-06T08:02:06.000Z",
+   "category": "agents-tools",
+   "summary": "Google's Antigravity development tool reached 5 million weekly users and reset Gemini usage quotas.",
+   "relevance": 3,
+   "tags": [
+    "google",
+    "antigravity",
+    "gemini"
+   ]
+  },
+  {
+   "id": "2026-12-07-079",
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "source": "Latent Space",
+   "published": "2026-12-06T05:37:01.000Z",
+   "category": "research",
+   "summary": "Latent Space previews NeurIPS 2026 with alphaXiv's top 100 papers of the year, covering recursive agents, self-distillation and faster inference.",
+   "relevance": 3,
+   "tags": [
+    "neurips",
+    "papers"
+   ]
+  }
+ ]
+}
