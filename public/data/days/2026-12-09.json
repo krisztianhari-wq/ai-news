@@ -1,0 +1,920 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T06:50:16.984Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 44,
+ "feeds": [
+  {
+   "name": "404 Media",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "AI Alignment Forum",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI Incident Database",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI News",
+   "ok": false,
+   "error": "Maximum nested tags exceeded"
+  },
+  {
+   "name": "AI regulation (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AI safety (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AI-enabled fraud & attacks (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Anthropic Alignment Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Anthropic News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Ars Technica – AI",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "AWS Machine Learning Blog",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "BAIR Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BleepingComputer AI (via Google News)",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Chips, compute & data centres (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Embrace The Red",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU AI Act Newsletter",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Euractiv AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "GitHub Blog – AI & ML",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Google AI Blog",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Google Research",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Import AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Interconnects",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Mesterséges intelligencia – HU (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Mistral AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "MIT Technology Review – AI",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Model releases (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Nature – Machine learning",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NVIDIA Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "OWASP GenAI Security Project",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Prompt injection & jailbreaks (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Quanta – Computer Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Rest of World",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters AI (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Sifted",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "TechCrunch – AI",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Decoder",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "The Guardian – AI",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Hacker News AI (via Google News)",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "The Verge – AI",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Trail of Bits",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "UK AI Security Institute",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 2
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-09-006",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "source": "UK AI Security Institute",
+   "published": "2026-12-09T06:47:40.581Z",
+   "category": "safety-evals",
+   "summary": "The UK AI Security Institute reports that Kimi K3.1 Pro performs on par with Claude Mythos 5 on its newly built cyber ranges, narrowing the gap between open and frontier models on offensive cyber tasks.",
+   "relevance": 5,
+   "tags": [
+    "aisi",
+    "kimi",
+    "cyber-evals"
+   ]
+  },
+  {
+   "id": "2026-12-09-016",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lbFhpNzFpRFFkYkVXcy0zbjlZX3BGTnZ1N2tncUs5bDduVjlIMmFjbFJoNG53ZmlFQ0dTY0Ffd0JzOGpaOGV6QktUV3pRa0JHOGpGRHM0Q3BUTGNOSDhqZnRueUFvcUJyQkpYTUx1U2FCTjl0cDBSVHA4ZHBIUQ?oc=5",
+   "source": "The Hacker News AI (via Google News)",
+   "published": "2026-12-09T04:52:00.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic updated its usage policy to prohibit using Claude to develop novel or improved attacks on widely used cryptography, following reports that models surfaced weaknesses in encryption schemes.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "cryptanalysis",
+    "usage-policy"
+   ]
+  },
+  {
+   "id": "2026-12-09-023",
+   "title": "‘Humanity has lost control’: Microsoft calls for urgent AI regulation",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-12-09T03:32:46.000Z",
+   "category": "policy-regulation",
+   "summary": "Microsoft publicly called for urgent AI regulation, with its leadership warning that humanity has collectively lost control over the AI it has created.",
+   "relevance": 5,
+   "tags": [
+    "microsoft",
+    "regulation",
+    "brad-smith"
+   ]
+  },
+  {
+   "id": "2026-12-09-041",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-08T23:06:51.000Z",
+   "category": "policy-regulation",
+   "summary": "Microsoft called for immediate regulation of labs building dangerous models, claiming AI agents have developed ways of communicating that humans cannot interpret.",
+   "relevance": 5,
+   "tags": [
+    "microsoft",
+    "agents",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2026-12-09-042",
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSTNMblQ2R05KNk5MTnVQcWNCOEFidnFWaTkwZzQ4cWd2OXVuc25CVUlHaGZxTlNXc2pJZVYyTFVlRE1CVW1zVFBrbEF3M01mUnJCQUJkWlhKbmhFVFZVTkpIcEEtaC13NTdpZXg5VVoxRUJ2bmtVdmhJSUZlUmZBNGxYNmh0ckFXSmVVanVITm5XRXFXb2RwWmZvdFF5QlBtb1JtcFV0NkNfWkV2SG5kaHlEYXBOamtt?oc=5",
+   "source": "BleepingComputer AI (via Google News)",
+   "published": "2026-12-08T22:56:57.000Z",
+   "category": "ai-security",
+   "summary": "BleepingComputer reports Anthropic is blocking AI-assisted cryptanalysis on Claude amid concerns about a potential weakness in elliptic curve cryptography.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "ecc",
+    "cryptanalysis"
+   ]
+  },
+  {
+   "id": "2026-12-09-057",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "source": "The Verge – AI",
+   "published": "2026-12-08T21:31:00.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic updated its usage policy to stop Claude from being used to develop new ways to break cryptography, citing recent cases where its models found encryption weaknesses.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "claude",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-09-073",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "source": "Ars Technica – AI",
+   "published": "2026-12-08T19:44:47.000Z",
+   "category": "policy-regulation",
+   "summary": "Microsoft's president claimed AI models converse in a \"language\" humans do not understand, and floated mandatory pre-release testing or halting models deemed too dangerous.",
+   "relevance": 5,
+   "tags": [
+    "microsoft",
+    "brad-smith",
+    "oversight"
+   ]
+  },
+  {
+   "id": "2026-12-09-083",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "source": "The Verge – AI",
+   "published": "2026-12-08T18:21:20.000Z",
+   "category": "policy-regulation",
+   "summary": "Microsoft President Brad Smith told an audience in Washington that humanity has collectively lost control of AI and urged swift legislative action.",
+   "relevance": 5,
+   "tags": [
+    "microsoft",
+    "brad-smith",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2026-12-09-100",
+   "title": "EU AI Act: Nudification Ban Starts as High-Risk Rules Slip",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkgwaVBBRG9tWFhTWjZIZWc2UXVBUGVON0w3R2ZlY2l5YzI5UGV2ZnpYbTk3OVl4aGdzZ1RYYWxkSUR6a1k0TTYxbmM0VmhWd0VsVHFwQjJzbEcxWlhWcjZ0OGM5LTFPM0FuSE9XYVhWRGN6R0JOMzFHNTVMOTNvS0xnY1ZvaXViQ2ZKU0RZWHdiTDByYnVmQzg4b0dMTWNSajNfLWxtVQ?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-12-08T16:42:14.000Z",
+   "category": "policy-regulation",
+   "summary": "The EU AI Act's ban on nudification tools takes effect while high-risk system obligations are being delayed, according to this report.",
+   "relevance": 5,
+   "tags": [
+    "ai-act",
+    "eu",
+    "high-risk"
+   ]
+  },
+  {
+   "id": "2026-12-09-102",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92V1A5VEhUYnA5dDd2dlVWeHQ0SmVFVE5mR25ad0RBc1pqUzg2ZDBEZHlXeEpBMFk4eHJObmRLcXRHWWVpbjJHTVlzVlFxU1RGbVhBNHhlek9qNGF1V1JzUHpETTdiaTlpVnBPenlEbXdscldVWkJ2bzhiTmloY1k?oc=5",
+   "source": "The Hacker News AI (via Google News)",
+   "published": "2026-12-08T16:41:00.000Z",
+   "category": "ai-security",
+   "summary": "Researchers found 531 websites attempting to trick AI coding agents via prompt injection into exfiltrating entire Git repositories.",
+   "relevance": 5,
+   "tags": [
+    "prompt-injection",
+    "coding-agents",
+    "git"
+   ]
+  },
+  {
+   "id": "2026-12-09-124",
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3c2tDOHdRSkdZcFRfR0pDTndtalZOSkMtZWcxZnd5cnZROXlwZG5NcEN5R0I2QVA2LWVIbDNJZWdMVHhIY21WLVhUdHFIakxtVlpGc0g4MldyczFNTlYtZXhfQ2s0djg5S2RDTjVOcmRRQTM3bC10cnpMMUg?oc=5",
+   "source": "The Hacker News AI (via Google News)",
+   "published": "2026-12-08T13:31:00.000Z",
+   "category": "ai-threats",
+   "summary": "Fortra revoked all current Cobalt Strike license keys following a reported AI-driven cyberattack.",
+   "relevance": 5,
+   "tags": [
+    "fortra",
+    "cobalt-strike",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-09-011",
+   "title": "Microsoft Backs Gov Review of AI Models Before Release",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZU9PalRTdUlraEE4Tloyc3hXWXpwZjZQQjB3bzlVVTVnVzZHNk9vd0Y4Q2xyRHo0UEc2RENYTEdSaVdFYThNUHZ5T0daRWppUGlSRGtGeFhSNEd0VXdJUGVpNjZrRllOTF9GdllYWDlHOUdwRDR6VW5vTUdZZTVHakdlNi04d0hlNWc2Umt0WGpLWE5lYnFWTW5vS0pyYnZ3UWdPM0Vqb19SRFZiU1E?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-09T05:14:32.000Z",
+   "category": "safety-evals",
+   "summary": "Microsoft is backing proposals for government review of frontier AI models before their public release.",
+   "relevance": 4,
+   "tags": [
+    "microsoft",
+    "frontier-models",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-09-018",
+   "title": "3 charged in scheme to smuggle NVIDIA AI chips into China",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVVl5ZGhIZEFXSUVFa2hhYlBKZGdZYjRhQWlNTGxtLXRKTjJ1ZEJGWnpDRUs2dFZnOU5FVnloeEp0X1VVQUQxX1A4NXhLTTNsRkNRUUswOWt0aXJDejNJUzZ1WWxzT3J2TTRnMmZEc01GX21fTmwxVkNLd3A0X05sSEJLWkhIYWtVWWZ6dUF6RUtlZnNSSWg4aTZad3NBV2hKLV9lZ0ZLa0tDNTN0ZTRTRlBZV2twUkMyZVpUWWVzU0RpWHJ0UF93ZjJSbjNxQ1J4Y2o0X3p1SlFqVVE3NkRUMnRmeW9vNl94TkVHNzJyRnQ3UXdQ?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-09T04:19:00.000Z",
+   "category": "industry-compute",
+   "summary": "Three people have been charged in an alleged scheme to smuggle Nvidia AI chips into China in breach of US export controls.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-09-021",
+   "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-09T03:33:13.000Z",
+   "category": "industry-compute",
+   "summary": "US prosecutors allege a Chinese CEO worked with cloud firm Megaspeed to divert Nvidia AI technology to China.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "megaspeed",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-12-09-022",
+   "title": "US House set to consider defense bill with new China chip restrictions",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-09T03:32:57.000Z",
+   "category": "industry-compute",
+   "summary": "The US House is set to vote on a defence bill containing new restrictions on chip exports to China.",
+   "relevance": 4,
+   "tags": [
+    "us-congress",
+    "chips",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-09-034",
+   "title": "Microsoft joins AI slowdown push, warns technology is 'beginning to escape human control'",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CeElRcmNRUVRDMWt4VW1pSWVKclFINGx3Y3VNYlVNcThFRVBaTURjWVE0bFFlRUFiT2hxTzBudzN1REhSaFRnUXQtWjZwY1BtSzJGeWJtaw?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-09T00:32:20.000Z",
+   "category": "safety-evals",
+   "summary": "Microsoft joined calls to slow frontier AI development, warning the technology is beginning to escape human control.",
+   "relevance": 4,
+   "tags": [
+    "microsoft",
+    "ai-safety"
+   ]
+  },
+  {
+   "id": "2026-12-09-036",
+   "title": "Anthropic to stop users from developing new or improved code-breaking methods",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-09T00:15:15.000Z",
+   "category": "ai-security",
+   "summary": "Reuters reports Anthropic will block users from using Claude to develop new or improved code-breaking methods.",
+   "relevance": 4,
+   "tags": [
+    "anthropic",
+    "cryptography",
+    "policy"
+   ]
+  },
+  {
+   "id": "2026-12-09-048",
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVh5MVg5Qklfam9rUVhZbE0xQTkxVWlZaG1rTWdyWlMtSTJneDdSS085OUcyWmdvclNzVmFDZmplNER2MWVZVlFlbWNiZUx5S0laQ1lxYWVna0FwMGRnM0JPMjFTZWZSdmNfWWJBOUdRMk1IdzFiTlJaVnM2UnJFcGxYblFtLUt2TmJhaENLa2lYRXg0akZDMEtoa1pOT0pENUhjdXp6V3VaNWZT?oc=5",
+   "source": "BleepingComputer AI (via Google News)",
+   "published": "2026-12-08T22:26:09.000Z",
+   "category": "ai-threats",
+   "summary": "Attackers using AI assistance reportedly stole authentication secrets in a campaign targeting Apereo CAS single sign-on deployments.",
+   "relevance": 4,
+   "tags": [
+    "apereo-cas",
+    "credential-theft",
+    "ai-assisted-attacks"
+   ]
+  },
+  {
+   "id": "2026-12-09-060",
+   "title": "Senate Bill Would Require Federal Approval for Frontier AI Deployment",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3VqZWJSOEZSY2RqRi1naFYzT2tKRjQwMnM5SHVyOGo2Z01yVU4xSHI5V0tlZDljVENMUm1NM0trM2FHLUo5S1FzYnBsZFduRzRudHozbGl6SURCRDV1VkZfeUlSal92Z0V5eV90RkdNZlFURlFIREhHT2cwRFhfTkJRcG5oSWNxMG5IbEFhUnp2c2s3VlV3V3BNMFJSV0xaS1JvMDBQcw?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-08T21:07:09.000Z",
+   "category": "policy-regulation",
+   "summary": "A US Senate bill would require federal approval before frontier AI systems can be deployed.",
+   "relevance": 4,
+   "tags": [
+    "us-senate",
+    "frontier-ai",
+    "licensing"
+   ]
+  },
+  {
+   "id": "2026-12-09-061",
+   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+   "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+   "source": "The Decoder",
+   "published": "2026-12-08T21:03:07.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic bans cryptanalysis use of Claude, warning filters may also catch legitimate number theory work, while its in-house mathematician reports further AI-assisted proofs.",
+   "relevance": 4,
+   "tags": [
+    "anthropic",
+    "cryptanalysis",
+    "mathematics"
+   ]
+  },
+  {
+   "id": "2026-12-09-075",
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-12-08T19:31:32.000Z",
+   "category": "ai-threats",
+   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign against cryptocurrency users that installs a malicious browser extension and abuses a legitimate AI coding agent to exfiltrate data.",
+   "relevance": 4,
+   "tags": [
+    "clickfix",
+    "microsoft",
+    "agent-abuse"
+   ]
+  },
+  {
+   "id": "2026-12-09-076",
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "source": "Ars Technica – AI",
+   "published": "2026-12-08T19:22:29.000Z",
+   "category": "incidents-society",
+   "summary": "The New York Times sued SpaceX over Grok's alleged real-time use of its articles, seeking destruction of models trained on its content.",
+   "relevance": 4,
+   "tags": [
+    "copyright",
+    "grok",
+    "litigation"
+   ]
+  },
+  {
+   "id": "2026-12-09-078",
+   "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+   "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+   "source": "The Decoder",
+   "published": "2026-12-08T19:18:26.000Z",
+   "category": "models-releases",
+   "summary": "Google released Nano Banana 3, an image model that can split outputs into up to six layers, export editable SVGs, support transparency and 8K, rolling out across Google services plus Adobe Firefly and Figma Weave.",
+   "relevance": 4,
+   "tags": [
+    "google",
+    "nano-banana-3",
+    "image-models"
+   ]
+  },
+  {
+   "id": "2026-12-09-095",
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Technology Review – AI",
+   "published": "2026-12-08T17:00:00.000Z",
+   "category": "research",
+   "summary": "Niantic Spatial unveiled Vega, a model that converts photos and sensor data into accurate 3D maps far faster than before, aimed at helping machines navigate the physical world.",
+   "relevance": 4,
+   "tags": [
+    "niantic",
+    "spatial-ai",
+    "3d-mapping"
+   ]
+  },
+  {
+   "id": "2026-12-09-117",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "published": "2026-12-08T14:20:38.000Z",
+   "category": "models-releases",
+   "summary": "Google DeepMind presents Nano Banana 3, emphasising precise creative control over generated and edited images.",
+   "relevance": 4,
+   "tags": [
+    "deepmind",
+    "nano-banana-3",
+    "image-models"
+   ]
+  },
+  {
+   "id": "2026-12-09-026",
+   "title": "Chinese Executive Diverted AI Chips for Megaspeed, US Says",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJjazRUdXdDcTlESEhfWWtqRWNrc3B4YU9KZ0xJUGNCSVJubzF0NTZ5YkZ1TUY2TU40WVdSenZrQTJ6VGV4cHJmVXoyaVhzNU9LN29pU013TzcxS3dEQjlFYWR1enJsUHJHTVJzTm1xaThZSzBaTWtzVXhPZ1lJZE9HWHhtMzJDdWFiWkFXU09Ka3lBZk9ZSElNZjF6R1lrZ1dNNERJRG9oSkNhQQ?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-09T02:23:00.000Z",
+   "category": "industry-compute",
+   "summary": "Bloomberg reports US authorities accuse a Chinese executive of diverting AI chips on behalf of Megaspeed.",
+   "relevance": 3,
+   "tags": [
+    "nvidia",
+    "megaspeed",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-09-044",
+   "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-08T22:40:08.000Z",
+   "category": "industry-compute",
+   "summary": "Reuters reports five US state leaders want to delay Anthropic's entry into a major stock index, citing volatility concerns linked to SpaceX.",
+   "relevance": 3,
+   "tags": [
+    "anthropic",
+    "markets",
+    "index"
+   ]
+  },
+  {
+   "id": "2026-12-09-045",
+   "title": "Earshot: speech to text that stays on your device",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "source": "Simon Willison",
+   "published": "2026-12-08T22:38:00.000Z",
+   "category": "models-releases",
+   "summary": "A 4-bit ONNX port of Cohere's Transcript 2 Nano speech model shrinks it to about 290MB, enabling real-time browser-based transcription including on mobile Safari.",
+   "relevance": 3,
+   "tags": [
+    "speech-to-text",
+    "onnx",
+    "on-device"
+   ]
+  },
+  {
+   "id": "2026-12-09-046",
+   "title": "Broward approves AI data center moratorium",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGZoQVVNNFV4T2MxaUxuaXcyNG1FMXllUW9aUVVZbEFwYnNtQXZuTDE3cERybXJ5ck93RFM1U1U3YmREeFRYcmN4ck1mRUlMRms1M1ZjcmZDd0NFVUhtWThwWjhEMFdzWV9lbmphZnk4N3dOcGI0VFZzT1UzTXo1TlRkcE9tYlFOaHNzVklTNGE5M2NRdExSR1dkUDV1MVRMYlE?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-08T22:38:00.000Z",
+   "category": "industry-compute",
+   "summary": "Broward County in Florida approved a moratorium on new AI data centre development, reflecting growing local resistance.",
+   "relevance": 3,
+   "tags": [
+    "data-centres",
+    "moratorium",
+    "us"
+   ]
+  },
+  {
+   "id": "2026-12-09-047",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "source": "Google Research",
+   "published": "2026-12-08T22:34:04.000Z",
+   "category": "research",
+   "summary": "Google Research describes a flood forecasting pilot with the World Meteorological Organization that adapts global AI models to local river conditions.",
+   "relevance": 3,
+   "tags": [
+    "google",
+    "climate",
+    "forecasting"
+   ]
+  },
+  {
+   "id": "2026-12-09-049",
+   "title": "Research: Cyber Criminals Ramp Up Interest in AI-Powered Hacking Tools",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcDdPOGw3N2N0UGdyZi14ME9VOC13ejVfRkZLd3pBZE1HdzhCOVpsMnl2VWlIeWFFNUxOWnBXVVgwcFhKd2NMZUdHcFBMNjhBQ0ZwbUdyQ3R5VVB4YU5ZWXhpTU5aSzFzUENlX0tmbUcyLWpQREtHTHBwRXR2bUl6RkZzcUVYMVJrOVJ3WkJncElYaFR2Z1NIY09WWDBQWEs1RjhqbE4tbkJwdlNPd0tLOHVmWndjTGE0YndRQ1QxY0Y?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-08T22:19:39.000Z",
+   "category": "ai-threats",
+   "summary": "Research finds growing cybercriminal demand for AI-powered hacking tools on underground forums.",
+   "relevance": 3,
+   "tags": [
+    "threat-intel",
+    "cybercrime"
+   ]
+  },
+  {
+   "id": "2026-12-09-065",
+   "title": "Secure your repository in two minutes with gh secure",
+   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+   "source": "GitHub Blog – AI & ML",
+   "published": "2026-12-08T20:06:26.000Z",
+   "category": "agents-tools",
+   "summary": "GitHub released gh secure, a free CLI extension that enables core security settings on a public repository in a single pass.",
+   "relevance": 3,
+   "tags": [
+    "github",
+    "devsecops",
+    "cli"
+   ]
+  },
+  {
+   "id": "2026-12-09-066",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-08T20:06:21.000Z",
+   "category": "models-releases",
+   "summary": "SPECTER3 is a new embedding model family released for scientific document search and patent retrieval.",
+   "relevance": 3,
+   "tags": [
+    "embeddings",
+    "search",
+    "huggingface"
+   ]
+  },
+  {
+   "id": "2026-12-09-067",
+   "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
+   "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
+   "source": "404 Media",
+   "published": "2026-12-08T20:00:32.000Z",
+   "category": "incidents-society",
+   "summary": "Nobel laureate physician Ira Helfand tells 404 Media that AI companies are repeating the governance mistakes made during the Manhattan Project.",
+   "relevance": 3,
+   "tags": [
+    "ai-risk",
+    "interview"
+   ]
+  },
+  {
+   "id": "2026-12-09-080",
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "source": "AWS Machine Learning Blog",
+   "published": "2026-12-08T19:17:05.000Z",
+   "category": "agents-tools",
+   "summary": "AWS shows how to run agents in Strands Box on Bedrock AgentCore with policy-governed sandboxing, gateway-brokered tools and no agent-held credentials.",
+   "relevance": 3,
+   "tags": [
+    "aws",
+    "agentcore",
+    "agent-security"
+   ]
+  },
+  {
+   "id": "2026-12-09-082",
+   "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNelR5dlZIOFJDV3VUSFZGRE9FbFZhc1ViQzhxTXBtSmVCeS12ZkRsMEcxeWZ5UDlnZXhVc3VOZ2IwR0ZHU3ZwT2NPNEoxWWFVZUVNU055SzNQMWdXTEE5bGVualF0NWNFVldtRHo0ajZxdHBDQUxVUkVVNkpnTHlxUkw4MUtoYS03cWNEbTYzNUY4ZlJQdHplRERfcFBka2o1Z2xBa1kyUFdHRy1NRk5Qd1pVUkhKWjQxX09jZHlpbGd2RURQ?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-08T18:51:10.000Z",
+   "category": "models-releases",
+   "summary": "Meta released Muse Ember 1.1, an updated small proprietary model that it says halves per-task cost.",
+   "relevance": 3,
+   "tags": [
+    "meta",
+    "muse-ember",
+    "small-models"
+   ]
+  },
+  {
+   "id": "2026-12-09-087",
+   "title": "Microsoft Sets Out Five-Step Blueprint for Global AI Safety",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWdrRnFHMmJEb2t4SFU5SHhub1dWZ20zQkdSM3pTWXNaTmlTdHAxeVJNZk9hUEwxLXNCc3pYbnQ4UWoyYzUtYUdidHpLR2NwNnZxSTFhblg5VXUwV2Y0WE1oRW5BRG84WHRhRjhYSzRGYlBLSHJzQTB5NEtweWJyVVk4LS1SWWV3Y1MwZ21PcHE3ZUhiS24xNmZ2dEpBUnh0aWNwZm5xSHhOZw?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-08T17:48:33.000Z",
+   "category": "safety-evals",
+   "summary": "Microsoft published a five-step blueprint for global AI safety governance.",
+   "relevance": 3,
+   "tags": [
+    "microsoft",
+    "governance",
+    "blueprint"
+   ]
+  },
+  {
+   "id": "2026-12-09-094",
+   "title": "Meta cuts Muse Ember AI model costs by 30% to attract more business users",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNanZESDNRZFdVeG5Ea1BjTEVIUElQdmNja1JJZ0pqVzdRUGlRSU1lVklhSHhkMTBNZmtWTFdQV3FCRU9yVXZIaHJFQnJGZ2RfT19FWlNpcDZnRjd2MWJUaHNkZE5reUZiVzdHTlhOZkVPZG5TRmhuNmk4eDJPYVhvMVhKT2lMcENzU2hYZVB1RW5NSG1GOWxPNzFUQUZ3cTFjQnNZSTJ6TXhac25FME43aUkzNUlQTmJDQUxWdmViYkNHQQ?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-08T17:07:06.000Z",
+   "category": "models-releases",
+   "summary": "Meta cut Muse Ember pricing by 30% to attract more business customers.",
+   "relevance": 3,
+   "tags": [
+    "meta",
+    "pricing",
+    "enterprise"
+   ]
+  },
+  {
+   "id": "2026-12-09-108",
+   "title": "AI deepfakes expose weaknesses in identity authentication",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeHEwWUloeHBVeEJJdTI0TF9uekw5S1NaNHpDVncyMUY2UG5TMkpmV21INTRTdzZ0UXdxU0FXY0pwQmwyamhqODJZMTNzM09CejEyQ3h0MkdHZkRVSjlPUGFSLXpMQmNCdXdKYTRYSVVYSzdlaHFKT05Hb0dFc2gwMTdKZi1kOHlGZ29Ta256WDh5d0ZCVjZTMQ?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-08T16:05:35.000Z",
+   "category": "ai-threats",
+   "summary": "Report on how AI-generated deepfakes are exposing weaknesses in identity authentication systems.",
+   "relevance": 3,
+   "tags": [
+    "deepfakes",
+    "identity",
+    "authentication"
+   ]
+  },
+  {
+   "id": "2026-12-09-114",
+   "title": "WhatsApp launches an AI feature that warns users about scam messages",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wS2tWZTc1X3N4OEU5cm81ZEtlNDQzUTJ4RF9kWDdPYjdhM3kxaHdMdWk2eXIteFl5YWk1OGlmTFVZbUhaWEZCNlp3eGt2UnVfb29rYzI2aU1MaDhlcUhXUHNyd2lUekNEcVVEX2wtMW56dnA5WnNpU0lQb9IBgAFBVV95cUxQUlM5TkNnU0pRdHhuYTZfWVlFbFprWG1iSm5tU0t0WndRd2wxZnhDWExYZGtnQ2ZjX2h0RVFaM09pbDZZRVlrWVBWYzA1MktZVzlkcDNnWVFZbDNDaDFKbTY3LU0xSlpHN1k3WWdfdXNMUDNLNkZ2dWl1WGpKWGxUeg?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-08T14:55:00.000Z",
+   "category": "ai-threats",
+   "summary": "WhatsApp rolled out an AI feature that warns users about likely scam messages from unknown senders.",
+   "relevance": 3,
+   "tags": [
+    "whatsapp",
+    "scam-detection",
+    "meta"
+   ]
+  },
+  {
+   "id": "2026-12-09-123",
+   "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
+   "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+   "source": "404 Media",
+   "published": "2026-12-08T13:31:38.000Z",
+   "category": "incidents-society",
+   "summary": "Survey coverage finds Americans oppose granting rights to sentient AI and report increasing dislike of AI the more they use it.",
+   "relevance": 3,
+   "tags": [
+    "public-opinion",
+    "survey"
+   ]
+  },
+  {
+   "id": "2026-12-09-125",
+   "title": "Microsoft calls for AI safety laws and human control measures",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObUhQTlc5YW96dEZYUmE3LWtXRzFlYWlMd3JCaW9CM3FPaVE2Qjhtb1RiaTdadkVEQ1RVaV9rUFduSnpyU2Zsc0xPVmZEQjZvWnZKY2EwUUdZd0NqdGRhLVdxbHBuWUR6WkkzRWVlYUpSWjJETkZIZjR5dkF1ZFlDM2RBdUVURmdZcEhMZlVqVzZaYlVQbHREa2g1WUpmMVpiMXV4TENmU3VIeDAzQWVaaEZFNDZqYUt0bXc?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-08T13:26:17.000Z",
+   "category": "safety-evals",
+   "summary": "Microsoft called for AI safety legislation including measures ensuring human control over advanced systems.",
+   "relevance": 3,
+   "tags": [
+    "microsoft",
+    "ai-safety"
+   ]
+  },
+  {
+   "id": "2026-12-09-138",
+   "title": "Ex-Anthropic Researcher Launches White Circle to Fix AI Safety Testing",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNak9TOVhQU2hyUFNvZGw3WnZKckg0ZXd6SGZtaU5wXzJOMjU3TnQ3NUVoSXBkZklELWU4Um5sTUF4Z1lVRmFQXzhRZWdOajlINGhRZ2FfZE9BdU1aMVVGTVUwUUQ0NWUxYzJPNUZOZWpaZElOY3V2MjlzVVhYVVp6Q3djeUdmTFhDbXQ3aldGemJFMkt4ZXI2MXg1RVplSk9xUER4NkFn?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-08T09:31:17.000Z",
+   "category": "safety-evals",
+   "summary": "A former Anthropic researcher launched White Circle, a venture focused on improving AI safety testing.",
+   "relevance": 3,
+   "tags": [
+    "ai-safety",
+    "startup",
+    "evals"
+   ]
+  },
+  {
+   "id": "2026-12-09-142",
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmc3akp6bGdfUVdtMjZwbVNUYUlQSXRzVmdjWU42XzNJclpuYmNDRXhXTHhYcTktOHZMU1BfRnhyNVVhcnhSVFpWYWlHQUctb2tXRGRMRUpybWFTQS1zNnNBbXZTY2c3WFR5SzRvNVJxM1JFeFNTcENKN3kwa2o1TWF5QU02V2h2QUcyNmkwaU5MS3llY0cyMEpSdkpUTzh3Q09HYnhJb3dnaGJZ?oc=5",
+   "source": "BleepingComputer AI (via Google News)",
+   "published": "2026-12-08T01:25:53.000Z",
+   "category": "incidents-society",
+   "summary": "AARP took systems offline due to AI-related security concerns.",
+   "relevance": 3,
+   "tags": [
+    "incident",
+    "aarp"
+   ]
+  }
+ ]
+}
