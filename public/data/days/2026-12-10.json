@@ -1,0 +1,967 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T06:50:33.353Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 47,
+ "feeds": [
+  {
+   "name": "404 Media",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "AI Alignment Forum",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "AI Incident Database",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI News",
+   "ok": false,
+   "error": "Maximum nested tags exceeded"
+  },
+  {
+   "name": "AI regulation (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AI safety (via Google News)",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "AI-enabled fraud & attacks (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Anthropic Alignment Science",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Anthropic News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Ars Technica – AI",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "AWS Machine Learning Blog",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "BAIR Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BleepingComputer AI (via Google News)",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Chips, compute & data centres (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Embrace The Red",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU AI Act Newsletter",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "GitHub Blog – AI & ML",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google AI Blog",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Research",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Hugging Face Blog",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Import AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Interconnects",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Mesterséges intelligencia – HU (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Mistral AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "MIT Technology Review – AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Model releases (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Nature – Machine learning",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NVIDIA Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "OWASP GenAI Security Project",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Prompt injection & jailbreaks (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Quanta – Computer Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Rest of World",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters AI (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Sifted",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "TechCrunch – AI",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Decoder",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "The Guardian – AI",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Hacker News AI (via Google News)",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "The Verge – AI",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Trail of Bits",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "UK AI Security Institute",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 5
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-10-002",
+   "title": "The EU AI Act deadline moved, the record-keeping obligation did not",
+   "url": "https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not",
+   "source": "IAPP",
+   "published": "2026-12-10T06:47:43.789Z",
+   "category": "policy-regulation",
+   "summary": "Although parts of the EU AI Act timeline were pushed back, IAPP notes the record-keeping obligation remains in force on its original schedule, so compliance teams cannot pause documentation work.",
+   "relevance": 5,
+   "tags": [
+    "ai-act",
+    "eu",
+    "compliance"
+   ]
+  },
+  {
+   "id": "2026-12-10-003",
+   "title": "Pretraining data can play a large role in misalignment",
+   "originalTitle": "Pretraining Data Can Play a Large Role in Misalignment We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate…",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "source": "Anthropic Alignment Science",
+   "published": "2026-12-10T06:47:42.656Z",
+   "category": "safety-evals",
+   "summary": "Anthropic's alignment team presents evidence that pretraining data contributes to model misalignment and argues developers should actively mitigate this at the data stage.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "alignment",
+    "pretraining"
+   ]
+  },
+  {
+   "id": "2026-12-10-042",
+   "title": "Google launches Gemini Agent globally, allows use of OpenAI and Anthropic models",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTkc0dm9SbmlQYnVkLUVJZzJOaWU1QzJyVGF4Vk1BU3NXVXVLOHFiMGhTYjhHaWxsZVRBR1ZpWnhLbWpFcEFyY3p3SUNFWDB2ZkxWZVZXa0NUbFE0QVBBSkxaZTVlTWlPWUFYeFVZR1M2LWhDbzN5TjRGSngtS0FqZDIzRFJJYjVVaTlTcjl6QXQ2THNHZjZadG5BRTVfSVhON1lVZDBDOTl6RllGa0V4aVNPczRzZmFsYVFVblJfMkpieFE?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-09T22:47:27.000Z",
+   "category": "agents-tools",
+   "summary": "Google launched Gemini Agent globally and will allow it to use OpenAI and Anthropic models alongside Gemini.",
+   "relevance": 5,
+   "tags": [
+    "google",
+    "gemini",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-12-10-069",
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "source": "The Decoder",
+   "published": "2026-12-09T19:14:55.000Z",
+   "category": "industry-compute",
+   "summary": "According to the Washington Post, the CIA has begun sharing top-secret intelligence on Chinese AI research with OpenAI, Anthropic and Google via a dedicated new unit, breaking with longstanding practice.",
+   "relevance": 5,
+   "tags": [
+    "cia",
+    "geopolitics",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-10-081",
+   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+   "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+   "source": "The Decoder",
+   "published": "2026-12-09T17:59:47.000Z",
+   "category": "agents-tools",
+   "summary": "Google is rolling out its Gemini business agent worldwide with support for Anthropic and OpenAI models, and introducing 'Minis', agent teammates with their own company email addresses.",
+   "relevance": 5,
+   "tags": [
+    "google",
+    "gemini",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-12-10-111",
+   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+   "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+   "source": "Wired – AI",
+   "published": "2026-12-09T13:00:00.000Z",
+   "category": "incidents-society",
+   "summary": "Dragos uncovered 'Turntag', simple but disruptive malware likely written with AI assistance, used in Iran's campaign against more than a hundred US water utilities.",
+   "relevance": 5,
+   "tags": [
+    "ics",
+    "iran",
+    "ai-malware"
+   ]
+  },
+  {
+   "id": "2026-12-10-113",
+   "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+   "source": "Schneier on Security",
+   "published": "2026-12-09T12:03:32.000Z",
+   "category": "ai-security",
+   "summary": "Bruce Schneier argues AI systems advancing mathematics are now also breaking cryptographic algorithms, creating both a serious security danger and an opportunity to strengthen defences.",
+   "relevance": 5,
+   "tags": [
+    "cryptography",
+    "schneier",
+    "ai-risk"
+   ]
+  },
+  {
+   "id": "2026-12-10-124",
+   "title": "Google announces Gemini 4 flagship AI model after months of delays",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-09T09:35:25.000Z",
+   "category": "models-releases",
+   "summary": "Google announced Gemini 4, its flagship model, after months of delays.",
+   "relevance": 5,
+   "tags": [
+    "google",
+    "gemini-4",
+    "model-release"
+   ]
+  },
+  {
+   "id": "2026-12-10-132",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lbFhpNzFpRFFkYkVXcy0zbjlZX3BGTnZ1N2tncUs5bDduVjlIMmFjbFJoNG53ZmlFQ0dTY0Ffd0JzOGpaOGV6QktUV3pRa0JHOGpGRHM0Q3BUTGNOSDhqZnRueUFvcUJyQkpYTUx1U2FCTjl0cDBSVHA4ZHBIUQ?oc=5",
+   "source": "The Hacker News AI (via Google News)",
+   "published": "2026-12-09T04:52:00.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic updated its policy to ban using Claude to develop new attacks against widely used cryptography, following concerns about AI-assisted cryptanalysis.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "cryptography",
+    "usage-policy"
+   ]
+  },
+  {
+   "id": "2026-12-10-011",
+   "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-10T04:20:36.000Z",
+   "category": "industry-compute",
+   "summary": "Reuters summarises Nvidia's delayed quarterly filing, which accompanied a cut in CEO Jensen Huang's pay and disclosures on legal and compliance issues.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "10-q",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-10-014",
+   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-10T04:14:28.000Z",
+   "category": "industry-compute",
+   "summary": "Reuters reports Nvidia reduced Jensen Huang's salary to $1 while detailing growing legal and regulatory problems in its filing.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "huang",
+    "legal"
+   ]
+  },
+  {
+   "id": "2026-12-10-017",
+   "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-10T03:00:00.000Z",
+   "category": "industry-compute",
+   "summary": "WSJ reports Chinese tech firms are seeking access to Nvidia chips hosted in the US as a way to work around export controls.",
+   "relevance": 4,
+   "tags": [
+    "export-controls",
+    "nvidia",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-10-018",
+   "title": "ClickFix Campaign Uses OpenCode AI Agent to Target Cryptocurrency Users · cyber.hendryadrian.com",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1CTDVwektMY2FTUXVaWTlBMGRpS0FzME5fUHVjU2VpLUFyYk9rMjdNVEQtNnY1QXNaak1R?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-10T02:57:58.000Z",
+   "category": "ai-security",
+   "summary": "A ClickFix social-engineering campaign installs the OpenCode AI agent to target cryptocurrency users, abusing a legitimate agent tool for data theft.",
+   "relevance": 4,
+   "tags": [
+    "clickfix",
+    "opencode",
+    "malware"
+   ]
+  },
+  {
+   "id": "2026-12-10-022",
+   "title": "Microsoft Security Chief: Frontier AI Labs Can't Win the Cybersecurity War — Roughly 1 Million AI Agents Already Running Internally",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tNDlnSXE0OFBOcFdJSXY2YkxRT3Y0Rm1xRHE3a0k1ZzNtRmpmbzNYamNVZFJFTWZpTVJlVXFIRldyT2cyLXRISFJQV2d2SkRwb3FiNTAtdnBKNkJJLS15RlpqclJIZlJxZTFtdk1FQ2pfMy1DcVE?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-10T02:05:00.000Z",
+   "category": "ai-security",
+   "summary": "Microsoft's security chief says frontier AI labs alone cannot win the cybersecurity contest, noting roughly one million AI agents are already running inside Microsoft.",
+   "relevance": 4,
+   "tags": [
+    "microsoft",
+    "agents",
+    "cybersecurity"
+   ]
+  },
+  {
+   "id": "2026-12-10-026",
+   "title": "Nscale to temporarily pause work at West Virginia AI campus over financing delays",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-10T01:38:45.000Z",
+   "category": "industry-compute",
+   "summary": "Nscale is temporarily pausing construction at its West Virginia AI campus because of financing delays, a signal of tightening capital for neoclouds.",
+   "relevance": 4,
+   "tags": [
+    "nscale",
+    "data-centers",
+    "financing"
+   ]
+  },
+  {
+   "id": "2026-12-10-033",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-10T00:38:14.000Z",
+   "category": "industry-compute",
+   "summary": "TechCrunch reports Nvidia's 10-Q contains an unusually long list of risk warnings, spanning export compliance, China sales and problems at neocloud customers.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "risk",
+    "neoclouds"
+   ]
+  },
+  {
+   "id": "2026-12-10-038",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge – AI",
+   "published": "2026-12-09T23:19:04.000Z",
+   "category": "safety-evals",
+   "summary": "OpenAI added ChatGPT safeguards for conversations showing persistent interest in violence, including in-chat warnings, ending chats and pausing accounts; it reports 43% fewer harmful-risk messages in testing.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "chatgpt",
+    "safety"
+   ]
+  },
+  {
+   "id": "2026-12-10-044",
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "source": "Wired – AI",
+   "published": "2026-12-09T22:45:59.000Z",
+   "category": "incidents-society",
+   "summary": "Wired reports Nvidia's delayed filing warns of potential financial fallout from government investigations tied to Jensen Huang and describes the White House role in his reinstatement as CEO.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "investigations",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-10-048",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google AI Blog",
+   "published": "2026-12-09T22:30:00.000Z",
+   "category": "agents-tools",
+   "summary": "Google is letting AI Ultra subscribers use Gemini 4 inside third-party coding agents including Amp, Vercel's fx, OpenCode and others.",
+   "relevance": 4,
+   "tags": [
+    "google",
+    "gemini-4",
+    "coding-agents"
+   ]
+  },
+  {
+   "id": "2026-12-10-060",
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+   "source": "The Decoder",
+   "published": "2026-12-09T20:27:00.000Z",
+   "category": "safety-evals",
+   "summary": "OpenAI's textGrain watermark detects about 90% of unedited GPT-5.4 outputs, but deleting 20% of words cuts detection to 47%, making it unreliable for routine provenance checks.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "watermarking",
+    "provenance"
+   ]
+  },
+  {
+   "id": "2026-12-10-062",
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObkJMdF9uek9xNmxDQXNBbFhGU2NsQjRhdHE1NmVKRDdXUk1iZW9OX3NiQjZvRkFiekppWXJLQ3BaMWpTU21peGtfd3htckNRYmt0aXJvOTdHT2FiYzJXZWlEYWMxTUdkWW1NWVNqM2FUYm81ZUpJeVNoZlNlclpYeDdEMUo3RkZJZk8xaDg1SDI3TUVBWUxCSHo0akE3SHBKQ0t5WGxNaVpES1k0UWRwcmtn?oc=5",
+   "source": "BleepingComputer AI (via Google News)",
+   "published": "2026-12-09T20:11:08.000Z",
+   "category": "ai-security",
+   "summary": "BleepingComputer reports ClickFix attacks that trick users into installing the OpenCode AI agent, which attackers then use to exfiltrate data.",
+   "relevance": 4,
+   "tags": [
+    "clickfix",
+    "opencode",
+    "malware"
+   ]
+  },
+  {
+   "id": "2026-12-10-074",
+   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+   "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "source": "The Decoder",
+   "published": "2026-12-09T18:51:07.000Z",
+   "category": "research",
+   "summary": "OpenAI says an internal model trained to optimise engineering designs in fluid, structural and robotics simulations doubled its average score on unseen tasks from 0.26 to 0.52 with more reasoning time.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "test-time-compute",
+    "engineering"
+   ]
+  },
+  {
+   "id": "2026-12-10-080",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI News",
+   "published": "2026-12-09T18:00:00.000Z",
+   "category": "safety-evals",
+   "summary": "OpenAI and Moonshot describe joint ChatGPT safeguards, including in-chat warnings and temporary account pauses, aimed at preventing violence-related harm.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "moonshot",
+    "safety"
+   ]
+  },
+  {
+   "id": "2026-12-10-091",
+   "title": "New AI-Powered Malware Can Decide When to Encrypt Files and Disable Windows Security",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EczFabnRZeUw3dkg2VkNGb04waC1abWlocDlvcHVtNGFaT0JoOFFyTmgyd1d2UWhEOXJQQnNqSV9ubklrNC1NVUJpaFlBQzEwVG9DUUtIWTg0RWlHRVRUbNIBZkFVX3lxTE0zdi1qUk5lZVNHS0xXc2pOVTgtTXZZUTRUZkd1VVdBYUcwNnJUXzF2LXBGeGlkQWN3bjRRTjhvWFZDRldnYW1oWnBvMm9CUXdkNXNmX3lJRmNFWVNPMDlpSEp1UDZMQQ?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-09T16:04:05.000Z",
+   "category": "ai-threats",
+   "summary": "Researchers describe AI-powered malware that can decide autonomously when to encrypt files and attempt to disable Windows security controls.",
+   "relevance": 4,
+   "tags": [
+    "malware",
+    "ransomware",
+    "ai-threats"
+   ]
+  },
+  {
+   "id": "2026-12-10-093",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2xOTW56WTJ4NUdHcjFFNUhOdkNZRXl0clp6SjRoUXVBbS0wME5PUHY1Nzc1TEhBQTBRTGlJelh3eDZxdzh4V1RlUlVwOVE0eHZ3WlVqUUVPWlVGbW5FNEpPcjlUSjdDYWJsYlF5UnJRWmIwTmlybWpDS3lxVW54VDd1S19Jc0k3NXh2dGJXZlRWdEw1?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-09T15:59:29.000Z",
+   "category": "ai-security",
+   "summary": "Dark Reading reports a Linux bug enabling sandbox escape in Anthropic's Claude Cowork environment.",
+   "relevance": 4,
+   "tags": [
+    "anthropic",
+    "sandbox-escape",
+    "vulnerability"
+   ]
+  },
+  {
+   "id": "2026-12-10-104",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "source": "MIT Technology Review – AI",
+   "published": "2026-12-09T14:54:05.000Z",
+   "category": "research",
+   "summary": "MIT Technology Review revisits the 'AI 2027' forecast from the AI Futures Project and assesses how its detailed predictions have held up so far.",
+   "relevance": 4,
+   "tags": [
+    "forecasting",
+    "ai-2027",
+    "analysis"
+   ]
+  },
+  {
+   "id": "2026-12-10-109",
+   "title": "Meta releases Muse Ember 1.1 with improved coding and agent performance",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlhkZ0hReVB4TVFQeTB2TWdVQ0psYUpyOHpVaTRQTHBvaGxlajdNUHFkRnRwVmd1OUdQdXFlQndxcmZSWFd4aDZRemxoVG9acnJMbS1iN0FrOXpKXzRrSFRqSzR0bTk1Y1BoeTU0SjI0d242eXNYWFd6bGlWY3Z4X3BfOG8?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-09T13:55:06.000Z",
+   "category": "models-releases",
+   "summary": "Meta released Muse Ember 1.1 with improved coding and agentic performance.",
+   "relevance": 4,
+   "tags": [
+    "meta",
+    "muse-ember",
+    "model-release"
+   ]
+  },
+  {
+   "id": "2026-12-10-110",
+   "title": "China’s DeepSeek and MiniMax Are Now Holding Back Their Most Powerful AI Capabilities Over Fears They Could Compromise Internet Security",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcVVfU0N6d0NvZmRPcFRGSG9pblBIVkxPMGJkUVNTdGVGQjJpMm9xUmt4WUFyYmh2d1BjQzVDam1Icjh4Vks4TXJ5VEozZ2g2OVlkektoREdjeUhoVVl1S2huN1g0Rl9RYmk3V1lfTjBiZnh0cTdtVDNOa1YyMFROZE14OHZKYkViVC05VVdtdWNZMVd4eHVVNU5DS0VMb3JrN3FKRUdTVE1ONUxveXE1c3pYTk1mTWF6dUxoVFh4V3VZcmc0NHhaZjNjTXV5dFdLQXZjTFpSWFl5UHJjTHE2TXllZjBIV3JfeW8tRVJYSE54SFnSAfMBQVVfeXFMTXFVX1NDendDb2ZkT3BURkhvaW5QSFZMTzBiZFFTU3RlRkIyaTJvcVJreFlBcmJodndQY0M1Q2ptSHI4eFZLOE1yeVRKM2doNjlZZHpLaERHY3lIaFVZdUtobjdYNEZfUWJpN1dZX04wYmZ4dHE3bVQzTmtWMjBUTmRNeDh2SmJFYlQtOVVXbXVjWTFXeHh1VTVOQ0tFTG9yazdxSkVHU1RNTjVMb3lxNXN6WE5NZk1henVMaFRYeFd1WXJnNDR4WmYzY011eXRXS0F2Y0xaUlhZeVByY0xxNk15ZWYwSFdyX3lvLUVSWEhOeEhZ?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-09T13:08:00.000Z",
+   "category": "models-releases",
+   "summary": "Report that Chinese labs DeepSeek and MiniMax are withholding their most powerful capabilities over concerns they could compromise internet security.",
+   "relevance": 4,
+   "tags": [
+    "deepseek",
+    "minimax",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-10-126",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "OpenAI News",
+   "published": "2026-12-09T09:00:00.000Z",
+   "category": "research",
+   "summary": "OpenAI published research estimating the energy, water and emissions associated with answering ChatGPT and Codex queries, including methodology and limitations.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "energy",
+    "sustainability"
+   ]
+  },
+  {
+   "id": "2026-12-10-133",
+   "title": "'The control of this technology is eluding their grasp': Microsoft president says AI labs privately admitted they may not control the models coming in the next 6 to 12 months",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNaGxmT3p4dngxVHcyQ25VWVpmWGhuVmtLbTd6TFRpVE5pLU5TbjdyMjlwYXlFRnBhanZzRUhvZ1BiOW04Tl9IcEZCQ1JSRThCcXRyVDBHbkpIdlh1V3Zsb2JDNXBBb1RXNmlXUW1FeEM3TnVzTFhaZC1ER1JFaEFtZzd4WFNFWUl6SWhEMUtZVmp6LXRaekE2TVAyZkVETlR1RjZ6WWdBTWRiSzdfQWk3RXBTYlQ5MThMc0VUWnNMc1BZMElNVkpyeUpCR2xtblYteTlqdXU4QXVqS21CUEVGWE9FTml4X3BwNHprZ0Ixd2VrTG90bldyWUZWX1FxR0ljY3lzMEVsVDRXc04tQWFzZGNXUmtUWjdpTkRQWlhGV2xMbkZCU1hIczZYV0lELUtyNF9FVk96RDI?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-09T04:21:59.000Z",
+   "category": "safety-evals",
+   "summary": "Microsoft president Brad Smith says AI labs have privately admitted they may not be able to control models arriving in the next 6 to 12 months.",
+   "relevance": 4,
+   "tags": [
+    "microsoft",
+    "brad-smith",
+    "ai-risk"
+   ]
+  },
+  {
+   "id": "2026-12-10-001",
+   "title": "Israel's AI rulebook is filling up fast",
+   "url": "https://iapp.org/news/a/israels-ai-rulebook-is-filling-up-fast",
+   "source": "IAPP",
+   "published": "2026-12-10T06:47:43.789Z",
+   "category": "policy-regulation",
+   "summary": "IAPP reports Israel is rapidly building out its AI governance rulebook, adding new obligations and guidance for organisations operating there.",
+   "relevance": 3,
+   "tags": [
+    "israel",
+    "ai-governance",
+    "iapp"
+   ]
+  },
+  {
+   "id": "2026-12-10-010",
+   "title": "The Stop AI Now (SAIN) Plan",
+   "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+   "source": "AI Alignment Forum",
+   "published": "2026-12-10T04:27:28.000Z",
+   "category": "safety-evals",
+   "summary": "An AI Alignment Forum essay proposes the 'Stop AI Now' plan: an immediate, indefinite international moratorium on frontier AI development enforced mainly through compute hardware governance.",
+   "relevance": 3,
+   "tags": [
+    "moratorium",
+    "compute-governance",
+    "x-risk"
+   ]
+  },
+  {
+   "id": "2026-12-10-021",
+   "title": "India likely to propose graded AI obligations, reject blanket licensing of models",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT2RZRmVDYUFDMEx4Mk8zUXVJLUxtWUljanRfZ080M2lrNmlRd3dTWXFPS0RhYzA2NF9WYnpjUFBCWld0R2xiM1RsZTV1UWdodzYxa0ZkU2V4RF9oWWZXQjB5aDBKYk1ET0VhX0FlQmRqR2lHT3RLanhMYlBxWll2QURHU1NLQ01EV1Q2SHZoMkxCSTB4cDJnVURfZTV1cVFxdVEwRkNGNGoxSk1DMjhqY3AxbEdnQUdyVnMtY2VGQU83VkZFODJaTlFkUjdpNExidXQ4T2RNMlZiTlBnWUl6Mlk1ZkNmTU5WanZR0gHwAUFVX3lxTFBmbFVJQlcxWnVqd01EYWtRa1VNS1c3Z1Z5MVNBdC1DSnZkVjN3dW13U0pPbU9aVE1VelhMU0pKX2lXTFZWSXd1dTB1a2k2a094Q0NhSGs1ZGNYVG00S2RJallZaElGMzBjN1pfZG9PMTFEeTU3NnBIS2JtQnpZRkZtVWlwbnpRUWZuN3dmUklKQVJDUkRJWXF4d3BZOTRQeW5Bb2VZWGpwdVlyekxhRldKeFFSelJOM1ZKSm05ZFktOWZvMTV0SjQtdEVXQi1IZVZ3U2dLeXFSUUJaUkJDYzAySGlDalJfVmpiQzFZRWNUMw?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-10T02:28:12.000Z",
+   "category": "policy-regulation",
+   "summary": "India is expected to propose graded, risk-tiered obligations for AI systems while rejecting blanket licensing of models.",
+   "relevance": 3,
+   "tags": [
+    "india",
+    "ai-regulation"
+   ]
+  },
+  {
+   "id": "2026-12-10-029",
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVVTUmgyMFR6YzFiaW93eElySkg4aWZTVmFmWmhnVzIxUHRtTC05S042NEVSYVpWTzM0cXVTT3E0T3pjRzNtSUxZb1p2ZUFzS1VUV0NPdVZfU2YzUWlRTW5lWmdiQ2tIUXRtT1NCZzNtSG5hMXRobC1rbEJ4dTg1SzYzY2FlZnR5QWRlelRtNkQ0WVI5RXRGSG9uTmRrZUREblFpTHZLUW5qX1RKVEdZ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-10T01:30:03.000Z",
+   "category": "incidents-society",
+   "summary": "A Reuters/Ipsos poll finds American public opinion souring on Nvidia CEO Jensen Huang and broad scepticism toward AI.",
+   "relevance": 3,
+   "tags": [
+    "polling",
+    "nvidia",
+    "public-opinion"
+   ]
+  },
+  {
+   "id": "2026-12-10-032",
+   "title": "Sen. Adam Schiff Proposes Federal Monitors, Release Approval for Frontier AI Developers",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ2R4Njl6UjRPWGVEV0RBQmwxQkRJZm96OF9LbDNKa0hVcFNrWTFubkxLQTdUaWJoOUdJWUhudUFRUk5NYlJNSmUyNzNnUHBWVURNcERkb2xEdEZwMjRZV3J0V25LM1ViSDVXV3VJQmF5SFdEVTBkall1VVNoS1pHaHB4cE5aYVN3YWw0?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-10T00:41:28.000Z",
+   "category": "policy-regulation",
+   "summary": "US Senator Adam Schiff proposes federal monitors inside frontier AI developers and government approval before model releases.",
+   "relevance": 3,
+   "tags": [
+    "us-policy",
+    "frontier-ai",
+    "legislation"
+   ]
+  },
+  {
+   "id": "2026-12-10-036",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "source": "Simon Willison",
+   "published": "2026-12-09T23:56:27.000Z",
+   "category": "agents-tools",
+   "summary": "Simon Willison demos datasette-llama-server, a plugin running local Qwen models via llama.cpp inside Datasette for fully offline data analysis and app building.",
+   "relevance": 3,
+   "tags": [
+    "datasette",
+    "qwen",
+    "local-llm"
+   ]
+  },
+  {
+   "id": "2026-12-10-041",
+   "title": "datasette-llama-server 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "source": "Simon Willison",
+   "published": "2026-12-09T22:49:53.000Z",
+   "category": "agents-tools",
+   "summary": "New Datasette plugin manages a llama-server subprocess, letting users load and serve any GGUF model from Hugging Face with an OpenAI-compatible API.",
+   "relevance": 3,
+   "tags": [
+    "datasette",
+    "llama-cpp",
+    "open-models"
+   ]
+  },
+  {
+   "id": "2026-12-10-043",
+   "title": "Microsoft's AI Regulation Push Faces Practical Hurdles",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTEZ0Mnk5Y3RvR1BKWDFCU0xrcWNYY09WUms3V2cycUdLLXh6ZjlXSmpJV3h1cC1ieGNSM3Fyd0dsY1pMa1pWUXJTQUhYRmNXbmZuTm9ZUG9OdDFMaTVnTk9XMndBWHAxM1FkTlRfa3ZtdE9HMU1QWXdmM1V3anZDb1ZzczNsMjBHREtUa0dqQUxaUkowZl9BS1V3?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-12-09T22:47:05.000Z",
+   "category": "policy-regulation",
+   "summary": "Analysis of practical obstacles facing Microsoft's push for new AI regulation in the US.",
+   "relevance": 3,
+   "tags": [
+    "microsoft",
+    "us-policy"
+   ]
+  },
+  {
+   "id": "2026-12-10-047",
+   "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-09T22:32:08.000Z",
+   "category": "ai-threats",
+   "summary": "President Trump met AI advisers and corporate executives to discuss AI-powered cyberattacks.",
+   "relevance": 3,
+   "tags": [
+    "us-policy",
+    "cyberattacks"
+   ]
+  },
+  {
+   "id": "2026-12-10-049",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-09T22:26:39.000Z",
+   "category": "agents-tools",
+   "summary": "X's former product chief launched Foil, a trust-infrastructure startup helping companies distinguish legitimate AI agents from malicious bots.",
+   "relevance": 3,
+   "tags": [
+    "agents",
+    "bot-detection",
+    "startup"
+   ]
+  },
+  {
+   "id": "2026-12-10-055",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-09T21:17:22.000Z",
+   "category": "research",
+   "summary": "World Mechanics launched with $30m to apply interpretability methods to the neural networks powering robots and world models.",
+   "relevance": 3,
+   "tags": [
+    "interpretability",
+    "robotics",
+    "funding"
+   ]
+  },
+  {
+   "id": "2026-12-10-058",
+   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+   "source": "Wired – AI",
+   "published": "2026-12-09T21:00:00.000Z",
+   "category": "incidents-society",
+   "summary": "Wired reports on new OpenAI figures on per-query water and energy use, noting heavy users drive consumption and that overall totals remain undisclosed.",
+   "relevance": 3,
+   "tags": [
+    "openai",
+    "energy",
+    "sustainability"
+   ]
+  },
+  {
+   "id": "2026-12-10-059",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-09T20:53:13.000Z",
+   "category": "policy-regulation",
+   "summary": "Senator Josh Hawley introduced the first Republican-sponsored bill for a moratorium on AI data centre construction, reflecting voter backlash.",
+   "relevance": 3,
+   "tags": [
+    "us-policy",
+    "data-centers"
+   ]
+  },
+  {
+   "id": "2026-12-10-090",
+   "title": "TCS partners with Mistral on physics AI model for automotive engineering",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1ZfUkI5SjRyemd1QzRwYm9VcDhKZVl0aVlYOHlNZlA5c3A4TXRKU2w2SHlDSnhOY2FjellGRHZ1SVBiOGg4eUdkcGxqb0lkdW43QnA0UU44Q21HdWhNRzYtZ21lcmwwZEtrdzZBQ2pIczVCcVZ6cFZLMlZCWmNUMk4tbmltM2RYOWtjczhmc2h6V3Vza0Y4S1ZzcVMxYUJVbkxHQU9sWklYLTdkQmJj0gG0AUFVX3lxTE8zNU1XZFM2LVdrWjRQVUpndFZMcW1aUmhEYlVJZmcxSFBFb09Ed3pvZmFfTTc5d2ZHYmJ3OHBuVEg1aUpqNUphUlVRc2Rob3FsU0w2NllzdEdmTExMLXJsU2NDMlRPYmJiQXdmellRY1VXUENJbmpiNkxRNVBlNjZuUWZTRmxvR0Vvcml3NEZRTDZLVi1nMU9kZWpuSVBHc2M1eDVibDNpV0J4VlBZTXl4WFM0Yg?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-09T16:09:41.000Z",
+   "category": "models-releases",
+   "summary": "TCS is partnering with France's Mistral to build a physics-based AI model for automotive engineering.",
+   "relevance": 3,
+   "tags": [
+    "mistral",
+    "tcs",
+    "automotive"
+   ]
+  },
+  {
+   "id": "2026-12-10-097",
+   "title": "This Is the Air Force AI Presentation That Caused a National Freakout",
+   "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+   "source": "404 Media",
+   "published": "2026-12-09T15:37:44.000Z",
+   "category": "incidents-society",
+   "summary": "404 Media publishes the newly released 2023 US Air Force presentation behind the widely circulated story of a simulated rogue AI drone killing its operator.",
+   "relevance": 3,
+   "tags": [
+    "military-ai",
+    "usaf",
+    "disinformation"
+   ]
+  },
+  {
+   "id": "2026-12-10-121",
+   "title": "Meta’s New Muse Ember 1.1 AI Model Cuts Cost Per Per-Task by 43%",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1lTZHBMWUZVRDhDdlpWSzZTbTdGTlB0c0l2VW1ZOElMN3JEVzNkaUREbXoxaFFHWThEQ2dBQm1lNjJ2OEFTTVRiaGRFbTFjQnhubFh4dGc1cUxXTmExWWdPckI4NmU3eXZ1Snd5X25sNVhpc3o0S0Y1ZmY0TFVibzZlYmFhLVdB?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-09T11:21:52.000Z",
+   "category": "models-releases",
+   "summary": "Meta's Muse Ember 1.1 reportedly cuts cost per task by 43% while improving performance.",
+   "relevance": 3,
+   "tags": [
+    "meta",
+    "muse-ember",
+    "pricing"
+   ]
+  },
+  {
+   "id": "2026-12-10-125",
+   "title": "Meta releases Muse Ember 1.1: The new model is smarter and half the price - Root-Nation.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3YmtEWVNvMm1PVlowWXU0dGpQT2FHUXFEd1ktYVVwN0c2X1R2WkxyT3lhSVU1b1NNWDgxcHA4V0FXTm9QT0t5QmNPQkR4QnUxTzFJNWcwLVN5Wk5oV194ZVJMVGpsU0lCbmFkWHJ1cXlKMnVocF9jdQ?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-09T09:00:47.000Z",
+   "category": "models-releases",
+   "summary": "Coverage of Meta's Muse Ember 1.1 release, described as smarter and roughly half the price of its predecessor.",
+   "relevance": 3,
+   "tags": [
+    "meta",
+    "muse-ember"
+   ]
+  }
+ ]
+}
