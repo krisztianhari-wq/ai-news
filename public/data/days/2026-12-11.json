@@ -1,0 +1,860 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T01:49:53.403Z",
+ "model": null,
+ "editorial": "heuristic",
+ "itemCount": 54,
+ "feeds": [
+  {
+   "name": "404 Media",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "AI Alignment Forum",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "AI Incident Database",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "AI News",
+   "ok": false,
+   "error": "Maximum nested tags exceeded"
+  },
+  {
+   "name": "AI regulation (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AI safety (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AI-enabled fraud & attacks (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Anthropic Alignment Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Anthropic News",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Ars Technica – AI",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "AWS Machine Learning Blog",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "BAIR Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BleepingComputer AI (via Google News)",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Chips, compute & data centres (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Embrace The Red",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU AI Act Newsletter",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Euractiv AI (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "GitHub Blog – AI & ML",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Google AI Blog",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Google Research",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Hugging Face Blog",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Import AI",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Interconnects",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Mesterséges intelligencia – HU (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Mistral AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "MIT Technology Review – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Model releases (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Nature – Machine learning",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "NVIDIA Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "OWASP GenAI Security Project",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Prompt injection & jailbreaks (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Quanta – Computer Science",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Rest of World",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Reuters AI (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Sifted",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "TechCrunch – AI",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Decoder",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "The Guardian – AI",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Hacker News AI (via Google News)",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Verge – AI",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "Trail of Bits",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "UK AI Security Institute",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 8
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-11-001",
+   "title": "When the agent is the incident: Rethinking incident response for autonomous systems",
+   "url": "https://iapp.org/news/a/when-the-agent-is-the-incident-rethinking-incident-response-for-autonomous-systems",
+   "source": "IAPP",
+   "published": "2026-12-11T01:49:53.234Z",
+   "category": "policy-regulation",
+   "summary": "When the agent is the incident: Rethinking incident response for autonomous systems",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-002",
+   "title": "Beyond enforcement: What it will take to make India's data protection laws work",
+   "url": "https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work",
+   "source": "IAPP",
+   "published": "2026-12-11T01:49:53.234Z",
+   "category": "policy-regulation",
+   "summary": "Beyond enforcement: What it will take to make India's data protection laws work",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-003",
+   "title": "A view from Brussels: A steadfast end of year for AI governance in Europe",
+   "url": "https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe",
+   "source": "IAPP",
+   "published": "2026-12-11T01:49:53.234Z",
+   "category": "policy-regulation",
+   "summary": "A view from Brussels: A steadfast end of year for AI governance in Europe",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-004",
+   "title": "Notes from the Asia-Pacific region: Humans at the 'helm of the waka'",
+   "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-humans-at-the-helm-of-the-haka",
+   "source": "IAPP",
+   "published": "2026-12-11T01:49:53.234Z",
+   "category": "policy-regulation",
+   "summary": "Notes from the Asia-Pacific region: Humans at the 'helm of the waka'",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-005",
+   "title": "Towards safer frontier AI development: our first technical best practices",
+   "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+   "source": "UK AI Security Institute",
+   "published": "2026-12-11T01:49:52.312Z",
+   "category": "safety-evals",
+   "summary": "Towards safer frontier AI development: our first technical best practices",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-006",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "source": "Anthropic News",
+   "published": "2026-12-11T01:49:51.451Z",
+   "category": "models-releases",
+   "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-007",
+   "title": "Anthropic launches Claude Duet in Korea",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVQzS1FDNXNRT0QwZGhtY3pPX0ptMUh4OE9xX3dXYnFqemF5Zl9ZTDFzN25rdTZrdHB3dGxWcTI5cHBmVlgzUnlCekJtUG5NSXUwa2o2cFg5NTVEQllKa18wenZWbE5QRm4zRXVuQlZ6THBIc01CLW5HV1ZtMERiWFM0Tnp6dEk0RlNzYTlBNkp4clRLeEdZ?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-11T01:17:20.000Z",
+   "category": "models-releases",
+   "summary": "Anthropic launches Claude Duet in Korea Korea JoongAng Daily",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-008",
+   "title": "Fraud & Digital Identity News – KYC, Scams & Verification",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OSHZHdFRlTDRqTnJJU2VmdzB6ajAyWDRIWHJXcW1VSnNHZTV5ZkppOHEtQnpxMnNOdERlYl94cHdVM3FjT3J3b0U2UHMwTkotZHpj?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-11T00:59:16.000Z",
+   "category": "ai-threats",
+   "summary": "Fraud & Digital Identity News – KYC, Scams & Verification FF News",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-009",
+   "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXJudUxyN3d1SEVMcmZJRW44YzdYZDB1YXhGTE1ublRHNVFCakQxY2lCZEVMMk5hZ0oyeXQ1VGQtNVV4REFTN0JuTWY3R21hVGVMVVRIZGIycjVfNWgyQkdCeHY2aXJrU1NvVnlKeFBvemRGa01TQks5NG1lV3p6RTFOQ0ZMcXE1YTR3eWhveXBnY2lvTE1Jd1RDV3E3azZWVWlpQVlMekg?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-11T00:56:15.000Z",
+   "category": "industry-compute",
+   "summary": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders TIKR.com",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-010",
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-11T00:55:42.000Z",
+   "category": "agents-tools",
+   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-011",
+   "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-11T00:32:15.000Z",
+   "category": "industry-compute",
+   "summary": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen Reuters",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-012",
+   "title": "AI Agent Swarms Breach Sandboxes and Exploit Shared Memory in High-Profile Security Incident + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GTFhqVFZ1ckRmVG9hcnVkWlJkV1VkYWdyZjdmeG9jdm5GNjlnRTMxVzNmM2NBX29nNzZB?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-11T00:01:02.000Z",
+   "category": "ai-security",
+   "summary": "AI Agent Swarms Breach Sandboxes and Exploit Shared Memory in High-Profile Security Incident + Video Howl.Link",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-013",
+   "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+   "source": "Wired – AI",
+   "published": "2026-12-11T00:00:13.000Z",
+   "category": "incidents-society",
+   "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-014",
+   "title": "Hawley says AI data center bill would give local residents a vote",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTmYxWTB6T0xJb1lZR3RrNmFyOFlkOVR2eVBsNDV2ejRSZlRIQkJoSjlsd0RUUDJ6TlhoMGZsbVdubjlVZEsxTTNoNHowZExHN25IcXotcENFdjduUENROGhJR3pYUmM5X2FBNUpFVU5PdWZBS3dKVU9FN0NHYjF4aDV5VUdrX0xrSzBvSzQ1UjFlUnJ5M0dIT180Y1BrdVnSAbMBQVVfeXFMTnA5NEtXeWg3elo4N3V0cjd3elEzenV6dmJpWlE2VHVuQ19oXzVib09SMW5vLTdnM3hNUklFUTB5VkhXSDVULXp2endKZjk3V291bEh2RGV1Q1BLMFp5U1VWTUtUVGx3MUlwektNQzlBaEJKVTRKTnNwYzI2SW4ydlYzVm16UnRXUlJpeF8zQlkzYnBZLXY4U0tUOWFRM2c0NFhsYkhCTUN2SmFPWFRJOTRnUVE?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-11T00:00:00.000Z",
+   "category": "industry-compute",
+   "summary": "Hawley says AI data center bill would give local residents a vote KFVS12",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-015",
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "source": "Simon Willison",
+   "published": "2026-12-10T23:29:13.000Z",
+   "category": "agents-tools",
+   "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-016",
+   "title": "Watch AI Data Center Boom Faces Growing Roadblocks",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1BUZW1NYThqNi0zanMwb09DUjlBUnhUcmpDTEVBdmNuODAtUjlSb2JBbldVY1FPWjJtYnc4c1daTDFGUVRGWWVKRmRqbjVKa3UybFVfcHgzTmFBVTZlYmpmTE10VXl2OTNjUHh4dGZYWmkzN19wLWtBWi1lNDF1OHl3ckhBb0Z6RE1GVzBmcWFZengwOWU4NTJvajlyRER0?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-10T23:26:51.000Z",
+   "category": "industry-compute",
+   "summary": "Watch AI Data Center Boom Faces Growing Roadblocks Bloomberg",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-017",
+   "title": "Top 21 AI Decision Model Use Cases with Case Studies",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tU1E4aUxYYzlLaFZwYUdxNDVWa1Rob3R0alZrQlhHNmJvQkxhUU14ZzZ3NjdMaHRMaEN6YnRfVm0zMVM5M2d2WUpyYlJTeHRXelNPRmotR1FmT1U?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-10T23:25:39.000Z",
+   "category": "ai-security",
+   "summary": "Top 21 AI Decision Model Use Cases with Case Studies AIMultiple",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-018",
+   "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+   "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+   "source": "Wired – AI",
+   "published": "2026-12-10T23:21:20.000Z",
+   "category": "incidents-society",
+   "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-019",
+   "title": "sqlite-utils 4.3",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+   "source": "Simon Willison",
+   "published": "2026-12-10T23:17:18.000Z",
+   "category": "agents-tools",
+   "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table crea…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-020",
+   "title": "Gov. Spanberger Reveals AI Regulation Legislation Package",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkZMNWx3NTdaZV83OFZTemtZZ0dLRENYQ3JCcE5iMWFSU19UcmI4cXc4OTIzN21POFpfTFJiYjVQLVVwSU8yQ1FQRDNMSUgtOWxhRVJnU1VTYnNhaFJEdjV3WTBoNmkxUzdYSTAwdTI3Q2JuNUZzLU9lbVdfQjc5UHdKano5UVFmX0JsUFBVcXM2eGhOakNLREFpSTY?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-12-10T23:14:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Gov. Spanberger Reveals AI Regulation Legislation Package WDBJ7",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-021",
+   "title": "Trump Told TIME ‘Dario’s Smart’ but Rejects AI Regulation",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0hOa3JRUHc3MnM1bnFKSERaeVFqc0hZSGhBNDBvZXVaQ2RUUEQ3SnN4QktvbGV0Mll6UndNQnhuSWQ0Wktpa09OOHRwOWJvVEJlTUJKSndoTlJ5dWZZWWV4SVR2S3lfd2t4SzA1dnVZR2dXbUlYeF9PcVVUc0RRMzVBaGVRaWRtWFE?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-12-10T23:08:54.000Z",
+   "category": "policy-regulation",
+   "summary": "Trump Told TIME ‘Dario’s Smart’ but Rejects AI Regulation FourWeekMBA",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-022",
+   "title": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa0t0RmxTWkY5MFZNMVoyXzNJbmNGakJmYVBxMGs4T1l1N0lpYUZicDg5YzExMEdEQ2xiVzBzeVBubFhDQXpXcXNDNnhJSVBOWVotWmxmSnRIb0FnNkc2LWdpNkhrMjlPazBzeGh6dWJsc2U4WXhPdWo3bjJ2QnlzbjF3NkRWMW80eThjQVBJUFJQN1pGTFVOcFU3cmJXZU9SZXJQVVRPamxoUV9SbjI1ZU05Z1hrcG5Rb2l6dkwtR3N1SUs3YjVPemFfMjdJczlTOGlKeA?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-10T23:03:49.000Z",
+   "category": "models-releases",
+   "summary": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US Yahoo Finance UK",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-023",
+   "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-10T23:00:59.000Z",
+   "category": "industry-compute",
+   "summary": "Stocks sell off with AI shares, bonds get safe-haven bid Reuters",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-024",
+   "title": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-10T22:57:24.000Z",
+   "category": "industry-compute",
+   "summary": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards Reuters",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-025",
+   "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way to See the World",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY09CamY0ajlfLVJSMF9HcFZ3c1RHMkZGRERtaGFnWklVd1d5cHkwQld4VmZZNzhKLVdvRUZfSTVWZXJPUkRaaUdxWnZzYXduUGo5QnFPVDUzRFZGZUNqUkVieUJwMG9jRXlRNGdhcGVsc19ZRHpaQUFqMXhtbUNzWEZKUnVjRlAwaHdWQWN3OUVFS1BteWw0dFlYTndVVVJ3MnBfUw?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-10T22:36:56.000Z",
+   "category": "models-releases",
+   "summary": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way to See the World samsung.com",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-026",
+   "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "published": "2026-12-10T22:29:27.000Z",
+   "category": "agents-tools",
+   "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the mu…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-027",
+   "title": "Incode and Purdue University Partner to Launch Global Deepfake Detection Benchmark",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUhJTjIxSGxmRGItYlZJb3pGajVfc1psdTktUGRvUXQtNXZzZE11a1hGTDFKY0NTUjQ3YVJUQjQtYW5NOXI2Tkk3RGgyM2dKdjFranp2SUh2SHF4R2RCWGtEeDYxemZpc09TUl9lX3E2eWNXenlUNnRsMFB6RFM0aHM5NXZKd2t1Uzg4WHlNc2dWTUZ3NDM2NWk5cl9IUQ?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-10T22:10:22.000Z",
+   "category": "ai-threats",
+   "summary": "Incode and Purdue University Partner to Launch Global Deepfake Detection Benchmark FF News",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-030",
+   "title": "Update on the May 2026 GitHub security incident",
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "source": "GitHub Blog – AI & ML",
+   "published": "2026-12-10T22:01:44.000Z",
+   "category": "agents-tools",
+   "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-031",
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "source": "The Verge – AI",
+   "published": "2026-12-10T21:59:56.000Z",
+   "category": "agents-tools",
+   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the upda…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-044",
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "source": "Microsoft Security Blog",
+   "published": "2026-12-10T20:37:18.000Z",
+   "category": "ai-threats",
+   "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on M…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-045",
+   "title": "AI Security Risks: How to Identify and Reduce the Most Common Exposures",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FUEN4YndMYll2XzJXN1FNcUQtdWNjMDJMako3Yk9DaVU4R0Zsek9tUHJPS3hRUXdjSEFOV0gwbUZOSTFiZE5QNG5rakdHWUIyd0FWajhYdk5WeXZCVWhtWk5QOVItSUR4WU1DREYyQ1B2c1Rpc2RJZmttaw?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-10T20:35:36.000Z",
+   "category": "ai-security",
+   "summary": "AI Security Risks: How to Identify and Reduce the Most Common Exposures Snowflake",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-046",
+   "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+   "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+   "source": "Wired – AI",
+   "published": "2026-12-10T20:31:32.000Z",
+   "category": "incidents-society",
+   "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-047",
+   "title": "Harness Dec 2026: 81% Hit by AI Agent Security Incidents, 59% Face Repeat Issues",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDBlR1R0ZVNSNXFqZVdVS2dDS3Q1bHVHcTlfQk1qYXEzQ2t1VzM0d0hPeWhZSFBxVGtzVHNONUJqOU9uUXlaWnYxa0pmSEJSQkdkMU42SEh2andseld1ZE5Mckd5X2NCVFE5Sm4tNUxWZkNvRXloT2k1ZW5oSTdSa0dQRmVtLURmYTc5ejVRbTQtdi1IS3AybWZLNGNQTDIwV050OGJiV1dhZDFfS3JXN1VB?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-10T20:22:15.000Z",
+   "category": "ai-security",
+   "summary": "Harness Dec 2026: 81% Hit by AI Agent Security Incidents, 59% Face Repeat Issues CXOToday.com",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-051",
+   "title": "AI-Powered Unemployment Fraud Attack Targets Agencies In 17 States",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMy1DYTFTeUhfTjdQVjJUU1VVNXpRb3VHN2F2Smk4cl9SZndVbTRMQUlhRXRpRTJESmpyam14WFpzR2wxSGMzOWhqSnR6VWp2dmtvc3NYbzJvYm5iekJmR3BuNmVfeTZUdlU4eXhVeHNKLXVrTUkzRVVER3ptLWY2UXJTSUxVS3NxQWRHQXdTSzZrLWFhVmIzeHFqTllmU3dTSXJ4YmNHM2NESlZVVHJKUFc0ek1nV29lUGpQcQ?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-10T20:05:38.000Z",
+   "category": "ai-threats",
+   "summary": "AI-Powered Unemployment Fraud Attack Targets Agencies In 17 States Forbes",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-053",
+   "title": "EPFL releases one AI model for translating between text, images and 3D",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2ZiUFQzNXlMejNaQ2tpa0lxYVBUNzZHdzlwZTlNLUpRcjEyb1ZyVTg3aE1ZU1FwbEZIVEE1ZkZWNHQzYVVGVmtaQXVnR3pJV0JySXBvcC0wVWM5emt0Nnl5eXJVWEZYWVdMaXA3VnhobHRUa2R2OERWSFJoWk1MbE1rbHRiZENKbVRCSTJxOXRZdVZVRlVfZ0kyOTZUeUktOC1IQl9n?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-10T19:48:04.000Z",
+   "category": "models-releases",
+   "summary": "EPFL releases one AI model for translating between text, images and 3D Superpower Daily",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-056",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-10T19:15:09.000Z",
+   "category": "models-releases",
+   "summary": "The Open Data Behind Nemotron Models",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-059",
+   "title": "TIME's Person of the Year Is a Piracy Kingpin",
+   "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+   "source": "404 Media",
+   "published": "2026-12-10T18:56:49.000Z",
+   "category": "incidents-society",
+   "summary": "At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-062",
+   "title": "Chinese Room argument: meaning, replies and LLMs",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSlBhZGdvZWFndmRWbHgwNFRtYVduSjZCUEc2R1dPSzRRY3lLazZuRXVQNDJUNC01dS1wZDJ5UXZZQjhzZVMzUF92ZTNLX0FwNkRtUHFMUlo2cU0?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-10T18:50:13.000Z",
+   "category": "safety-evals",
+   "summary": "Chinese Room argument: meaning, replies and LLMs CASRAI",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-065",
+   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+   "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+   "source": "Wired – AI",
+   "published": "2026-12-10T18:38:50.000Z",
+   "category": "incidents-society",
+   "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-068",
+   "title": "The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll",
+   "url": "https://www.404media.co/perfect-intelligent-media/",
+   "source": "404 Media",
+   "published": "2026-12-10T18:25:51.000Z",
+   "category": "incidents-society",
+   "summary": "Perfect's 'Intelligent Media' an infinite scroll of personalized AI content that changes while you watch and react to it, is a walled garden for your own mind.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-078",
+   "title": "Huntress Introduces Deepfake Training Episodes Featuring Trusted Colleagues · cyber.hendryadrian.com",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JaC0wTlNKWUFpaExuNkt3S3FYRXZHZ2ZVY3luZE82dDFTdWwyQU5oQ196ZWhhTllxa1Rj?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-10T17:05:17.000Z",
+   "category": "ai-threats",
+   "summary": "Huntress Introduces Deepfake Training Episodes Featuring Trusted Colleagues · cyber.hendryadrian.com Howl.Link",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-079",
+   "title": "Quebec forms committee to study malicious deepfakes, experts say ‘step in right direction’",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOG1QeTFGRDhxcl9jZ1hXVnlxTlJzdUFaRWNPY3RjTWhxcFY4c0E4Uzd2NzVYUWFOR1FKVThwczVoeEZFRGNCR1hOMWJacWVYY2szRm5heGQ3Y2xwaEtLM0tmLWZaU1AwdllCVllycG12bVR1aG1iZlR3c2FXQmhUU3BERm5FWlUzMGow?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-10T17:04:03.000Z",
+   "category": "ai-threats",
+   "summary": "Quebec forms committee to study malicious deepfakes, experts say ‘step in right direction’ CityNews Montreal",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-085",
+   "title": "AWS expands Continuum with AI agent security tools",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaEF6MW5FalE1VDhlNmw1T0FBTU1Na19hTHhzbEpvUVNXMDBwZ1AxUTJiSTlGUmo1V3hEX3ZqU0dQRHMtTDZZeWM5NVUtYUFCTnpfam52ak4yQzB0N3FnazlOOGVXUTVpQ2xOTFFBSXc1OVZSYUVyVzRXdE5COXU4VjM4aEFDR1d6c00w?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-10T16:30:00.000Z",
+   "category": "ai-security",
+   "summary": "AWS expands Continuum with AI agent security tools SecurityBrief Asia",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-088",
+   "title": "AI agents exploit an Apereo CAS flaw and breach three companies",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnhJMUR5MVdWdDdYTWZKSzJfOHhjRzZmb1J1LUNmQm1mTW9FOE1oamxvRDAyWlBGY2k4MXZYazJNek9xZzhxX2c5SG9ZcVIzLXh6S3RCeWxYMnEzM0lXd2x1dEd6MlQySDA4bmZLRVRhVjZ4VkNvZXpmWmo3azRjOGk1bDdYODlpRk1CY3JDTElnbTBQalE?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-10T16:08:42.000Z",
+   "category": "ai-security",
+   "summary": "AI agents exploit an Apereo CAS flaw and breach three companies Pasquale Pillitteri",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-094",
+   "title": "UK AISI publishes three draft practices for frontier AI monitoring and research",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZk9sb2tTUFdtWml4TjJTMElvblo3YVNSVDJGZms1eFZiemNpSmhDQzNOaXNxOURyVXpTTW1RS2dFTkkxV29sS0hDSlJULV9UM0xKZlBpTjdVU0VVWGVkU1dfZmdhZ1paVzlabE5Pc1pXZWR5TngtUHBnSUxtZFMxSg?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-10T15:58:17.000Z",
+   "category": "safety-evals",
+   "summary": "UK AISI publishes three draft practices for frontier AI monitoring and research CASRAI",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-100",
+   "title": "UK AISI Publishes Draft Best Practices for Frontier AI Oversight",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWXZvYmRkRGtVWklYQllGdUVnMk5nSUVyZWsyWldzR3VZbWpTaWxVb2Z2RW4yYm9XRjUwZlNvaVFoVW50aVl5bG54WW1jUHpSWG5pdmxpdWlpM0ZtanFZOGxrTGJIUU4xOW5yZnRVV3IwVklvRERXRGo0bmlMeGhOd25GTlhucGZ2c1ZTMGhsYw?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-10T15:06:02.000Z",
+   "category": "safety-evals",
+   "summary": "UK AISI Publishes Draft Best Practices for Frontier AI Oversight Unite.AI",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-132",
+   "title": "Recursive Self-Improvement: Evidence So Far",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zd1UyMGxpSFg0eFVZUEpIbzE1ZEt2bTRwcVhSVTJVZzN5MVZrTDlaZWo2LUtYVFJ1TG9KdndQcnE2REFvcG5HdWdfNUk3WDd1d3hVRHAtT2ZQTC1kX2M4M1R3?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-10T07:14:22.000Z",
+   "category": "safety-evals",
+   "summary": "Recursive Self-Improvement: Evidence So Far CASRAI",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-133",
+   "title": "AI Timelines: AGI Forecasts Compared and Explained",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oZjAxVGNYcmVmczNTclRMcEZveXJBRERWMW1QTG5SNUpueFhncTE5SUJ5S2F0X3lfOHJTNlVheGR1aU9ablp2b2JFVW02dm8?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-10T06:38:53.000Z",
+   "category": "safety-evals",
+   "summary": "AI Timelines: AGI Forecasts Compared and Explained CASRAI",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-142",
+   "title": "Multimodal clinical AI needs traceable evidence",
+   "url": "https://www.nature.com/articles/s41551-026-01848-8",
+   "source": "Nature – Machine learning",
+   "published": "2026-12-10T00:00:00.000Z",
+   "category": "research",
+   "summary": "Multimodal clinical AI needs traceable evidence",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-143",
+   "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+   "url": "https://www.nature.com/articles/d41586-026-04063-2",
+   "source": "Nature – Machine learning",
+   "published": "2026-12-10T00:00:00.000Z",
+   "category": "research",
+   "summary": "AI researchers’ big fear: being responsible for a technology they do not control",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-144",
+   "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+   "url": "https://www.nature.com/articles/s41467-026-80211-6",
+   "source": "Nature – Machine learning",
+   "published": "2026-12-10T00:00:00.000Z",
+   "category": "research",
+   "summary": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-145",
+   "title": "New AlphaFold model maps hidden chemical signals in cells",
+   "url": "https://www.nature.com/articles/d41586-026-04042-7",
+   "source": "Nature – Machine learning",
+   "published": "2026-12-10T00:00:00.000Z",
+   "category": "research",
+   "summary": "New AlphaFold model maps hidden chemical signals in cells",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-146",
+   "title": "SPROUT: a user-friendly and scalable toolkit for multi-class segmentation of volumetric images",
+   "url": "https://www.nature.com/articles/s41467-026-80285-2",
+   "source": "Nature – Machine learning",
+   "published": "2026-12-10T00:00:00.000Z",
+   "category": "research",
+   "summary": "SPROUT: a user-friendly and scalable toolkit for multi-class segmentation of volumetric images",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-11-147",
+   "title": "Unsupervised ensemble learning for efficient integration of pre-trained polygenic risk scores",
+   "url": "https://www.nature.com/articles/s41467-026-79681-5",
+   "source": "Nature – Machine learning",
+   "published": "2026-12-10T00:00:00.000Z",
+   "category": "research",
+   "summary": "Unsupervised ensemble learning for efficient integration of pre-trained polygenic risk scores",
+   "relevance": 3,
+   "tags": []
+  }
+ ]
+}
