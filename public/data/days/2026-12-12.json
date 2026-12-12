@@ -1,9 +1,9 @@
 {
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T01:46:17.777Z",
- "model": null,
- "editorial": "heuristic",
- "itemCount": 54,
+ "generatedAt": "2026-12-12T06:50:25.647Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 46,
  "feeds": [
   {
    "name": "404 Media",
@@ -18,7 +18,7 @@
   {
    "name": "AI Incident Database",
    "ok": true,
-   "items": 10
+   "items": 0
   },
   {
    "name": "AI News",
@@ -53,12 +53,12 @@
   {
    "name": "Ars Technica – AI",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "name": "AWS Machine Learning Blog",
    "ok": true,
-   "items": 4
+   "items": 1
   },
   {
    "name": "BAIR Blog",
@@ -82,8 +82,8 @@
   },
   {
    "name": "EU AI Act Newsletter",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 0
   },
   {
    "name": "Euractiv AI (via Google News)",
@@ -93,7 +93,7 @@
   {
    "name": "GitHub Blog – AI & ML",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "name": "Google AI Blog",
@@ -118,7 +118,7 @@
   {
    "name": "Hugging Face Blog",
    "ok": true,
-   "items": 2
+   "items": 0
   },
   {
    "name": "IAPP",
@@ -127,8 +127,8 @@
   },
   {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 0
   },
   {
    "name": "Interconnects",
@@ -138,7 +138,7 @@
   {
    "name": "Latent Space",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "name": "Mesterséges intelligencia – HU (via Google News)",
@@ -168,7 +168,7 @@
   {
    "name": "Nature – Machine learning",
    "ok": true,
-   "items": 6
+   "items": 0
   },
   {
    "name": "NVIDIA Blog",
@@ -178,7 +178,7 @@
   {
    "name": "OpenAI News",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "name": "OWASP GenAI Security Project",
@@ -218,17 +218,17 @@
   {
    "name": "Simon Willison",
    "ok": true,
-   "items": 6
+   "items": 4
   },
   {
    "name": "TechCrunch – AI",
    "ok": true,
-   "items": 9
+   "items": 7
   },
   {
    "name": "The Decoder",
    "ok": true,
-   "items": 8
+   "items": 6
   },
   {
    "name": "The Guardian – AI",
@@ -243,7 +243,7 @@
   {
    "name": "The Verge – AI",
    "ok": true,
-   "items": 8
+   "items": 6
   },
   {
    "name": "Trail of Bits",
@@ -258,603 +258,702 @@
   {
    "name": "Wired – AI",
    "ok": true,
-   "items": 3
+   "items": 0
   }
  ],
  "items": [
   {
-   "id": "2026-12-12-001",
-   "title": "Notes from the IAPP Canada: Alberta's 23andMe decision and relational privacy risk",
-   "url": "https://iapp.org/news/a/notes-from-the-iapp-canada-albertas-23andme-decision-and-relational-privacy-risk",
-   "source": "IAPP",
-   "published": "2026-12-12T01:46:17.767Z",
-   "category": "policy-regulation",
-   "summary": "Notes from the IAPP Canada: Alberta's 23andMe decision and relational privacy risk",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-002",
-   "title": "LLM vs SLM: 5x Cheaper Tokens and When Small Wins",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXcwbUVSOG9mM2NFSnQyMzVJc3ByREFZbzRvclBBbTJvczdzaE9yMWtzZlM4NjFUbXBYQ3lSRzdNMzJVSHEwSDRyaWdlQ2pkZ1JlelUyZy1WV1JzT0ZmdXV1aFNBSm9zT2VKUVZGN0d1QmNyNkpJOTIxdlFHLUxYd1M5ZGU1bWFPWGw4cnRfNi0?oc=5",
-   "source": "Model releases (via Google News)",
-   "published": "2026-12-12T01:40:46.000Z",
-   "category": "models-releases",
-   "summary": "LLM vs SLM: 5x Cheaper Tokens and When Small Wins shattered.io",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-003",
-   "title": "General Compute launches Abliterated private inference platform for security teams",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONVRoUWxfS18wTFYtRjZoRmNlNFhtRVJIbDNHUWJqTnlVOEw0MHlueDNWemdBVkNySjR2MS1EY0J3TXRVRHlmZGVxUVMzMEF0VlI1c2tQNFlyeFlHZWdEaUxQZVdrc2JydE0wUEYzRE1oSy1aQzhDUVpicXJTQVJ3RTZ5MVh6VlEzckZMUUFsZjJVdlpXQnVrQnlmcFZxSEg4VFNoRURZRHV3aVZmWEhEMmp5R0VsWmM3U0JSYk5XckpaaE5tcjlBQ1lHUVBEWGxfSExnWjlPTmQtYmZ0bEdxUHJjMm1VcHlvcFV2dzZPd1RrQTFaSldUY2kxV2xTRXlN0gHQAUFVX3lxTE8zY3hoSDdwVlhSUTZUWmxlWjR5UWx5RjRXQ3Vqek41elBnVUtucDA2VDQzeVdyUXl3QVZScEJDOGlpWTBvaWlMNFp0XzFaaGVXUXNfVzBJZWhEd1ozV2FjbUI4cVVOYVAyRXFsMTYzUHRsRjlYWjJtT19IR2tIOU5TNXBBVk5GRG04OS1GcGZHOUQtY1VTZjRJSFhyS0YtNWZvVDhFYldyamhIenFFZWx2bExObGQ1NlNGM3ZZUU5yVEdUWkhPOTg2bDdLUU52RHA?oc=5",
-   "source": "AI-enabled fraud & attacks (via Google News)",
-   "published": "2026-12-12T01:26:34.000Z",
-   "category": "ai-threats",
-   "summary": "General Compute launches Abliterated private inference platform for security teams TechGig",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-004",
-   "title": "Forescout report reveals most AI-generated malware relies on simple commodity tools",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3ZIU3AtOGk4WnpDLXNhLUUtakJkS1BfNVlnZ24yamNudmIyN2Vvb0diNEJJUk4xNC1kSG80M0lMZUhkMDR1YmhfYjFlRFd4dDlzVXplQ20tQTE5Wk1YSG9hcTZ3aXFuTVhjYmxNS0VuX3hNWTNFS3QxSnE3c0EzVjIzbTcwMFhGQVd3Yng2T294TG01aHU3U0djSXE2Z0R2a0pSc0tqU2lqUTRheGZkbG05QUFCbk5oLWJuNnhoVUlFcWlOMG40ZVZ1dU1Sem1UWm5zMUZiZi1uQUtiVV9LX2Vsb2xNUjFaSk1nREpxdVFUdFpiaDZiTGdtWWt4bDhCalE?oc=5",
-   "source": "AI-enabled fraud & attacks (via Google News)",
-   "published": "2026-12-12T01:26:33.000Z",
-   "category": "ai-threats",
-   "summary": "Forescout report reveals most AI-generated malware relies on simple commodity tools TechGig",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-005",
-   "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5",
-   "source": "AI regulation (via Google News)",
-   "published": "2026-12-12T01:00:22.000Z",
-   "category": "policy-regulation",
-   "summary": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation NBC News",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-006",
-   "title": "Pangram vezérigazgató elismeri, hogy a mesterséges intelligencia detektorai továbbra is adhatnak téves riasztásokat.",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZk82OVlnM3dVbm5yaXMtVXAxYi1SenE3QUlnT0xHSW4tbzRDd0lWR1pSSEtNay1hdnlTNEtVOXNKbFZYR25WcjNYbUZlMjNmbFZuLXBaZzEwOW5WQ2tmU05MRjdvWnREbmkyekFmRlRwTlZSVzE0cXlseXQxSi1TZUpSVUh4SXZMcnc?oc=5",
-   "source": "Mesterséges intelligencia – HU (via Google News)",
-   "published": "2026-12-12T00:58:07.000Z",
-   "category": "policy-regulation",
-   "summary": "Pangram vezérigazgató elismeri, hogy a mesterséges intelligencia detektorai továbbra is adhatnak téves riasztásokat. Vietnam.vn",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-007",
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "source": "TechCrunch – AI",
-   "published": "2026-12-12T00:11:21.000Z",
-   "category": "agents-tools",
-   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-   "relevance": 3,
-   "tags": []
-  },
-  {
    "id": "2026-12-12-008",
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "source": "Simon Willison",
-   "published": "2026-12-11T23:52:35.000Z",
-   "category": "agents-tools",
-   "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Data…",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-009",
-   "title": "Cybersecurity AI Agents Need Evidence Checks Beyond Task Scores",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1RRUHcwM0M5M3hQUWtzNkUzS0hSbGhvOUJyYlBOTEQyejdOR2JwUkJZMjVZcXdUSkw0eDZoQWNPZFVPb21FZ0NGZ0d3Y09TUUJDS2dKUFo0UHZxVzlaeGNsN3AxUDdRZ0RFWktxX3Q3MzdaTElwamI4SWl2Qnp3V3R3U0tGTlVhMXBEOEJTS0ZpUQ?oc=5",
-   "source": "Prompt injection & jailbreaks (via Google News)",
-   "published": "2026-12-11T23:32:17.000Z",
-   "category": "ai-security",
-   "summary": "Cybersecurity AI Agents Need Evidence Checks Beyond Task Scores Bioengineer.org",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-010",
-   "title": "GitLab faces criticism over hidden AI agent instructions",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFFuRHVhbFpJN3VWd09Kd3RjYWpPa2wzSklwQnRrSnhacXAyR1hIWjg0aF9kTllXcVhaa201Mlo2OE5sZVp2ZkxYVVg1ZHJ4TG1oVHpCakFiSDFrWDZyUHJWbmpoTHVIQWYtaGF4WVdBNUNRbkY4aDY2TENKLURlV3ZOX0NZeks2bTdYdWp2SQ?oc=5",
-   "source": "Prompt injection & jailbreaks (via Google News)",
-   "published": "2026-12-11T23:15:22.000Z",
-   "category": "ai-security",
-   "summary": "GitLab faces criticism over hidden AI agent instructions SC Media",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-011",
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "source": "The Verge – AI",
-   "published": "2026-12-11T23:13:05.000Z",
-   "category": "agents-tools",
-   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI,…",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-012",
-   "title": "Sweeping A.I. Regulation & Safety Agenda",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PRHk3UHVSbVZaVkR2UC1oVHNaTXhtWEZYS0pDVExMcnNWSjl5SjF1d2FpMWxHM09hMHhlMEZBb0drMGFySmIwclB0Ni1FNUNxOVFJeHB3TTdiZHRyRXhWLVE3azVRWDRVSWc?oc=5",
-   "source": "AI regulation (via Google News)",
-   "published": "2026-12-11T23:04:44.000Z",
-   "category": "policy-regulation",
-   "summary": "Sweeping A.I. Regulation & Safety Agenda New River Valley News",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-013",
-   "title": "West Virginia governor says he was disappointed by AI data center building pause",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalFCSXdwUDNoVG1KMU9tWHllYVlsNDVGV3R4d1NQRlQwb2tTeVZiQjFHT1lRbDdDR0NfRTFKekF1dkpYVHA2cEItUm80NlRDS0szOXBLYkhXN1JUcjJ5TFZpaDAtTTh6NnQyZjUtZGpNd2hwVDhwcGdzQ0RHVWNnVXR6R1lFbS1TUndLMjZaYVdsUENuOGVKcDF4anRoT1NTRUJ3SW1JdWlvWkg1V1U1Rw?oc=5",
-   "source": "Chips, compute & data centres (via Google News)",
-   "published": "2026-12-11T22:47:00.000Z",
-   "category": "industry-compute",
-   "summary": "West Virginia governor says he was disappointed by AI data center building pause CBS News",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-014",
-   "title": "Huntress Partners With ElevenLabs To Bolster Employee Defenses Against AI Threats",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpDc0VJY0lnSms0MUZ1S0ZrWVU0V3NjeEQtc0lvaTZXT3dUMlpkYmcxUmlHb09VRllDd1pGbzY5NlI0ejFxcXRleXdBTF9uTzZEMTZ4RGk0Y2dub2NXRGhKNUJYRi1KMVBrdnB4NmxZNEhuZTlvT3RadlhFa3BVelE4OVlFQlBJMUFkVDAwaHYyd2lZSEw1Wm1veFRvNTZkNnZyR21ucDU3UQ?oc=5",
-   "source": "AI-enabled fraud & attacks (via Google News)",
-   "published": "2026-12-11T22:38:35.000Z",
-   "category": "ai-threats",
-   "summary": "Huntress Partners With ElevenLabs To Bolster Employee Defenses Against AI Threats Redmond Channel Partner",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-015",
-   "title": "GPT-6.3 Astra",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "source": "Simon Willison",
-   "published": "2026-12-11T22:30:41.000Z",
-   "category": "agents-tools",
-   "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per ta…",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-016",
-   "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-   "source": "Schneier on Security",
-   "published": "2026-12-11T22:06:33.000Z",
-   "category": "ai-security",
-   "summary": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-017",
-   "title": "The SAFE AI Act’s Verifier Scheme Grants CAISI an Excessive Amount of Power",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGZyQUo2elZwMENkdmNzQzE3b3R6WFZ2Qi1UNWZHN1NFblhzY3V2VHFwVy05OVlkTm1YTGtNNEx2WlhjOWNVNGhTYjB2UlphdnFzYzhIbnVwMXpZQk02NFhHci1aNWFVcGk3cDJYLU5GQ0ZRUW9wRHlPRWxSUFFBS185V2hIc3lCeWFsXzR6V0VvUU1O?oc=5",
-   "source": "AI safety (via Google News)",
-   "published": "2026-12-11T22:02:59.000Z",
-   "category": "safety-evals",
-   "summary": "The SAFE AI Act’s Verifier Scheme Grants CAISI an Excessive Amount of Power Cato Institute",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-018",
-   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-   "source": "Reuters AI (via Google News)",
-   "published": "2026-12-11T21:45:07.000Z",
-   "category": "industry-compute",
-   "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-019",
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
    "source": "Microsoft Security Blog",
-   "published": "2026-12-11T21:40:18.000Z",
+   "published": "2026-12-12T03:20:24.000Z",
    "category": "ai-threats",
-   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation,…",
-   "relevance": 3,
-   "tags": []
+   "summary": "Microsoft warns that attackers are abusing agentic offensive frameworks such as the open-source ARTEX, where AI agents plan and execute attacks with minimal human input, and outlines defensive measures beyond patching.",
+   "relevance": 5,
+   "tags": [
+    "microsoft",
+    "artex",
+    "agentic-attacks"
+   ]
   },
   {
-   "id": "2026-12-12-020",
-   "title": "GPT-6.3 Astra system card reveals Chrome exploits in 90% of tests",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeU8xQTFnNkZLZm1Gemx5Sy1JMk5DNFhheXF1b09CQllad3RZYjdyMnBJYVVNQml1eS1ldzVGOV9KajdubTZ6eUZvNGdYdFU4S2d3Qk91TkFJTkpDREhza0Y2bXVTa182TmhheU9HTGxmVG9ITndYX2Fkcms1UGNkQk1Wd01WY3BaZXNyUWRmcnVuYlJDdV9IVg?oc=5",
-   "source": "Prompt injection & jailbreaks (via Google News)",
-   "published": "2026-12-11T21:38:42.000Z",
-   "category": "ai-security",
-   "summary": "GPT-6.3 Astra system card reveals Chrome exploits in 90% of tests Pasquale Pillitteri",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-021",
-   "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5",
-   "source": "Chips, compute & data centres (via Google News)",
-   "published": "2026-12-11T21:30:00.000Z",
-   "category": "industry-compute",
-   "summary": "Nvidia Makes Changes To Block China's Access To Its AI Chips Investor's Business Daily",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-022",
-   "title": "SpaceX vs. Anthropic: Here's Where I'd Put $1,000 Right Now",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcDRPeFhWTHdoUm1EcUgtMi13WV9zaWtxLVI3SnZ5bkpDaFo1d0JPMV9UaGRTaFdxZk9rYzl3ellvVjNJV1lrVEZxRFFPWEhSSkVsZG4zZ3NnbDNmQ0ZOZy1heTdzWDM1TDBzc1dVYnhMQnZHUUQ5U254aWhkSk90TUl0bmtlMW54cTdSckpYQ0NwcjNzLUZSaERRM0l2ZmhoVEN4eXVOcW96dE41VnVldU5IV0c0TWM3djBSb25nZnQta3Y2QzNLblJYWk0wcTQw?oc=5",
-   "source": "Model releases (via Google News)",
-   "published": "2026-12-11T21:26:50.000Z",
-   "category": "models-releases",
-   "summary": "SpaceX vs. Anthropic: Here's Where I'd Put $1,000 Right Now The Globe and Mail",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-023",
-   "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmQtSUtyQURNVk5zcnVKMHJHZzlOaWFjbTRmMTJMcUd5TFdLX2RGRWUtejQtRm1KelRGYzlIZVZtSGE0X0owRUI3djFaZXhaX0VtVm5mVFB0QUthR1B4Nkg2Y3Y4S0FodWRiWlQ1RWlpaTN4NHRlSnlnLTRUbmtYQUFLMjFHbE9PYS1rdDQzZm5PVlh2enBwQWFQN2dHT3NmRmVZZU12MnNvMm9Jczc2R05nSFNaUUlNdGlIRV9PdWphb3FuSUE?oc=5",
-   "source": "Model releases (via Google News)",
-   "published": "2026-12-11T21:22:37.000Z",
-   "category": "models-releases",
-   "summary": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model Yahoo Finance",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-024",
-   "title": "datasette-graphql 3.2a0",
-   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-   "source": "Simon Willison",
-   "published": "2026-12-11T21:16:05.000Z",
-   "category": "agents-tools",
-   "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-025",
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "source": "TechCrunch – AI",
-   "published": "2026-12-11T20:57:05.000Z",
-   "category": "agents-tools",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-026",
-   "title": "Zscaler says AI agent exploited Power BI Report Server zero-day",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wMTNOTVlqU2Npbk4zZ2FOdGRrQ2lvY1BtckFLMmxZWVg3V3paNmRaWFA5M2dMZGJCSnpiOVB1TjhiRUxfV3E4VC1iTmFJc2ltTnl5SWd5aDJjZ0FlbzhCTzZHRzBvOGVjWVE2cDU4S3k3WlVmNTRj?oc=5",
-   "source": "Prompt injection & jailbreaks (via Google News)",
-   "published": "2026-12-11T20:53:00.000Z",
-   "category": "ai-security",
-   "summary": "Zscaler says AI agent exploited Power BI Report Server zero-day Crypto Briefing",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-027",
+   "id": "2026-12-12-043",
    "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzJOOFNwU1ZEZnF4ZFRaYXNOYVR2NFVRQ0ZEX01LVndBQ21CaTNQSm9uel9tSk1WMWtGQk5MVHlQaHVsMEs5Sjl6Y3pwVGdxelRrX013YjZ3dHZrZzVnM3BwdUdpSndMNVJsVVJzZ1dINXd2OWJZYVo2VXlqNXVXY2VzVVdpYnVVd013RDJBUTllNFRJWFE4SG55TlJkbS0xRnVIT1cxWTVKRXE2Zm9abU9mSlloeWgtM3U0Y1FDeHpQcTQtZ0JqdlUxWVAxdDZPbGlZ?oc=5",
    "source": "Prompt injection & jailbreaks (via Google News)",
    "published": "2026-12-11T20:48:19.000Z",
-   "category": "ai-security",
-   "summary": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix VentureBeat",
-   "relevance": 3,
-   "tags": []
+   "category": "ai-threats",
+   "summary": "VentureBeat reports Zscaler's finding that an AI agent exploited a Power BI Report Server zero-day, with Microsoft not yet confirming a fix.",
+   "relevance": 5,
+   "tags": [
+    "zscaler",
+    "power-bi",
+    "zero-day"
+   ]
   },
   {
-   "id": "2026-12-12-029",
-   "title": "Gemini in Chrome can now build skills with you and use them automatically - GSMArena.com news",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRU9oZlU0RDZwUDZfVDBUR2hIS2JUaXEzVzdoRWZBcS1GMktyYnpIOGxMeUU5b2tEUXFQY3IwOHlGS2xfQ0RFc1I3THFGemcwd19jekl3bWhYUXIzS1dOOUZQTWMtNmlmWWdUekVVQXZuWk5Uc2VYUkxHS2E4VUZLUEtsWXAyTTBtcHNnbXVNc2VKWVVmOUZBU2VISGJtTUdZTjl5NmQyc2ljYWFYeVhPWjR5b9IBrwFBVV95cUxPcGRjQTdQUjNYZ3UtQXNMUXhucmpsRGhYYnl4ajN4MExDTWtvMzdKbUJ6SGFudjlnQnRhZlZVX3pSbHJnRG5LRjhOc1VZaXV0RmxiRnFqOUZsZ1RlTFZLRXh6eG5oeVcybzd6ajBreTB0R0FfREY1SkZhMkJHcnF4am1IUzBBTGZ6Z2dFR25zSzgwQ3FnblROUFczYmZjS3pOdnJUN05UUEdNcFBYOEpr?oc=5",
-   "source": "Model releases (via Google News)",
-   "published": "2026-12-11T20:39:02.000Z",
+   "id": "2026-12-12-044",
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "source": "The Decoder",
+   "published": "2026-12-11T20:45:53.000Z",
    "category": "models-releases",
-   "summary": "Gemini in Chrome can now build skills with you and use them automatically - GSMArena.com news GSMArena.com",
-   "relevance": 3,
-   "tags": []
+   "summary": "OpenAI released GPT-6.3 Astra less than a month after its predecessor, with native audio and video processing and a persistent mode for day-long autonomous work; Artificial Analysis rates it ahead on cost but slightly behind Claude Fable 5.2 overall.",
+   "relevance": 5,
+   "tags": [
+    "openai",
+    "gpt-6.3",
+    "multimodal"
+   ]
   },
   {
-   "id": "2026-12-12-030",
-   "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
-   "source": "Reuters AI (via Google News)",
-   "published": "2026-12-11T20:31:41.000Z",
-   "category": "industry-compute",
-   "summary": "Nvidia trades chip sales for rentals, taking on risks of aging hardware Reuters",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-031",
-   "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
-   "source": "Model releases (via Google News)",
-   "published": "2026-12-11T20:20:00.000Z",
-   "category": "models-releases",
-   "summary": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push WSJ",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-032",
-   "title": "Dell shares slide as Nscale financing woes put AI data center project on hold",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5",
-   "source": "Chips, compute & data centres (via Google News)",
-   "published": "2026-12-11T20:17:52.000Z",
-   "category": "industry-compute",
-   "summary": "Dell shares slide as Nscale financing woes put AI data center project on hold Reuters",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-033",
-   "title": "California lawmakers return to Capitol with AI regulation, cost of living on agenda",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmN4QXVDQUZDaFJheHludmRVTzBGVDJieW9Ubjg5MmdMVFIyX0ZzVnh0eUp4cDFSaTI5QnZRd2xCQnFQT0pOMURzdTZGMm1TcFdHUzJtVWsycnNtT0dqWHNDZW1CUUh2YTQ1aWdaMzIzVHBfaTZrcjRqRnNiZTRqellPTGhLeFJ1Z2FZeTF5T2M?oc=5",
-   "source": "AI regulation (via Google News)",
-   "published": "2026-12-11T20:17:18.000Z",
-   "category": "policy-regulation",
-   "summary": "California lawmakers return to Capitol with AI regulation, cost of living on agenda Yahoo",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-034",
-   "title": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VEFsVThfYVBERk1vVlFoUE9tZHVJeklwMlVyUkVremJfN2VmN3g5Y3pfdkdwQk1KWm1aWmlQZkNzMlJrYXF0YmJ1Njd5WUp6T2ktVDVOcVEzRTVQRHZTZ2xJQWx6Sng5QU9oSWhlbmFWUGF2LXc?oc=5",
-   "source": "AI regulation (via Google News)",
-   "published": "2026-12-11T20:15:00.000Z",
-   "category": "policy-regulation",
-   "summary": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation Galaxy",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-039",
+   "id": "2026-12-12-056",
    "title": "Introducing GPT‑6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "source": "OpenAI News",
    "published": "2026-12-11T19:00:00.000Z",
    "category": "models-releases",
-   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-   "relevance": 3,
-   "tags": []
+   "summary": "OpenAI's official announcement of GPT-6.3 Astra, positioned as its new flagship model for demanding work.",
+   "relevance": 5,
+   "tags": [
+    "openai",
+    "gpt-6.3",
+    "flagship"
+   ]
   },
   {
-   "id": "2026-12-12-045",
-   "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWFCc29VamMwM2pXMkNuUGZtaElWNWhxUklCNlc0Zl8ybHhRRXliUDlBdzJpNFI4S1NZS0JnMm41WVVGbXZzamxuN3l0VmliOFJVZGpvV1hoS2xNMkdnZnJfazRQUlVFbXRLSjhjV24zd0hPRDBFOXpBRVZ1YTdpNmFoQkZIMklMendWRGtaN3ZMcjEwTVFLdjJRb3lnM2tTNFlKU1RwMFMtNmwzX2hyejhfSjNaMmFjdkR3bVNuNWlYTUZHNERR?oc=5",
-   "source": "Chips, compute & data centres (via Google News)",
-   "published": "2026-12-11T18:47:10.000Z",
+   "id": "2026-12-12-071",
+   "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-11T17:20:49.000Z",
+   "category": "safety-evals",
+   "summary": "Reuters reports Anthropic raised its assessment of catastrophic AI risk, with CEO Dario Amodei criticising other tech leaders' stance on the danger.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "risk",
+    "safety"
+   ]
+  },
+  {
+   "id": "2026-12-12-106",
+   "title": "GitLab 19.2 Adds Hidden Prompt Injection Instructions to Every Self-Hosted Instance",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXFmVDJZRzZVRjFSZHZpMUtqajNrSkw3dENRcWtEM3pucE1DX1hmN2RsNGd1R3dsRkwyMWhFMGRjX2JhVlVrM3EzbE9NS0VZcG1FSmdSaUlZVjZoNFM5bk96aXIxd05ZU3ZJYW9KVGRmN3g5MWxkUXFIOTlGZzE4MFhn0gGHAUFVX3lxTE94Rkg4a1VfWUFGQ2h6NEJrOFhpbUpLNGROV0Z0dHZNa1NIeDBuZ2xvdnBOVkJUeEczTm1BTlFIN1NFUUY5dFpHdm5nZGJPT3FFMTRIR1ViN2VhMm9FdGtLaks5bnJocW9kU2ZzeVRPQXRuTUY4bzV0NDROMFd0V3FhMUVWS2pFaw?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-11T12:43:27.000Z",
+   "category": "ai-security",
+   "summary": "Reports say GitLab 19.2 ships hidden instructions for AI agents on every self-hosted instance, pointing agents to a vendor-controlled file and raising prompt-injection concerns.",
+   "relevance": 5,
+   "tags": [
+    "gitlab",
+    "prompt-injection",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-12-109",
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "source": "The Decoder",
+   "published": "2026-12-11T12:29:30.000Z",
+   "category": "safety-evals",
+   "summary": "Anthropic says its internal Model 7 crossed a warning threshold for automated AI research capability, raising that risk rating to 'uncertain' and delaying pretraining of its next flagship model.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "risk-thresholds",
+    "ai-rnd"
+   ]
+  },
+  {
+   "id": "2026-12-12-124",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNR00zYWVzVlNhclN1NzVWSDZPUzFybFJBcUtyT1ZMaVRvN1FqV3lobE44RW9IZHE1S01OZlNCVFpndURKQ1RFOUIydnR0MU5uVENHbENNSGhKb2UyM3haLTFIMUFYQ0hDTThnRmNtcnpPNWZDeHFj?oc=5",
+   "source": "The Hacker News AI (via Google News)",
+   "published": "2026-12-11T08:13:00.000Z",
+   "category": "ai-security",
+   "summary": "The Hacker News reports GitLab quietly shipped hidden instructions that direct AI agents to a file GitLab controls, a potential injection and trust vector for self-hosted users.",
+   "relevance": 5,
+   "tags": [
+    "gitlab",
+    "prompt-injection",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-12-12-125",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+   "source": "AI safety (via Google News)",
+   "published": "2026-12-11T07:22:11.000Z",
+   "category": "safety-evals",
+   "summary": "Anthropic published updates to the alignment and AI R&D risk assessments from its August Risk Report.",
+   "relevance": 5,
+   "tags": [
+    "anthropic",
+    "risk-report",
+    "alignment"
+   ]
+  },
+  {
+   "id": "2026-12-12-003",
+   "title": "AINews: GPT-6.3 Astra — OpenAI's birthday release is smarter, 3x cheaper per task, with native audio/video and persistent mode",
+   "originalTitle": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "source": "Latent Space",
+   "published": "2026-12-12T04:30:34.000Z",
+   "category": "models-releases",
+   "summary": "Newsletter coverage of OpenAI's GPT-6.3 Astra, highlighting lower cost per task, native audio and video handling, persistent long-running mode and strong kernel/coding benchmark results.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "gpt-6.3",
+    "benchmarks"
+   ]
+  },
+  {
+   "id": "2026-12-12-005",
+   "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-12T04:04:24.000Z",
    "category": "industry-compute",
-   "summary": "Why the U.S. wants to keep advanced AI chips out of China's hands PBS",
-   "relevance": 3,
-   "tags": []
+   "summary": "Reuters reports Anthropic will join the Nasdaq 100 index on 21 December, placing the AI lab alongside established tech heavyweights.",
+   "relevance": 4,
+   "tags": [
+    "anthropic",
+    "markets",
+    "nasdaq"
+   ]
+  },
+  {
+   "id": "2026-12-12-010",
+   "title": "OpenAI sets up first mainland China subsidiary",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-12T03:13:23.000Z",
+   "category": "industry-compute",
+   "summary": "Reuters reports OpenAI has established its first subsidiary in mainland China, a notable step given export controls and geopolitical tensions.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "china",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-12-014",
+   "title": "AINews: TRACE Act would track open-weights downloads",
+   "originalTitle": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "source": "Latent Space",
+   "published": "2026-12-12T01:57:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Newsletter coverage of the proposed TRACE Act, which sets different obligations for those who upload open model weights and those who download them.",
+   "relevance": 4,
+   "tags": [
+    "trace-act",
+    "open-weights",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2026-12-12-018",
+   "title": "Forescout report reveals most AI-generated malware relies on simple commodity tools",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ3ZIU3AtOGk4WnpDLXNhLUUtakJkS1BfNVlnZ24yamNudmIyN2Vvb0diNEJJUk4xNC1kSG80M0lMZUhkMDR1YmhfYjFlRFd4dDlzVXplQ20tQTE5Wk1YSG9hcTZ3aXFuTVhjYmxNS0VuX3hNWTNFS3QxSnE3c0EzVjIzbTcwMFhGQVd3Yng2T294TG01aHU3U0djSXE2Z0R2a0pSc0tqU2lqUTRheGZkbG05QUFCbk5oLWJuNnhoVUlFcWlOMG40ZVZ1dU1Sem1UWm5zMUZiZi1uQUtiVV9LX2Vsb2xNUjFaSk1nREpxdVFUdFpiaDZiTGdtWWt4bDhCalE?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-12T01:26:33.000Z",
+   "category": "ai-threats",
+   "summary": "A Forescout report finds most AI-generated malware observed so far depends on simple, commodity tooling rather than novel advanced techniques.",
+   "relevance": 4,
+   "tags": [
+    "forescout",
+    "malware",
+    "threat-research"
+   ]
+  },
+  {
+   "id": "2026-12-12-026",
+   "title": "GitLab faces criticism over hidden AI agent instructions",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFFuRHVhbFpJN3VWd09Kd3RjYWpPa2wzSklwQnRrSnhacXAyR1hIWjg0aF9kTllXcVhaa201Mlo2OE5sZVp2ZkxYVVg1ZHJ4TG1oVHpCakFiSDFrWDZyUHJWbmpoTHVIQWYtaGF4WVdBNUNRbkY4aDY2TENKLURlV3ZOX0NZeks2bTdYdWp2SQ?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-11T23:15:22.000Z",
+   "category": "ai-security",
+   "summary": "GitLab is criticised for shipping hidden instructions aimed at AI coding agents, raising prompt-injection and supply-chain trust concerns.",
+   "relevance": 4,
+   "tags": [
+    "gitlab",
+    "prompt-injection",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-12-12-029",
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "source": "Simon Willison",
+   "published": "2026-12-11T22:30:41.000Z",
+   "category": "models-releases",
+   "summary": "Simon Willison reviews GPT-6.3 Astra, noting strong Terminal-Bench results at a fraction of competitors' cost per task while Claude Fable 5.2 Max still leads marginally on some ratings.",
+   "relevance": 4,
+   "tags": [
+    "gpt-6.3",
+    "openai",
+    "benchmarks"
+   ]
+  },
+  {
+   "id": "2026-12-12-032",
+   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-11T21:45:07.000Z",
+   "category": "models-releases",
+   "summary": "Reuters reports OpenAI unveiled GPT-6.3 Astra as it tries to keep pace with Anthropic in the frontier model race.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "anthropic",
+    "gpt-6.3"
+   ]
+  },
+  {
+   "id": "2026-12-12-033",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-12-11T21:40:18.000Z",
+   "category": "ai-security",
+   "summary": "Microsoft is tracking active exploitation of critical ASP.NET and IIS vulnerabilities and published patching, investigation and detection guidance.",
+   "relevance": 4,
+   "tags": [
+    "microsoft",
+    "cve",
+    "exploitation"
+   ]
+  },
+  {
+   "id": "2026-12-12-034",
+   "title": "GPT-6.3 Astra system card reveals Chrome exploits in 90% of tests",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeU8xQTFnNkZLZm1Gemx5Sy1JMk5DNFhheXF1b09CQllad3RZYjdyMnBJYVVNQml1eS1ldzVGOV9KajdubTZ6eUZvNGdYdFU4S2d3Qk91TkFJTkpDREhza0Y2bXVTa182TmhheU9HTGxmVG9ITndYX2Fkcms1UGNkQk1Wd01WY3BaZXNyUWRmcnVuYlJDdV9IVg?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-11T21:38:42.000Z",
+   "category": "safety-evals",
+   "summary": "A blog post citing the GPT-6.3 Astra system card claims the model produced working Chrome exploits in 90% of tested cases, highlighting cyber capability uplift.",
+   "relevance": 4,
+   "tags": [
+    "gpt-6.3",
+    "system-card",
+    "cyber-capabilities"
+   ]
+  },
+  {
+   "id": "2026-12-12-035",
+   "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-11T21:30:00.000Z",
+   "category": "industry-compute",
+   "summary": "Nvidia is making changes designed to block China's access to its advanced AI chips amid tightened export enforcement.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-12-041",
+   "title": "Zscaler says AI agent exploited Power BI Report Server zero-day",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wMTNOTVlqU2Npbk4zZ2FOdGRrQ2lvY1BtckFLMmxZWVg3V3paNmRaWFA5M2dMZGJCSnpiOVB1TjhiRUxfV3E4VC1iTmFJc2ltTnl5SWd5aDJjZ0FlbzhCTzZHRzBvOGVjWVE2cDU4S3k3WlVmNTRj?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-11T20:53:00.000Z",
+   "category": "ai-threats",
+   "summary": "Zscaler says an AI agent exploited a zero-day in Power BI Report Server, an example of autonomous offensive agent activity.",
+   "relevance": 4,
+   "tags": [
+    "zscaler",
+    "zero-day",
+    "agentic-attacks"
+   ]
   },
   {
    "id": "2026-12-12-046",
-   "title": "Why dim software factories are the way forward",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "source": "MIT Technology Review – AI",
-   "published": "2026-12-11T18:23:07.000Z",
+   "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
+   "source": "Reuters AI (via Google News)",
+   "published": "2026-12-11T20:31:41.000Z",
+   "category": "industry-compute",
+   "summary": "Reuters reports Nvidia is shifting from selling chips to renting them, assuming the risk of hardware ageing on its own balance sheet.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "business-model",
+    "compute"
+   ]
+  },
+  {
+   "id": "2026-12-12-053",
+   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+   "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+   "source": "The Decoder",
+   "published": "2026-12-11T19:28:21.000Z",
    "category": "research",
-   "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxu…",
-   "relevance": 3,
-   "tags": []
+   "summary": "An economic modelling paper by Anthropic economists and a Stanford professor finds most scenarios lead to AI far surpassing human experts by around 2028-2029, with compute freezes having limited effect once progress becomes self-reinforcing.",
+   "relevance": 4,
+   "tags": [
+    "anthropic",
+    "forecasting",
+    "economics"
+   ]
   },
   {
-   "id": "2026-12-12-047",
-   "title": "Nothing burgers on the menu",
-   "url": "https://www.404media.co/nothing-burgers-on-the-menu/",
-   "source": "404 Media",
-   "published": "2026-12-11T18:17:23.000Z",
-   "category": "incidents-society",
-   "summary": "Little videos, big data centers, and more.",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-051",
-   "title": "Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting",
-   "url": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
-   "source": "404 Media",
-   "published": "2026-12-11T17:58:09.000Z",
-   "category": "incidents-society",
-   "summary": "The Cochise County board removed the YouTube video of its meeting where it approved a permit for the SpaceX data center.",
-   "relevance": 3,
-   "tags": []
+   "id": "2026-12-12-055",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source": "The Verge – AI",
+   "published": "2026-12-11T19:00:00.000Z",
+   "category": "models-releases",
+   "summary": "OpenAI says GPT-6.3 Astra perceives audio and video natively instead of converting them into stills and transcripts, improving efficiency and understanding.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "multimodal",
+    "gpt-6.3"
+   ]
   },
   {
    "id": "2026-12-12-057",
-   "title": "Forget AI-powered superattacks: most AI-generated malware is deceptively simple",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXN6U0UzSWZ2bG5wTHpoVGNsVmtHcE9aa19waWlmTjBZYTFOVk1BN1phLTl4OEszMExFbGhYdWd4ODAyUlAzR0ZyNk11QnZDQUNWWjBwdFhWR2tjQWV5LTcxd1pWZUJ1eU00REY2QkVHZnJWbGgxZmZGOERIZjYwR1EySk12bl82VTgxV211REV5WGowM3dwajM4d0RXTVpGMWxPMW1tRkhJMWhNcGw3UkJCZ1lCT3VL?oc=5",
-   "source": "AI-enabled fraud & attacks (via Google News)",
-   "published": "2026-12-11T17:15:55.000Z",
-   "category": "ai-threats",
-   "summary": "Forget AI-powered superattacks: most AI-generated malware is deceptively simple TechRadar",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-058",
-   "title": "10 years: From a landmark paper to one million AI eye screenings",
-   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-   "source": "Google Research",
-   "published": "2026-12-11T17:00:02.000Z",
-   "category": "research",
-   "summary": "Health & Bioscience",
-   "relevance": 3,
-   "tags": []
+   "title": "Human Oversight: EU AI Act Article 14 Explained",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DSEpmWUNxeEo2bVZfMml3eGI4cVpVWG5rdzY0UFdaeG9TUnVfQ19UanRsbHU5eF9IUWg0TXdnYjVldWF4VkMxcEVkMElFcElSak5r?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-12-11T18:59:09.000Z",
+   "category": "policy-regulation",
+   "summary": "An explainer on Article 14 of the EU AI Act, covering human oversight requirements for high-risk AI systems.",
+   "relevance": 4,
+   "tags": [
+    "ai-act",
+    "human-oversight",
+    "eu"
+   ]
   },
   {
    "id": "2026-12-12-059",
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-   "source": "Microsoft Security Blog",
-   "published": "2026-12-11T17:00:00.000Z",
-   "category": "ai-threats",
-   "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and cus…",
-   "relevance": 3,
-   "tags": []
+   "title": "zotero-mcp-server 0.18.1: Hijacked MCP Server Drops Malware",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZjZ5cFdvUF9hWWlneVA4R1doSGc0OUNNNGp3aElJeWltN3FzQUdXWlVEaFZkTHZDLTU2ZEEwWlhUaWRxOGFMZDB5VjRKa1gxWWFkcnpRbUNrYmRMRGFzVXZDNjJNRGI0WTJ4bUE5M0tXVW1BV1E2T1dyRXoxRlFPak8wb2s4dHBDbmNBS1hOSkJfSjFpTVp3NEhsN21mbG92cUhFWGFKZzgxQTl4TEFQRGNveWpRbC1KWWQ3WHhiYVZTU0FkelNsM0x4R0hQZWo3X1hVY0MyaHVodnNvXzJNUQ?oc=5",
+   "source": "Prompt injection & jailbreaks (via Google News)",
+   "published": "2026-12-11T18:57:52.000Z",
+   "category": "ai-security",
+   "summary": "A hijacked release of the zotero-mcp-server package dropped malware, underlining supply-chain risks in the MCP tooling ecosystem.",
+   "relevance": 4,
+   "tags": [
+    "mcp",
+    "supply-chain",
+    "malware"
+   ]
   },
   {
-   "id": "2026-12-12-060",
-   "title": "Ambitious mechanistic estimation",
-   "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
-   "source": "AI Alignment Forum",
-   "published": "2026-12-11T16:51:10.000Z",
-   "category": "safety-evals",
-   "summary": "This document lays out ARC's approach to indefinitely scalable alignment : how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system. [1] Many of the ideas here are ones we have been discussing for several years, but we now have a clearer…",
-   "relevance": 3,
-   "tags": []
+   "id": "2026-12-12-063",
+   "title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkcwZ3hSbWJnajk4YVVmNmVydEY1Y00yeWpYSEZUcHV5eHhyNGJPME9XanNabWJUUTd0VkpRSmxxRi12VFN0VGFnMENPMVVINE54cDNFY2ZtbVNWVEJYSzI2RFBOSy1ndTBTYmtDVUxra3daTnlKNU5QRlVxUnZTbWtKcXh5VFU?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-12-11T18:01:00.000Z",
+   "category": "policy-regulation",
+   "summary": "California Governor Newsom signed an executive order strengthening state AI regulation, including an emergency shutoff provision for AI systems.",
+   "relevance": 4,
+   "tags": [
+    "california",
+    "executive-order",
+    "kill-switch"
+   ]
   },
   {
-   "id": "2026-12-12-076",
-   "title": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
-   "url": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
-   "source": "404 Media",
-   "published": "2026-12-11T14:56:42.000Z",
-   "category": "incidents-society",
-   "summary": "Apple's new AI features; the AI agents desperate for work; and why SlutWalk was canceled.",
-   "relevance": 3,
-   "tags": []
+   "id": "2026-12-12-069",
+   "title": "Nvidia to lease advanced AI chips to regional cloud providers instead of selling them to curb smuggling",
+   "originalTitle": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips…",
+   "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-11T17:49:54.000Z",
+   "category": "industry-compute",
+   "summary": "Nvidia plans an 'end-to-end compliance business model' retaining ownership of chips for their lifespan, starting with Vera Rubin, to reduce smuggling risk.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "vera-rubin",
+    "export-controls"
+   ]
   },
   {
-   "id": "2026-12-12-081",
-   "title": "Advice for new people in ML",
-   "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-   "source": "Interconnects",
-   "published": "2026-12-11T14:29:50.000Z",
+   "id": "2026-12-12-078",
+   "title": "The EU's AI Act Delay Is Not the Reprieve Developers Think It Is",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkd3Z0gwVWtHeE9BWk0wREFHOFRUeWQ3WWh1MnV0cGQ3VVdubUd3SXZ1NjNuMkwzalM3eVVfN0JuOU5yYktQYkprcDFUS09ZbmRreGNFcm1CWWpaMnNFbnVIUjZhcDR3Q3lVOEo5TmJ0T0lmSmhfSmdGR0ZPaWdpdURoX3hha1Z4VHA5dWdOQQ?oc=5",
+   "source": "AI regulation (via Google News)",
+   "published": "2026-12-11T16:22:02.000Z",
+   "category": "policy-regulation",
+   "summary": "Commentary arguing the EU AI Act's delay offers developers less relief than assumed, since compliance groundwork is still required.",
+   "relevance": 4,
+   "tags": [
+    "ai-act",
+    "eu",
+    "compliance"
+   ]
+  },
+  {
+   "id": "2026-12-12-079",
+   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+   "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "source": "The Decoder",
+   "published": "2026-12-11T16:19:10.000Z",
+   "category": "industry-compute",
+   "summary": "OpenAI's first detailed consumption figures put a typical ChatGPT or Codex request at 0.33 Wh, with the heaviest 10% of users lifting the average to 2.9 Wh; API traffic and pretraining are excluded.",
+   "relevance": 4,
+   "tags": [
+    "openai",
+    "energy",
+    "transparency"
+   ]
+  },
+  {
+   "id": "2026-12-12-080",
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "source": "AWS Machine Learning Blog",
+   "published": "2026-12-11T16:12:47.000Z",
+   "category": "agents-tools",
+   "summary": "AWS previews Claude Managed Agents for Amazon Bedrock, running Anthropic's agent loop as an AWS service with model calls under a customer IAM role and tools in customer-controlled environments.",
+   "relevance": 4,
+   "tags": [
+    "aws",
+    "anthropic",
+    "bedrock"
+   ]
+  },
+  {
+   "id": "2026-12-12-086",
+   "title": "Jensen Huang had another bad day in Congress",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "source": "TechCrunch – AI",
+   "published": "2026-12-11T15:59:27.000Z",
+   "category": "policy-regulation",
+   "summary": "Nvidia CEO Jensen Huang faced hostile questioning in Congress, with one representative alleging either criminal activity or serious negligence over chip export issues.",
+   "relevance": 4,
+   "tags": [
+    "nvidia",
+    "congress",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-12-12-089",
+   "title": "ECB announces new protection for the digital euro because of artificial intelligence",
+   "originalTitle": "Bejelentést tett az EKB: a mesterséges intelligencia miatt újfajta védelemmel jön a digitális euró",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUxsWG5wWlJjaW1zb2IxcjRMMUxuVldUWC1tTzVHNWtiQkNkbk5STDlQTTN5VjZXQ084WkxoNTdraFF0RTdHd1RiZ05xa3ZoZngzNG9udG5Zdk1BRDBxMTF2ejNBRWpfS2ZkVThWYlQ1N1NIcEwyOHN2eUY2Njl3aEVYcDQzRVFYeFY1UU9TeDZabW5FMXMtdWRIUHFkTXlVakFfR2huRGZ3cVljXzFlSUFqVldqMThFWFhvRHNVNDdXdUxrYW5NQzZKOVMtQzZYVFd2TXBaekZTV2vSAeABQVVfeXFMUFB6YXdjOE5Ga3U0Ynd2cGJVRUo0bUl6WExyRkJfNU5LZ0JCb0Z1S3hvaXlpUkswNF9vNWptSkhhUWlyUEtIV0hROW1rVFJSVmkxdVVDQ21sNk9hN2JDNjZFV1FUREtLb0JvVGJDbl81SXRld01yeDMwNzFmTXA4cGExN19qdlVoU2M1MDZoOVBMOTVwRjlIWFJPUkpvSmc1Q1I1WGxTZnlmQXhOVEZPZGxhQ0R3MXY2aGM3NWcxYjJqWUdjekpaWFhMQ3NITzlBM3VtN0haS3ZlaTlxT25CSWk?oc=5",
+   "source": "Mesterséges intelligencia – HU (via Google News)",
+   "published": "2026-12-11T15:01:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The European Central Bank says the digital euro will include a new type of safeguard designed in response to AI-related fraud and identity risks.",
+   "relevance": 4,
+   "tags": [
+    "ecb",
+    "digital-euro",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-12-091",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "Google DeepMind",
+   "published": "2026-12-11T14:59:34.000Z",
    "category": "research",
-   "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
-   "relevance": 3,
-   "tags": []
+   "summary": "Google DeepMind introduced CANOS-PST and CANOS-Switch, models that help grid operators relieve power grid congestion within milliseconds.",
+   "relevance": 4,
+   "tags": [
+    "deepmind",
+    "energy",
+    "grid"
+   ]
   },
   {
-   "id": "2026-12-12-082",
-   "title": "Specification Gaming in AI: Definition, Examples and How Evaluators Test for It",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NV1FqSkFCUTdwU3JnTlU0aHcyMnF5ZmpqTnRTcldSY29oNWtWNlZRZlQyQlJaSlI2RkVnblpSNG84STlQOEQwa0c3VHBVVGdmaERFSFJLa0lndw?oc=5",
-   "source": "AI safety (via Google News)",
-   "published": "2026-12-11T14:27:19.000Z",
-   "category": "safety-evals",
-   "summary": "Specification Gaming in AI: Definition, Examples and How Evaluators Test for It CASRAI",
-   "relevance": 3,
-   "tags": []
+   "id": "2026-12-12-122",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV05ORjV6enJaY1NRN2FFZ1JlSFVVS0tacTRLbFFYNTN4YWxDc2lYNzRLMkRoVUpJWDNVRWRnV1VtZlJlVC1aV1BKY0dvUGpSOVg1MUNIREpQVEZRUndUM2Z1bm1tNDRRMlRaR0p4UzZYdWtyUlYzVkk4QzJzZi1EQURzLXcxT3ZheG1ZRkpnd3FWYVlic2kyWW80Z1pIbDhMNVVBVmJNUXJ0ZmpvYjRR0gG0AUFVX3lxTE1yNzZtM05YRFFmVTlYaG9Jd3ZMTG01aE9NMFdkZlhVTWJUV2tENU4wODFSbFZJN1BOdGl6T3FubkJ1TDRINHJHSXpNVWJvZzkwcV9seFhyOG9BVjF1TnpzNlBlZjZrOEd0YldTOFlyaXFCQkc3TWlSN252UmtjWmV1SzI3aEpUc3NhX0JkbUNubU96RWpnQVB2NkNqNGNENEdQVVF6ZHJnT3RzUGdSMXZaR3VibA?oc=5",
+   "source": "BleepingComputer AI (via Google News)",
+   "published": "2026-12-11T09:34:17.000Z",
+   "category": "ai-security",
+   "summary": "F5 warns that zero-day vulnerabilities in BIG-IP APM and its AI security products are being actively exploited in attacks.",
+   "relevance": 4,
+   "tags": [
+    "f5",
+    "zero-day",
+    "exploitation"
+   ]
   },
   {
-   "id": "2026-12-12-113",
+   "id": "2026-12-12-123",
    "title": "AI Security Institute publishes first technical best practices for frontier AI development",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1pCcnh5dXp0VzBRLTF2ZlZwdUlNc2p0T05EdEdwZW80Z2pPT3BhQTBlZmJzdllORGlJT3NITUlCSklITWcxcWdreHpZZHBRa09DdHdvemtiT0tNMFpVN2FDRXBybnhpTzNmOUhMYk1SemJTbUZZRkE5emg1eUJhZUVKQjd0U1o0VFVSbldpVDRVN0lhdHRMSUMyMTFvSFpZVVJPTnh2TjAtV3dCNkRtaTA5V0llSi1ieWpBWXprQlBqS3VYX3dv0gHMAUFVX3lxTE5HX0o5ZmlVRWowRmNVTXNRV2gyZkNscFJBZ3VCUzhyR3p0R3lVRjNwNDdJMmFKZHRENXUzc0xKeTRmLTlTbTkwcG85aGFRM1ZiUlJacVVOc3VRQms0MVI4eTE2VXdYT1RCUVRfWk5wWHl5MjlVenVaM1JqRDlSWG1vWFFwWEZjaFQxUURxOElkUXJqTUpKdHRtU01Nam5qS1JHMmJzR3BrT3l0MVBESXlWbzQ1NmVDSFpoUmNWdGw1SjFobGN1Q01IOTJmNQ?oc=5",
    "source": "AI safety (via Google News)",
    "published": "2026-12-11T09:08:10.000Z",
    "category": "safety-evals",
-   "summary": "AI Security Institute publishes first technical best practices for frontier AI development TechGig",
-   "relevance": 3,
-   "tags": []
+   "summary": "The AI Security Institute published its first set of technical best practices for frontier AI development.",
+   "relevance": 4,
+   "tags": [
+    "aisi",
+    "best-practices",
+    "frontier-ai"
+   ]
   },
   {
-   "id": "2026-12-12-117",
-   "title": "Google engineer quits over AI safety, says company is in a 'crazy race' to build self-improving AI",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWklaN3pCTWZHNWl1VmtPVC1ZNnQ5RjRSVVcwTTBTYnA2Mk1TZnpDZlNXM2tiRlQ3Y09CMzhlMTNYYTY0aXhHOEJIMzZFbnk2WngxVlRsSnRfSkdZUUZiMXBmVGI0OWdDbjdFZHBQajl2UWt6VXdyRWxGRl9IdlhCMVR4XzYyaGdfNmRRUlN0a3phamlOWTQzYzdMSFBqWUN1MWpvc3ZZUmV4bDNTR2dfdzBFemMwa0VNOVViWTllS3QtRDBOdlBJMUN5d08tSWNmWEN5N1dNN3pmdTBBZUhFMzNwa9IB6AFBVV95cUxPOXJ6X1RWMVB4UlV0N01kekNFQXRmb05oSjZTZUVwNDBRQXhkcjY5X1h0bzVwZW9DOEsxME85c1k5T2RwMFQwNUNuajhzeDBYcDNkVFdEQUVjUWNvZzdod2U3dkllSFdPU1ZKNWF4NGxpYi0tNVkxVVNYbFVNeTh6TFZ6czBMZTVxN0hiTDJUd0RGSS1fcnlZejBZSHk2Nk5DUjhnRWRFTHQtM052MUZOTGpTMm04VkU3M1ZWeXNyS2tkbmJwQWU5T0hfTVpvTzQtNXZaTHQ4bGlpM01IT29UVFJLal9JenVX?oc=5",
-   "source": "AI safety (via Google News)",
-   "published": "2026-12-11T07:31:02.000Z",
+   "id": "2026-12-12-016",
+   "title": "Huntress Partners With ElevenLabs To Bolster Employee Defenses Against AI Threats",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpDc0VJY0lnSms0MUZ1S0ZrWVU0V3NjeEQtc0lvaTZXT3dUMlpkYmcxUmlHb09VRllDd1pGbzY5NlI0ejFxcXRleXdBTF9uTzZEMTZ4RGk0Y2dub2NXRGhKNUJYRi1KMVBrdnB4NmxZNEhuZTlvT3RadlhFa3BVelE4OVlFQlBJMUFkVDAwaHYyd2lZSEw1Wm1veFRvNTZkNnZyR21ucDU3UQ?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-12T01:33:20.000Z",
+   "category": "ai-threats",
+   "summary": "Huntress partners with ElevenLabs to strengthen employee training and defences against AI-driven voice and deepfake threats.",
+   "relevance": 3,
+   "tags": [
+    "huntress",
+    "elevenlabs",
+    "deepfakes"
+   ]
+  },
+  {
+   "id": "2026-12-12-027",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge – AI",
+   "published": "2026-12-11T23:13:05.000Z",
+   "category": "agents-tools",
+   "summary": "Google's SynthID Detector now also reads C2PA content credentials, broadening its ability to flag AI-generated or AI-edited media and show provenance.",
+   "relevance": 3,
+   "tags": [
+    "google",
+    "synthid",
+    "c2pa"
+   ]
+  },
+  {
+   "id": "2026-12-12-045",
+   "title": "Gemini in Chrome can now build skills with you and use them automatically - GSMArena.com news",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRU9oZlU0RDZwUDZfVDBUR2hIS2JUaXEzVzdoRWZBcS1GMktyYnpIOGxMeUU5b2tEUXFQY3IwOHlGS2xfQ0RFc1I3THFGemcwd19jekl3bWhYUXIzS1dOOUZQTWMtNmlmWWdUekVVQXZuWk5Uc2VYUkxHS2E4VUZLUEtsWXAyTTBtcHNnbXVNc2VKWVVmOUZBU2VISGJtTUdZTjl5NmQyc2ljYWFYeVhPWjR5b9IBrwFBVV95cUxPcGRjQTdQUjNYZ3UtQXNMUXhucmpsRGhYYnl4ajN4MExDTWtvMzdKbUJ6SGFudjlnQnRhZlZVX3pSbHJnRG5LRjhOc1VZaXV0RmxiRnFqOUZsZ1RlTFZLRXh6eG5oeVcybzd6ajBreTB0R0FfREY1SkZhMkJHcnF4am1IUzBBTGZ6Z2dFR25zSzgwQ3FnblROUFczYmZjS3pOdnJUN05UUEdNcFBYOEpr?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-11T20:39:02.000Z",
+   "category": "agents-tools",
+   "summary": "Gemini in Chrome can now co-create reusable 'skills' with users and invoke them automatically during browsing tasks.",
+   "relevance": 3,
+   "tags": [
+    "google",
+    "gemini",
+    "browser-agents"
+   ]
+  },
+  {
+   "id": "2026-12-12-066",
+   "title": "Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting",
+   "url": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
+   "source": "404 Media",
+   "published": "2026-12-11T17:58:09.000Z",
+   "category": "incidents-society",
+   "summary": "404 Media reports an Arizona county approved a permit for Elon Musk's $50 billion data centre after a nine-hour meeting, then removed the meeting video from YouTube.",
+   "relevance": 3,
+   "tags": [
+    "data-centers",
+    "transparency",
+    "spacex"
+   ]
+  },
+  {
+   "id": "2026-12-12-067",
+   "title": "You Can See Elon Musk's AI Data Center Pollution From Space",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IVGhianNXbE5aTVBESnNqVzNZU01ETEp3Q1ZQRnlzZmtiZGxPRHZzRmM0a1pDVWdIbDd2b1dGTGZ5WXRCcFhHNF95T3ZFY0RrZmpNaC00Q0dXSDNlU2ZYTloySktLMTZod3NBSEFodXE5QnNPal80cE1kOTM1c00?oc=5",
+   "source": "Chips, compute & data centres (via Google News)",
+   "published": "2026-12-11T17:50:24.000Z",
+   "category": "incidents-society",
+   "summary": "Time reports that pollution from Elon Musk's AI data centre operations is visible from space, intensifying environmental scrutiny.",
+   "relevance": 3,
+   "tags": [
+    "data-centers",
+    "environment",
+    "musk"
+   ]
+  },
+  {
+   "id": "2026-12-12-073",
+   "title": "Forget AI-powered superattacks: most AI-generated malware is deceptively simple",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXN6U0UzSWZ2bG5wTHpoVGNsVmtHcE9aa19waWlmTjBZYTFOVk1BN1phLTl4OEszMExFbGhYdWd4ODAyUlAzR0ZyNk11QnZDQUNWWjBwdFhWR2tjQWV5LTcxd1pWZUJ1eU00REY2QkVHZnJWbGgxZmZGOERIZjYwR1EySk12bl82VTgxV211REV5WGowM3dwajM4d0RXTVpGMWxPMW1tRkhJMWhNcGw3UkJCZ1lCT3VL?oc=5",
+   "source": "AI-enabled fraud & attacks (via Google News)",
+   "published": "2026-12-11T17:15:55.000Z",
+   "category": "ai-threats",
+   "summary": "TechRadar covers research finding most AI-generated malware remains simple and derivative rather than representing novel superattacks.",
+   "relevance": 3,
+   "tags": [
+    "malware",
+    "threat-research"
+   ]
+  },
+  {
+   "id": "2026-12-12-075",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "source": "Google Research",
+   "published": "2026-12-11T17:00:02.000Z",
+   "category": "research",
+   "summary": "Google Research marks ten years from a landmark diabetic retinopathy paper to one million AI-assisted eye screenings.",
+   "relevance": 3,
+   "tags": [
+    "google",
+    "healthcare",
+    "deployment"
+   ]
+  },
+  {
+   "id": "2026-12-12-077",
+   "title": "Ambitious mechanistic estimation",
+   "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+   "source": "AI Alignment Forum",
+   "published": "2026-12-11T16:51:10.000Z",
    "category": "safety-evals",
-   "summary": "Google engineer quits over AI safety, says company is in a 'crazy race' to build self-improving AI Storyboard18",
+   "summary": "ARC outlines 'ambitious mechanistic estimation', its proposed indefinitely scalable alignment approach for constraining the intentions of highly capable AI systems.",
    "relevance": 3,
-   "tags": []
+   "tags": [
+    "arc",
+    "alignment",
+    "interpretability"
+   ]
   },
   {
-   "id": "2026-12-12-118",
-   "title": "Microsoft’s AI Safety Proposal Would Put Frontier Models Through Government Tests",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jVGRCaWpIV1NuUE9WNnk1S1NLVzVxTDlZcWlzQlZPSWhKZzB1aE9vRk5oYzEzdE1CSE1Md3FhQzdQeks0LVRMOFMwVmdFMlRua0taUDJWQ09aZDdleXRfd3VQSDFLZXJJU2xxNw?oc=5",
-   "source": "AI safety (via Google News)",
-   "published": "2026-12-11T07:11:34.000Z",
-   "category": "safety-evals",
-   "summary": "Microsoft’s AI Safety Proposal Would Put Frontier Models Through Government Tests Kingy AI",
+   "id": "2026-12-12-084",
+   "title": "Deploying AI agents in practice: guardrails, token spend, and proving value",
+   "url": "https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/",
+   "source": "Sifted",
+   "published": "2026-12-11T16:04:09.000Z",
+   "category": "agents-tools",
+   "summary": "Sifted piece on practical AI agent deployment, covering guardrails, token spend control and demonstrating business value.",
    "relevance": 3,
-   "tags": []
+   "tags": [
+    "agents",
+    "enterprise",
+    "europe"
+   ]
   },
   {
-   "id": "2026-12-12-126",
-   "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-   "source": "Wired – AI",
-   "published": "2026-12-11T00:00:13.000Z",
-   "category": "incidents-society",
-   "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-127",
-   "title": "Briefing Chat: Live from the world’s biggest AI conference",
-   "url": "https://www.nature.com/articles/d41586-026-04071-2",
-   "source": "Nature – Machine learning",
-   "published": "2026-12-11T00:00:00.000Z",
+   "id": "2026-12-12-096",
+   "title": "Meta's Universal Brain Model Reads 5 Brain Signals",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFdKM0hkOVF1VTdscDN3eWUwdzFVSGNRZ09aTU81Zy1YS0xTLW1aenV6dk9iLWw3S3ZpSE01YU1pUXNacTFqX1pnOTVybU44amVfQktITFJtTTE5azdnekJLWGZRcjR1QVJaOXNEMlRQTnN0cWZkQlVXRUpuSV9iQnFNLUM4d3hyZ0Mzc3pmbXVFM2c?oc=5",
+   "source": "Model releases (via Google News)",
+   "published": "2026-12-11T14:35:00.000Z",
    "category": "research",
-   "summary": "Briefing Chat: Live from the world’s biggest AI conference",
+   "summary": "Meta presented a universal brain model that can interpret five different types of brain signals.",
    "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-128",
-   "title": "Application of machine learning and explainable artificial intelligence for the prediction of testicular measures and sperm parameters in rams using ultrasound images",
-   "url": "https://www.nature.com/articles/s41598-026-81596-6",
-   "source": "Nature – Machine learning",
-   "published": "2026-12-11T00:00:00.000Z",
-   "category": "research",
-   "summary": "Application of machine learning and explainable artificial intelligence for the prediction of testicular measures and sperm parameters in rams using ultrasound images",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-129",
-   "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-   "url": "https://www.nature.com/articles/d41586-026-04061-4",
-   "source": "Nature – Machine learning",
-   "published": "2026-12-11T00:00:00.000Z",
-   "category": "research",
-   "summary": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-137",
-   "title": "Airbnb, Inc. v. Tillman (D. Kan.) — Memorandum and Order (Dkt. 130)",
-   "url": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
-   "source": "AI Incident Database",
-   "published": "2026-12-11T00:00:00.000Z",
-   "category": "incidents-society",
-   "summary": "This action is an appeal of a Trademark Trial and Appeal Board order, which denied Plaintiff Airbnb, Inc.’s (“Airbnb”) petition to cancel pro se Defendant Alan Tillman’s (“Tillman”) trademark registration. This matter is before the Court on ... (https://incidentdatabase.ai/cite/…",
-   "relevance": 3,
-   "tags": []
-  },
-  {
-   "id": "2026-12-12-138",
-   "title": "Violation of AI Protective Order",
-   "url": "https://edrm.net/2026/12/violation-of-ai-protective-order/",
-   "source": "AI Incident Database",
-   "published": "2026-12-11T00:00:00.000Z",
-   "category": "incidents-society",
-   "summary": "“This matter is before the Court on two related motions arising from Tillman’s use of an artificial intelligence (‘AI’) enabled program to access and review Airbnb’s designated confidential information…. Airbnb has filed a Motion for Sanct ... (https://incidentdatabase.ai/cite/1…",
-   "relevance": 3,
-   "tags": []
+   "tags": [
+    "meta",
+    "neuroscience",
+    "research"
+   ]
   }
  ]
 }
