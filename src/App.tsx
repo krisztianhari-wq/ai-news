@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import MiniSearch from "minisearch";
 import { Logo } from "./Logo";
 import { BRAND, SITE_NAME } from "./brand";
+import { ThemeToggle } from "./ThemeToggle";
 import { ViewCounter } from "./ViewCounter";
 import { CATEGORIES, categoryName } from "./categories";
 import type { DayFile, IndexFile, NewsItem } from "./types";
@@ -72,7 +73,7 @@ export function App() {
       <header className="topbar">
         <div className="wrap">
           <div className="brand">
-            <Logo fill="currentColor" height={20} />
+            <Logo fill="currentColor" height={BRAND === "yettel" ? 20 : 16} />
             <span className="brand-sep" />
             <span className="brand-name">{BRAND === "yettel" ? "AI Daily" : "AI"} <span>· daily AI briefing</span></span>
           </div>
@@ -82,6 +83,8 @@ export function App() {
               {index?.days.map((d) => <option key={d.date} value={d.date}>{fmtDate(d.date)}</option>)}
             </select>
             {BRAND === "yettel" && <span className="classification">Open</span>}
+            {BRAND !== "yettel" && <a className="homelink" href="https://sadrobot.eu/">sadrobot.eu</a>}
+            <ThemeToggle />
           </div>
         </div>
       </header>
@@ -132,7 +135,7 @@ export function App() {
             <h2>Top stories</h2>
             <div className="topgrid">
               {top.map((it) => (
-                <a key={it.id} className="topcard" href={isHttp(it.url) ? it.url : undefined} target="_blank" rel="noopener noreferrer nofollow">
+                <a key={it.id} className="topcard" data-cat={it.category} href={isHttp(it.url) ? it.url : undefined} target="_blank" rel="noopener noreferrer nofollow">
                   <span className="src">{it.source} · {categoryName(it.category)}</span>
                   <h3>{it.title}</h3>
                   <p>{it.summary}</p>
@@ -148,7 +151,7 @@ export function App() {
           const items = filtered.filter((it) => it.category === c.id);
           if (!items.length) return null;
           return (
-            <section className="section" key={c.id} id={c.id}>
+            <section className="section" key={c.id} id={c.id} data-cat={c.id}>
               <div className="section-inner">
                 <aside className="section-side">
                   <h2>{c.short}</h2>
@@ -167,7 +170,7 @@ export function App() {
       <footer>
         <div className="wrap">
           <span>Automated digest of public sources · summaries are AI-generated, always verify with the linked article.</span>
-          <span>{SITE_NAME}</span>
+          <span>{SITE_NAME}{BRAND !== "yettel" && <> · <a href="https://sadrobot.eu/">sadrobot.eu</a></>}</span>
           {!searching && day && (
             <details>
               <summary>Sources for this edition · {sourcesOk}/{day.feeds.length} reachable</summary>
@@ -177,7 +180,6 @@ export function App() {
             </details>
           )}
         </div>
-        <div className="limebar" />
       </footer>
     </>
   );
@@ -186,7 +188,7 @@ export function App() {
 function Story({ item, showDate }: { item: NewsItem; showDate: boolean }) {
   const safe = isHttp(item.url);
   return (
-    <article className="story">
+    <article className="story" data-cat={item.category}>
       <h3 title={item.originalTitle ? `Original: ${item.originalTitle}` : undefined}>{safe ? <a href={item.url} target="_blank" rel="noopener noreferrer nofollow">{item.title}</a> : item.title}</h3>
       <p>{item.summary}</p>
       <div className="meta">
